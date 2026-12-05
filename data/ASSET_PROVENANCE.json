@@ -1,0 +1,11 @@
+{
+  "source_commit": "027cfb95df3930d60df4543e8272e58b6cf0fbeb",
+  "published_global_product_checkpoint_sha256": {
+    "solar": "bc23d84a66efd4befc4c832498d58888ecaab4a556f16f7fa57223f960b209e8",
+    "wind": "1449e1530de2c2312cc6b24ce0db6d70639a49295221ac6127119c842cf1b3aa"
+  },
+  "raster_source": "https://doi.org/10.6084/m9.figshare.6396959",
+  "raster_license": "CC BY 4.0; Beck et al. 2018, https://doi.org/10.1038/sdata.2018.214",
+  "raster_sha256": "a343fdfdb4c4a427c774bedd75ae4f2a6420c3f465de7d51892e8712dfaa2d27",
+  "raster_modifications": "None to the staged TIFF."
+}

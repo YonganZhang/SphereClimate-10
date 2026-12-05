@@ -1,0 +1,10 @@
+torch==2.13.0
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+rasterio==1.4.4
+duckdb==1.4.4
+pyarrow==24.0.0
+netCDF4==1.7.4
+eccodes==2.50.1
+compliance-checker==6.1.0

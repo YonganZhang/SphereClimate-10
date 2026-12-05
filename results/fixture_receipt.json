@@ -1,0 +1,16 @@
+{
+  "scope": "Synthetic-input smoke test with the two frozen production checkpoints.",
+  "checkpoint_sha256": {
+    "solar": "bc23d84a66efd4befc4c832498d58888ecaab4a556f16f7fa57223f960b209e8",
+    "wind": "1449e1530de2c2312cc6b24ce0db6d70639a49295221ac6127119c842cf1b3aa"
+  },
+  "fixture_sha256": "3591950882fa68fc44bcb2652522a85befb2011283ca5f0b6c24caf54f3db023",
+  "shape": [
+    16,
+    6,
+    1,
+    1,
+    9
+  ],
+  "output_sha256": "5a84e1ee7aa580257102177be253eaeb694fec92f17f39be6546cffef0bc3a1a"
+}
