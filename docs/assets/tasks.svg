@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 352" width="100%" role="img" aria-label="GlobalMet-10-Obs Network and Three-Track Landscape">
+<title>GlobalMet-10-Obs Network and Three-Track Landscape</title>
+<style>
+
+:root {
+  --bg: #ffffff;
+  --card: #f8fafc;
+  --card-2: #f1f5f9;
+  --border: #cbd5e1;
+  --fg: #0f172a;
+  --muted: #475569;
+  --subtle: #64748b;
+  --grid: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-soft: rgba(29, 78, 216, 0.14);
+  --accent: #dc2626;
+  --accent-soft: rgba(220, 38, 38, 0.14);
+  --teal: #0f766e;
+  --teal-soft: rgba(15, 118, 110, 0.14);
+  --amber: #b45309;
+  --other: #94a3b8;
+  --night: #e2e8f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --card-2: #1f2937;
+    --border: #30363d;
+    --fg: #f0f6fc;
+    --muted: #9ca3af;
+    --subtle: #8b949e;
+    --grid: #21262d;
+    --primary: #60a5fa;
+    --primary-soft: rgba(96, 165, 250, 0.18);
+    --accent: #f87171;
+    --accent-soft: rgba(248, 113, 113, 0.18);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45, 212, 191, 0.16);
+    --amber: #fbbf24;
+    --other: #6e7681;
+    --night: #1f242d;
+  }
+}
+text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  fill: var(--fg);
+}
+.muted { fill: var(--muted); }
+.subtle { fill: var(--subtle); }
+.title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; }
+.subtitle { font-size: 11.5px; fill: var(--muted); }
+.h3 { font-size: 13px; font-weight: 700; }
+.label { font-size: 11px; font-weight: 600; }
+.small { font-size: 10px; fill: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+
+</style>
+<rect x="0" y="0" width="1000" height="352" rx="14" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+
+  <text x="24" y="30" class="title">GlobalMet-10 Landscape: 477 Stations × 8 Variables × 3-Track Open-Science Architecture</text>
+  <text x="24" y="48" class="subtitle">93.24M valid 2020 observations (441 Open-Core CF-1.8 NetCDF-4 + 36 WRMC BSRN fetch-only) · Zero CF-1.8 errors · 5-bit non-destructive QC</text>
+
+  <!-- Col 1: Networks -->
+  <rect x="24" y="66" width="312" height="268" rx="10" fill="var(--card)" stroke="var(--border)"/>
+  <text x="38" y="88" class="h3">7 International Networks (477 Sites)</text>
+  <text x="38" y="102" class="small">Min separation ≥ 6.18 km (sealed vs dev)</text>
+  <text x="38" y="125" class="small" style="font-weight:700;">DWD (Germany)</text><rect x="160" y="115" width="142.1" height="12" rx="3" fill="var(--primary)"/><text x="308.1" y="125" class="small mono" style="font-weight:700;">147</text><text x="38" y="137" class="small subtle">10 min · CC-BY-4.0</text><text x="38" y="154" class="small" style="font-weight:700;">USCRN (USA)</text><rect x="160" y="144" width="117.9" height="12" rx="3" fill="var(--primary)"/><text x="283.9" y="154" class="small mono" style="font-weight:700;">122</text><text x="38" y="166" class="small subtle">5 min · CC0-1.0</text><text x="38" y="183" class="small" style="font-weight:700;">ASOS (USA Airports)</text><rect x="160" y="173" width="76.4" height="12" rx="3" fill="var(--primary)"/><text x="242.4" y="183" class="small mono" style="font-weight:700;">79</text><text x="38" y="195" class="small subtle">5 min · CC0-1.0</text><text x="38" y="212" class="small" style="font-weight:700;">NDBC (Global Buoys)</text><rect x="160" y="202" width="61.9" height="12" rx="3" fill="var(--teal)"/><text x="227.9" y="212" class="small mono" style="font-weight:700;">64</text><text x="38" y="224" class="small subtle">10 min · CC0-1.0</text><text x="38" y="241" class="small" style="font-weight:700;">BSRN (Global Rad.)</text><rect x="160" y="231" width="34.8" height="12" rx="3" fill="var(--accent)"/><text x="200.8" y="241" class="small mono" style="font-weight:700;">36</text><text x="38" y="253" class="small subtle">1 min · PANGAEA DOI</text><text x="38" y="270" class="small" style="font-weight:700;">JMA (Japan)</text><rect x="160" y="260" width="21.3" height="12" rx="3" fill="var(--teal)"/><text x="187.3" y="270" class="small mono" style="font-weight:700;">22</text><text x="38" y="282" class="small subtle">10 min · PDL-1.0</text><text x="38" y="299" class="small" style="font-weight:700;">SURFRAD (USA Rad.)</text><rect x="160" y="289" width="6.8" height="12" rx="3" fill="var(--primary)"/><text x="172.8" y="299" class="small mono" style="font-weight:700;">7</text><text x="38" y="311" class="small subtle">1 min · CC0-1.0</text>
+
+  <!-- Col 2: Variables -->
+  <rect x="350" y="66" width="330" height="268" rx="10" fill="var(--card)" stroke="var(--border)"/>
+  <text x="364" y="88" class="h3">8 Harmonized Variables + 5-Bit QC</text>
+  <text x="364" y="102" class="small">Open-Core: 19,161,058 rows · 85,360,532 valid obs</text>
+  <rect x="364" y="106" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="120" class="small mono" style="fill:var(--primary);font-weight:700;">ghi_wm2</text><text x="468" y="120" class="small">Global Horizontal Irrad. (W m⁻²)</text><text x="658" y="120" text-anchor="end" class="small mono">11.79M</text><rect x="364" y="131" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="145" class="small mono" style="fill:var(--primary);font-weight:700;">dni_wm2</text><text x="468" y="145" class="small">Direct Normal Irrad. (W m⁻²)</text><text x="658" y="145" text-anchor="end" class="small mono">0.12M + BSRN</text><rect x="364" y="156" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="170" class="small mono" style="fill:var(--primary);font-weight:700;">dhi_wm2</text><text x="468" y="170" class="small">Diffuse Horizontal Irrad. (W m⁻²)</text><text x="658" y="170" text-anchor="end" class="small mono">5.37M</text><rect x="364" y="181" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="195" class="small mono" style="fill:var(--primary);font-weight:700;">wind_speed_ms</text><text x="468" y="195" class="small">Wind Speed (m s⁻¹)</text><text x="658" y="195" text-anchor="end" class="small mono">18.17M</text><rect x="364" y="206" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="220" class="small mono" style="fill:var(--primary);font-weight:700;">wind_dir_deg</text><text x="468" y="220" class="small">Wind Dir. / (u, v) Vector</text><text x="658" y="220" text-anchor="end" class="small mono">11.50M</text><rect x="364" y="231" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="245" class="small mono" style="fill:var(--primary);font-weight:700;">temp_c</text><text x="468" y="245" class="small">Air Temperature (°C)</text><text x="658" y="245" text-anchor="end" class="small mono">15.56M</text><rect x="364" y="256" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="270" class="small mono" style="fill:var(--primary);font-weight:700;">rh_pct</text><text x="468" y="270" class="small">Relative Humidity (%)</text><text x="658" y="270" text-anchor="end" class="small mono">15.38M</text><rect x="364" y="281" width="302" height="20" rx="4" fill="var(--card-2)"/><text x="372" y="295" class="small mono" style="fill:var(--primary);font-weight:700;">pressure_hpa</text><text x="468" y="295" class="small">Barometric Pressure (hPa)</text><text x="658" y="295" text-anchor="end" class="small mono">7.47M</text>
+  <text x="364" y="320" class="small">Bits: 1 Unsupported · 2 Missing · 4 Range · 8 Spike · 16 Spatial</text>
+
+  <!-- Col 3: 3-Track Architecture -->
+  <rect x="694" y="66" width="282" height="268" rx="10" fill="var(--card)" stroke="var(--border)"/>
+  <text x="708" y="88" class="h3">3-Track FAIR Release</text>
+  <text x="708" y="102" class="small">Cryptographically verified (SHA-256)</text>
+
+  <rect x="708" y="114" width="254" height="64" rx="7" fill="var(--card-2)" stroke="var(--primary)"/>
+  <text x="718" y="132" class="label" style="fill:var(--primary);">Track 1 · Figshare Permanent Deposit</text>
+  <text x="718" y="148" class="small">DOI: 10.6084/m9.figshare.35232337</text>
+  <text x="718" y="164" class="small">441-stn Obs + 96h 64,800-cell Rec + Receipts</text>
+
+  <rect x="708" y="188" width="254" height="64" rx="7" fill="var(--card-2)" stroke="var(--teal)"/>
+  <text x="718" y="206" class="label" style="fill:var(--teal);">Track 2 · 365-Day Rolling GFS Feed</text>
+  <text x="718" y="222" class="small">Public-domain NOAA GFS 0.25° (CC0-1.0)</text>
+  <text x="718" y="238" class="small">Daily 24h lead windows · Hash-chained ledger</text>
+
+  <rect x="708" y="262" width="254" height="60" rx="7" fill="var(--card-2)" stroke="var(--accent)"/>
+  <text x="718" y="280" class="label" style="fill:var(--accent);">Track 3 · Code Ocean &amp; GitHub</text>
+  <text x="718" y="296" class="small">CPU-verified compute capsule + MIT repo</text>
+  <text x="718" y="311" class="small">6-stn CF-1.8 sample &amp; 6-region trajectories</text>
+
+</svg>

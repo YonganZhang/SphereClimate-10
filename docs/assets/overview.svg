@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="SphereClimate-10 Closed-Loop Architecture">
+<title>SphereClimate-10 Closed-Loop Architecture</title>
+<style>
+
+:root {
+  --bg: #ffffff;
+  --card: #f8fafc;
+  --card-2: #f1f5f9;
+  --border: #cbd5e1;
+  --fg: #0f172a;
+  --muted: #475569;
+  --subtle: #64748b;
+  --grid: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-soft: rgba(29, 78, 216, 0.14);
+  --accent: #dc2626;
+  --accent-soft: rgba(220, 38, 38, 0.14);
+  --teal: #0f766e;
+  --teal-soft: rgba(15, 118, 110, 0.14);
+  --amber: #b45309;
+  --other: #94a3b8;
+  --night: #e2e8f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --card-2: #1f2937;
+    --border: #30363d;
+    --fg: #f0f6fc;
+    --muted: #9ca3af;
+    --subtle: #8b949e;
+    --grid: #21262d;
+    --primary: #60a5fa;
+    --primary-soft: rgba(96, 165, 250, 0.18);
+    --accent: #f87171;
+    --accent-soft: rgba(248, 113, 113, 0.18);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45, 212, 191, 0.16);
+    --amber: #fbbf24;
+    --other: #6e7681;
+    --night: #1f242d;
+  }
+}
+text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  fill: var(--fg);
+}
+.muted { fill: var(--muted); }
+.subtle { fill: var(--subtle); }
+.title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; }
+.subtitle { font-size: 11.5px; fill: var(--muted); }
+.h3 { font-size: 13px; font-weight: 700; }
+.label { font-size: 11px; font-weight: 600; }
+.small { font-size: 10px; fill: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+@keyframes ov-s1 {0%, 0.00% { opacity: 0.55; }2.00%, 24.00% { opacity: 1.00; }26.00%, 100% { opacity: 0.55; }}
+@keyframes ov-s2 {0%, 23.00% { opacity: 0.55; }25.00%, 48.00% { opacity: 1.00; }50.00%, 100% { opacity: 0.55; }}
+@keyframes ov-s3 {0%, 47.00% { opacity: 0.55; }49.00%, 72.00% { opacity: 1.00; }74.00%, 100% { opacity: 0.55; }}
+@keyframes ov-s4 {0%, 71.00% { opacity: 0.55; }73.00%, 94.00% { opacity: 1.00; }96.00%, 100% { opacity: 0.55; }}
+@keyframes ov-f1 {0%, 16.00% { transform: translateX(0px); opacity: 0.0; }18.00% { opacity: 1.0; }28.00% { transform: translateX(40.0px); opacity: 1.0; }32.00%, 100% { transform: translateX(40.0px); opacity: 0.0; }}
+@keyframes ov-f2 {0%, 40.00% { transform: translateX(0px); opacity: 0.0; }42.00% { opacity: 1.0; }52.00% { transform: translateX(40.0px); opacity: 1.0; }56.00%, 100% { transform: translateX(40.0px); opacity: 0.0; }}
+@keyframes ov-f3 {0%, 64.00% { transform: translateX(0px); opacity: 0.0; }66.00% { opacity: 1.0; }76.00% { transform: translateX(40.0px); opacity: 1.0; }80.00%, 100% { transform: translateX(40.0px); opacity: 0.0; }}
+@keyframes ov-ta {0%, 74.00% { stroke-dashoffset: 190.0; opacity: 0.0; }75.50% { opacity: 1.0; }88.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes ov-tb {0%, 76.00% { stroke-dashoffset: 190.0; opacity: 0.0; }77.50% { opacity: 1.0; }90.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes ov-tc {0%, 78.00% { stroke-dashoffset: 190.0; opacity: 0.0; }79.50% { opacity: 1.0; }91.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes ov-pb {0%, 50.00% { stroke-width: 1.5; opacity: 0.45; }61.00% { stroke-width: 2.8; opacity: 1.0; }72.00%, 100% { stroke-width: 1.5; opacity: 0.45; }}
+.s1 { animation: ov-s1 12.0s linear infinite; }
+.s2 { animation: ov-s2 12.0s linear infinite; }
+.s3 { animation: ov-s3 12.0s linear infinite; }
+.s4 { animation: ov-s4 12.0s linear infinite; }
+.f1 { animation: ov-f1 12.0s linear infinite; }
+.f2 { animation: ov-f2 12.0s linear infinite; }
+.f3 { animation: ov-f3 12.0s linear infinite; }
+.ta { stroke-dasharray: 190.0; stroke-dashoffset: 190.0; animation: ov-ta 12.0s ease-out infinite; }
+.tb { stroke-dasharray: 190.0; stroke-dashoffset: 190.0; animation: ov-tb 12.0s ease-out infinite; }
+.tc { stroke-dasharray: 190.0; stroke-dashoffset: 190.0; animation: ov-tc 12.0s ease-out infinite; }
+.pb { animation: ov-pb 12.0s ease-in-out infinite; }
+
+</style>
+<rect x="0" y="0" width="1000" height="310" rx="14" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+
+  <text x="24" y="30" class="title">SphereClimate-10: Closed-Loop Spherical Physics-Informed 10-Minute Generative Downscaling</text>
+  <text x="24" y="48" class="subtitle">Zero target leakage: non-hourly slots masked prior to inference · Exact hourly conservation · 0.00 W m⁻² nocturnal leakage · 16 coherent trajectories / hour</text>
+
+  <!-- Stage 1 -->
+  <g class="s1">
+    <rect x="24" y="68" width="190" height="218" rx="10" fill="var(--card)" stroke="var(--primary)" stroke-width="1.5"/>
+    <rect x="34" y="78" width="56" height="18" rx="4" fill="var(--primary-soft)"/>
+    <text x="62" y="90" text-anchor="middle" class="small" style="fill:var(--primary);font-weight:700;">STAGE 1</text>
+    <text x="34" y="114" class="h3">Hourly Anchors</text>
+    <text x="34" y="130" class="small">60-min inputs (14h–48h)</text>
+    <line x1="38" y1="215" x2="200" y2="215" stroke="var(--border)" stroke-width="1"/>
+    <circle cx="46" cy="185" r="4.5" fill="var(--primary)"/>
+    <circle cx="96" cy="162" r="4.5" fill="var(--primary)"/>
+    <circle cx="146" cy="196" r="4.5" fill="var(--primary)"/>
+    <circle cx="192" cy="170" r="4.5" fill="var(--primary)"/>
+    <rect x="104" y="152" width="34" height="60" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-dasharray="3 2"/>
+    <text x="121" y="229" text-anchor="middle" class="small" style="fill:var(--accent);font-weight:600;">5 masked slots</text>
+    <text x="34" y="252" class="small">477 stations · ERA5 · GFS</text>
+    <text x="34" y="268" class="small mono">10, 20, 30, 40, 50 min = 0</text>
+  </g>
+
+  <!-- Connector 1->2 -->
+  <line x1="216" y1="176" x2="254" y2="176" stroke="var(--border)" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="252,171 260,176 252,181" fill="var(--primary)"/>
+  <circle cx="220" cy="176" r="4" fill="var(--primary)" class="f1"/>
+
+  <!-- Stage 2 -->
+  <g class="s2">
+    <rect x="262" y="68" width="208" height="218" rx="10" fill="var(--card)" stroke="var(--teal)" stroke-width="1.5"/>
+    <rect x="272" y="78" width="56" height="18" rx="4" fill="var(--teal-soft)"/>
+    <text x="300" y="90" text-anchor="middle" class="small" style="fill:var(--teal);font-weight:700;">STAGE 2</text>
+    <text x="272" y="114" class="h3">Geo-Climate Priors</text>
+    <rect x="274" y="128" width="184" height="64" rx="7" fill="var(--card-2)" stroke="var(--border)"/>
+    <text x="284" y="146" class="label" style="fill:var(--teal);">Icosahedral Spherical GNN</text>
+    <text x="284" y="162" class="small">Pole-free S² mesh + latitudinal</text>
+    <text x="284" y="176" class="small">attention (land ↔ ocean transfer)</text>
+    <rect x="274" y="200" width="184" height="72" rx="7" fill="var(--card-2)" stroke="var(--border)"/>
+    <text x="284" y="218" class="label" style="fill:var(--primary);">Frozen BGE-M3 Bi-FiLM</text>
+    <text x="284" y="234" class="small">Köppen-Geiger + relief P90−P10</text>
+    <text x="284" y="248" class="small">Zero-init gated modulation</text>
+    <text x="284" y="262" class="small mono">g_c = 0 safe residual init</text>
+  </g>
+
+  <!-- Connector 2->3 -->
+  <line x1="472" y1="176" x2="508" y2="176" stroke="var(--border)" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="506,171 514,176 506,181" fill="var(--teal)"/>
+  <circle cx="476" cy="176" r="4" fill="var(--teal)" class="f2"/>
+
+  <!-- Stage 3 -->
+  <g class="s3">
+    <rect x="516" y="68" width="218" height="218" rx="10" fill="var(--card)" stroke="var(--primary)" stroke-width="1.5" class="pb"/>
+    <rect x="526" y="78" width="56" height="18" rx="4" fill="var(--primary-soft)"/>
+    <text x="554" y="90" text-anchor="middle" class="small" style="fill:var(--primary);font-weight:700;">STAGE 3</text>
+    <text x="526" y="114" class="h3">Physics Bridge + Flow</text>
+    <rect x="528" y="128" width="194" height="72" rx="7" fill="var(--card-2)" stroke="var(--border)"/>
+    <text x="538" y="146" class="label">Analytical Clear-Sky Bridge</text>
+    <text x="538" y="162" class="small">Exact hourly endpoint lock</text>
+    <text x="538" y="176" class="small">Night = 0.00 · Solar ≤ 1361 W m⁻²</text>
+    <text x="538" y="190" class="small">Monotonic P10 ≤ P50 ≤ P90</text>
+    <rect x="528" y="208" width="194" height="64" rx="7" fill="var(--card-2)" stroke="var(--border)"/>
+    <text x="538" y="226" class="label" style="fill:var(--accent);">2-Step Heun Flow + RV-Cal</text>
+    <text x="538" y="242" class="small">14-param EB variance calibration</text>
+    <text x="538" y="256" class="small">0.030 ms / 256 windows on CPU</text>
+  </g>
+
+  <!-- Connector 3->4 -->
+  <line x1="736" y1="176" x2="772" y2="176" stroke="var(--border)" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="770,171 778,176 770,181" fill="var(--accent)"/>
+  <circle cx="740" cy="176" r="4" fill="var(--accent)" class="f3"/>
+
+  <!-- Stage 4 -->
+  <g class="s4">
+    <rect x="780" y="68" width="196" height="218" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/>
+    <rect x="790" y="78" width="56" height="18" rx="4" fill="var(--accent-soft)"/>
+    <text x="818" y="90" text-anchor="middle" class="small" style="fill:var(--accent);font-weight:700;">STAGE 4</text>
+    <text x="790" y="114" class="h3">16 Trajectories &amp; Energy</text>
+    <line x1="794" y1="200" x2="962" y2="200" stroke="var(--grid)" stroke-width="1"/>
+    <!-- Linear collapse baseline -->
+    <line x1="798" y1="184" x2="958" y2="146" stroke="var(--other)" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <!-- 3 animated trajectory paths -->
+    <path d="M 798 184 L 825 162 L 852 178 L 878 136 L 905 160 L 932 141 L 958 146" fill="none" stroke="var(--primary)" stroke-width="1.6" opacity="0.65" class="ta"/>
+    <path d="M 798 184 L 825 180 L 852 152 L 878 168 L 905 130 L 932 155 L 958 146" fill="none" stroke="var(--teal)" stroke-width="1.6" opacity="0.65" class="tb"/>
+    <path d="M 798 184 L 825 170 L 852 165 L 878 153 L 905 148 L 932 148 L 958 146" fill="none" stroke="var(--accent)" stroke-width="2.2" class="tc"/>
+    <circle cx="798" cy="184" r="4" fill="var(--fg)"/>
+    <circle cx="958" cy="146" r="4" fill="var(--fg)"/>
+    <text x="790" y="220" class="small" style="font-weight:700;">• BSRN GHI Q99: 3.1% error</text>
+    <text x="790" y="236" class="small" style="font-weight:700;">• JMA Wind Q99: 0.13% error</text>
+    <text x="790" y="252" class="small" style="font-weight:700;">• PV PICP₉₀: 68.3–77.7%</text>
+    <text x="790" y="268" class="small">GlobalMet-10-Rec (64,800 cells)</text>
+  </g>
+
+</svg>

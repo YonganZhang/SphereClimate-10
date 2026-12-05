@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 354" width="100%" role="img" aria-label="10-Minute Ramp Recovery Discovery">
+<title>10-Minute Ramp Recovery Discovery</title>
+<style>
+
+:root {
+  --bg: #ffffff;
+  --card: #f8fafc;
+  --card-2: #f1f5f9;
+  --border: #cbd5e1;
+  --fg: #0f172a;
+  --muted: #475569;
+  --subtle: #64748b;
+  --grid: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-soft: rgba(29, 78, 216, 0.14);
+  --accent: #dc2626;
+  --accent-soft: rgba(220, 38, 38, 0.14);
+  --teal: #0f766e;
+  --teal-soft: rgba(15, 118, 110, 0.14);
+  --amber: #b45309;
+  --other: #94a3b8;
+  --night: #e2e8f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --card-2: #1f2937;
+    --border: #30363d;
+    --fg: #f0f6fc;
+    --muted: #9ca3af;
+    --subtle: #8b949e;
+    --grid: #21262d;
+    --primary: #60a5fa;
+    --primary-soft: rgba(96, 165, 250, 0.18);
+    --accent: #f87171;
+    --accent-soft: rgba(248, 113, 113, 0.18);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45, 212, 191, 0.16);
+    --amber: #fbbf24;
+    --other: #6e7681;
+    --night: #1f242d;
+  }
+}
+text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  fill: var(--fg);
+}
+.muted { fill: var(--muted); }
+.subtle { fill: var(--subtle); }
+.title { font-size: 16px; font-weight: 700; letter-spacing: -0.01em; }
+.subtitle { font-size: 11.5px; fill: var(--muted); }
+.h3 { font-size: 13px; font-weight: 700; }
+.label { font-size: 11px; font-weight: 600; }
+.small { font-size: 10px; fill: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+@keyframes disc-lin {0%, 5.00% { stroke-dashoffset: 430.0; opacity: 0.0; }6.50% { opacity: 1.0; }34.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-tr1 {0%, 26.00% { stroke-dashoffset: 490.0; opacity: 0.0; }27.50% { opacity: 1.0; }62.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-tr2 {0%, 30.00% { stroke-dashoffset: 490.0; opacity: 0.0; }31.50% { opacity: 1.0; }66.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-tr3 {0%, 34.00% { stroke-dashoffset: 490.0; opacity: 0.0; }35.50% { opacity: 1.0; }70.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-ph {0%, 6.00% { transform: translateX(0px); opacity: 0.0; }8.00% { opacity: 1.0; }74.00% { transform: translateX(414.0px); opacity: 1.0; }78.00%, 100% { transform: translateX(414.0px); opacity: 0.0; }}
+@keyframes disc-wlin {0%, 8.00% { stroke-dashoffset: 410.0; opacity: 0.0; }9.50% { opacity: 1.0; }36.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-wtra {0%, 28.00% { stroke-dashoffset: 480.0; opacity: 0.0; }29.50% { opacity: 1.0; }68.00%, 92.00% { stroke-dashoffset: 0; opacity: 1.0; }97%, 100% { stroke-dashoffset: 0; opacity: 0.0; }}
+@keyframes disc-bb1 {0%, 52.00% { transform: scaleX(0.02); opacity: 0.25; }78.00%, 92.00% { transform: scaleX(1); opacity: 1; }97%, 100% { transform: scaleX(0.02); opacity: 0.25; }}
+@keyframes disc-bb2 {0%, 58.00% { transform: scaleX(0.02); opacity: 0.25; }84.00%, 92.00% { transform: scaleX(1); opacity: 1; }97%, 100% { transform: scaleX(0.02); opacity: 0.25; }}
+@keyframes disc-bdg {0%, 60.00% { opacity: 0.35; }62.00%, 92.00% { opacity: 1.00; }94.00%, 100% { opacity: 0.35; }}
+.lin { stroke-dasharray: 430.0; stroke-dashoffset: 430.0; animation: disc-lin 12.0s ease-out infinite; }
+.tr1 { stroke-dasharray: 490.0; stroke-dashoffset: 490.0; animation: disc-tr1 12.0s ease-out infinite; }
+.tr2 { stroke-dasharray: 490.0; stroke-dashoffset: 490.0; animation: disc-tr2 12.0s ease-out infinite; }
+.tr3 { stroke-dasharray: 490.0; stroke-dashoffset: 490.0; animation: disc-tr3 12.0s ease-out infinite; }
+.ph  { animation: disc-ph 12.0s linear infinite; }
+.wlin { stroke-dasharray: 410.0; stroke-dashoffset: 410.0; animation: disc-wlin 12.0s ease-out infinite; }
+.wtra { stroke-dasharray: 480.0; stroke-dashoffset: 480.0; animation: disc-wtra 12.0s ease-out infinite; }
+.bb1 { transform-box: fill-box; transform-origin: left center; animation: disc-bb1 12.0s ease-out infinite; }
+.bb2 { transform-box: fill-box; transform-origin: left center; animation: disc-bb2 12.0s ease-out infinite; }
+.bdg { animation: disc-bdg 12.0s linear infinite; }
+
+</style>
+<rect x="0" y="0" width="1000" height="354" rx="14" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+
+  <text x="24" y="30" class="title">Physical Discovery: Resolving the &gt;70% Deterministic 10-Min Ramp Collapse with Zero Nocturnal Leakage</text>
+  <text x="24" y="48" class="subtitle">Left: Cumulus cloud-edge solar plunge (&gt;300 W m⁻²) &amp; strict sunset zeroing · Right: JMA wind gust &amp; Q99 ramp-tail parity (2.2029 vs 2.2000 m s⁻¹)</text>
+
+  <!-- Left Panel: Solar GHI -->
+  <rect x="24" y="66" width="468" height="270" rx="10" fill="var(--card)" stroke="var(--border)"/>
+  <text x="40" y="88" class="h3">BSRN Solar GHI (36 Stations): Cloud-Edge Plunge &amp; Night Zero</text>
+  <text x="40" y="104" class="small">Observed Q99 = 346.78 W m⁻² · Linear = 90.37 (-73.9%) · SphereClimate-10 = 357.40 (+3.1%)</text>
+
+  <!-- Night zone shading -->
+  <rect x="372" y="116" width="102" height="148" rx="4" fill="var(--night)"/>
+  <text x="423" y="133" text-anchor="middle" class="small" style="font-weight:700;">Night (cos θz ≤ 0)</text>
+  <text x="423" y="147" text-anchor="middle" class="small" style="fill:var(--teal);font-weight:700;">0.00 W m⁻² leak</text>
+
+  <!-- Gridlines -->
+  <line x1="52" y1="120" x2="474" y2="120" stroke="var(--grid)"/>
+  <line x1="52" y1="168" x2="474" y2="168" stroke="var(--grid)"/>
+  <line x1="52" y1="216" x2="474" y2="216" stroke="var(--grid)"/>
+  <line x1="52" y1="264" x2="474" y2="264" stroke="var(--border)"/>
+
+  <!-- Playhead -->
+  <line x1="52" y1="116" x2="52" y2="266" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="3 2" class="ph"/>
+
+  <!-- Linear baseline (mean collapse) -->
+  <polyline points="56,162 130,140 204,194 278,186 352,256 426,264 466,264"
+            fill="none" stroke="var(--other)" stroke-width="2.2" stroke-dasharray="5 4" class="lin"/>
+
+  <!-- 16-trajectory envelope & extreme cloud-edge plunges -->
+  <polyline points="56,162 80,148 105,134 130,140 154,126 178,228 204,194 228,150 254,218 278,186 302,210 328,238 352,256 372,264 466,264"
+            fill="none" stroke="var(--primary)" stroke-width="1.6" opacity="0.65" class="tr1"/>
+  <polyline points="56,162 80,168 105,152 130,140 154,196 178,158 204,194 228,214 254,162 278,186 302,226 328,246 352,256 372,264 466,264"
+            fill="none" stroke="var(--teal)" stroke-width="1.6" opacity="0.65" class="tr2"/>
+  <polyline points="56,162 80,156 105,142 130,140 154,162 178,184 204,194 228,182 254,192 278,186 302,218 328,242 352,256 372,264 466,264"
+            fill="none" stroke="var(--accent)" stroke-width="2.4" class="tr3"/>
+
+  <!-- Observed Hourly Anchors -->
+  <circle cx="56" cy="162" r="4.5" fill="var(--fg)"/>
+  <circle cx="130" cy="140" r="4.5" fill="var(--fg)"/>
+  <circle cx="204" cy="194" r="4.5" fill="var(--fg)"/>
+  <circle cx="278" cy="186" r="4.5" fill="var(--fg)"/>
+  <circle cx="352" cy="256" r="4.5" fill="var(--fg)"/>
+  <circle cx="426" cy="264" r="4.5" fill="var(--fg)"/>
+
+  <g class="bdg">
+    <rect x="148" y="218" width="136" height="24" rx="5" fill="var(--accent-soft)" stroke="var(--accent)"/>
+    <text x="216" y="234" text-anchor="middle" class="small" style="fill:var(--accent);font-weight:700;">Cloud plunge &gt;300 W m⁻²</text>
+  </g>
+  <text x="56" y="280" class="small">12:00</text>
+  <text x="196" y="280" class="small">14:00</text>
+  <text x="342" y="280" class="small">16:00</text>
+  <text x="430" y="280" class="small">18:00+</text>
+
+  <!-- Solar Q99 comparison bars -->
+  <text x="40" y="303" class="small" style="font-weight:700;">Linear Q99 (90.4)</text>
+  <rect x="170" y="294" width="68" height="10" rx="3" fill="var(--other)" class="bb1"/>
+  <text x="40" y="322" class="small" style="font-weight:700;fill:var(--accent);">SphereClimate-10 (357.4)</text>
+  <rect x="170" y="313" width="268" height="10" rx="3" fill="var(--accent)" class="bb2"/>
+  <line x1="430" y1="291" x2="430" y2="326" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="442" y="312" class="small" style="font-weight:700;">Obs 346.8</text>
+
+  <!-- Right Panel: JMA Wind -->
+  <rect x="508" y="66" width="468" height="270" rx="10" fill="var(--card)" stroke="var(--border)"/>
+  <text x="524" y="88" class="h3">JMA Land Wind (22 Stations): Gust Ramp Tail Parity</text>
+  <text x="524" y="104" class="small">Observed Q99 = 2.2000 m s⁻¹ · Linear = 0.6667 (-69.7%) · SphereClimate-10 = 2.2029 (0.13% err)</text>
+
+  <line x1="536" y1="120" x2="958" y2="120" stroke="var(--grid)"/>
+  <line x1="536" y1="168" x2="958" y2="168" stroke="var(--grid)"/>
+  <line x1="536" y1="216" x2="958" y2="216" stroke="var(--grid)"/>
+  <line x1="536" y1="264" x2="958" y2="264" stroke="var(--border)"/>
+
+  <!-- Wind Linear -->
+  <polyline points="540,224 624,206 708,166 792,174 876,192 950,210"
+            fill="none" stroke="var(--other)" stroke-width="2.2" stroke-dasharray="5 4" class="wlin"/>
+  <!-- Wind SphereClimate-10 trajectory -->
+  <polyline points="540,224 568,214 596,228 624,206 652,186 680,140 708,166 736,154 764,196 792,174 820,164 848,205 876,192 912,188 950,210"
+            fill="none" stroke="var(--primary)" stroke-width="2.2" class="wtra"/>
+  <polyline points="540,224 568,230 596,198 624,206 652,202 680,174 708,166 736,184 764,158 792,174 820,192 848,176 876,192 912,216 950,210"
+            fill="none" stroke="var(--teal)" stroke-width="1.6" opacity="0.7" class="tr2"/>
+
+  <circle cx="540" cy="224" r="4.5" fill="var(--fg)"/>
+  <circle cx="624" cy="206" r="4.5" fill="var(--fg)"/>
+  <circle cx="708" cy="166" r="4.5" fill="var(--fg)"/>
+  <circle cx="792" cy="174" r="4.5" fill="var(--fg)"/>
+  <circle cx="876" cy="192" r="4.5" fill="var(--fg)"/>
+  <circle cx="950" cy="210" r="4.5" fill="var(--fg)"/>
+
+  <g class="bdg">
+    <rect x="650" y="122" width="160" height="22" rx="5" fill="var(--primary-soft)" stroke="var(--primary)"/>
+    <text x="730" y="137" text-anchor="middle" class="small" style="fill:var(--primary);font-weight:700;">10-min Gust +2.20 m s⁻¹</text>
+  </g>
+  <text x="540" y="280" class="small">t0</text>
+  <text x="698" y="280" class="small">t0+2h</text>
+  <text x="866" y="280" class="small">t0+4h</text>
+  <text x="932" y="280" class="small">t0+5h</text>
+
+  <!-- Wind Q99 comparison bars -->
+  <text x="524" y="303" class="small" style="font-weight:700;">Linear Q99 (0.67)</text>
+  <rect x="654" y="294" width="80" height="10" rx="3" fill="var(--other)" class="bb1"/>
+  <text x="524" y="322" class="small" style="font-weight:700;fill:var(--primary);">SphereClimate-10 (2.20)</text>
+  <rect x="654" y="313" width="265" height="10" rx="3" fill="var(--primary)" class="bb2"/>
+  <line x1="918" y1="291" x2="918" y2="326" stroke="var(--fg)" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="926" y="312" class="small" style="font-weight:700;">Obs 2.20</text>
+
+</svg>
