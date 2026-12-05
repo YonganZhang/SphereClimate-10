@@ -1,135 +1,143 @@
 <div align="center">
 
-# SphereClimate-10 & GlobalMet-10
+# 🌍 SphereClimate-10 & GlobalMet-10
 
-**Global 10-minute meteorological benchmark and spherical physics-informed generative downscaling for renewable energy**
+### *Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy*
 
-Yongan Zhang<sup>1,2,3</sup> · Zhiling Guo<sup>1,2,*</sup> · Yuntian Chen<sup>3,4,*</sup> · Zhenzhong Zeng<sup>5</sup> · Yizheng Li<sup>1,3</sup> · Ruizhe Deng<sup>1,3</sup> · Jinyue Yan<sup>1,2,*</sup>
+<p>
+  <strong>Yongan Zhang</strong><sup>1,2,3</sup> &nbsp;·&nbsp;
+  <strong>Zhiling Guo</strong><sup>1,2,*</sup> &nbsp;·&nbsp;
+  <strong>Yuntian Chen</strong><sup>3,4,*</sup> &nbsp;·&nbsp;
+  <strong>Zhenzhong Zeng</strong><sup>5</sup> &nbsp;·&nbsp;
+  <strong>Yizheng Li</strong><sup>1,3</sup> &nbsp;·&nbsp;
+  <strong>Ruizhe Deng</strong><sup>1,3</sup> &nbsp;·&nbsp;
+  <strong>Jinyue Yan</strong><sup>1,2,*</sup>
+</p>
 
-<sup>1</sup>The Hong Kong Polytechnic University · <sup>2</sup>International Centre of Urban Energy Nexus · <sup>3</sup>Eastern Institute of Technology, Ningbo · <sup>4</sup>Ningbo Institute of Digital Twin · <sup>5</sup>Southern University of Science and Technology
+<p>
+  <sup>1</sup>The Hong Kong Polytechnic University &nbsp;·&nbsp;
+  <sup>2</sup>International Centre of Urban Energy Nexus &nbsp;·&nbsp;
+  <sup>3</sup>Eastern Institute of Technology, Ningbo &nbsp;·&nbsp;
+  <sup>4</sup>Ningbo Institute of Digital Twin &nbsp;·&nbsp;
+  <sup>5</sup>Southern University of Science and Technology
+</p>
 
-<sup>*</sup>Corresponding authors: `zhiling.guo@polyu.edu.hk` · `ychen@eitech.edu.cn` · `j-jerry.yan@polyu.edu.hk`
+<p>
+  <a href="https://www.nature.com/sdata/"><img src="https://img.shields.io/badge/Target%20Journal-Scientific%20Data-0F4C81?style=for-the-badge&logo=springer&logoColor=white" alt="Scientific Data"></a>
+  <a href="https://yonganzhang.github.io/SphereClimate-10/"><img src="https://img.shields.io/badge/Interactive%20Website-Live%20Playground-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
+  <a href="https://doi.org/10.6084/m9.figshare.35232337"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35232337-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
+</p>
 
-[![Scientific Data](https://img.shields.io/badge/Journal-Scientific%20Data-0f172a?style=for-the-badge)](https://www.nature.com/sdata/)
-[![Live Interactive Website](https://img.shields.io/badge/Live%20Website-SphereClimate--10-1d4ed8?style=for-the-badge)](https://yonganzhang.github.io/SphereClimate-10/)
-[![Figshare DOI](https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35232337-0f766e?style=for-the-badge)](https://doi.org/10.6084/m9.figshare.35232337)
-[![MIT License](https://img.shields.io/badge/License-MIT-dc2626?style=for-the-badge)](LICENSE)
-
-**477 stations · 93.24M native 10-min observations · 64,800 global 1° cells · 0.02050 macro-NMAE #1 across 9 models**
+<p>
+  <code>📡 477 Global Stations</code> &nbsp;·&nbsp;
+  <code>⏱️ 93.24M Native 10-Min Obs</code> &nbsp;·&nbsp;
+  <code>🌐 64,800 Global 1° Cells</code> &nbsp;·&nbsp;
+  <code>🏆 #1 Across 9 Models (0.02050 NMAE)</code>
+</p>
 
 </div>
 
 ---
 
-## Architecture Overview
+> [!IMPORTANT]
+> **🚀 Try the Live Interactive 10-Minute Downscaling Playground:** [**https://yonganzhang.github.io/SphereClimate-10/**](https://yonganzhang.github.io/SphereClimate-10/)  
+> Select any of **6 global climate regions**, edit the **geospatial-climatic text prompt**, drag **hourly solar & wind anchor sliders**, and watch **SphereClimate-10** reconstruct 16 probabilistic 10-minute trajectories and downstream PV/wind power ramps in real time.
+
+---
+
+## ✨ Why SphereClimate-10?
+
+Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of the rapid 10-minute cloud-edge solar plunges (`>300 W m⁻²`) and wind-gust ramps that destabilize modern renewable power grids. **SphereClimate-10** resolves this global sub-hourly chasm through three coupled breakthroughs:
+
+| Pillar | Innovation | Verified Impact |
+| :--- | :--- | :--- |
+| 🌐 **Pole-Free Spherical Geometry** | Icosahedral multi-scale spherical GNN with latitudinal attention | Ranks **#1 globally** across 58,320 blind `1° × 1°` cells (`0.02050 ± 0.00756` macro-NMAE), all 12 months, and 4 extreme terrains |
+| 🧭 **Geospatial-Climatic Conditioning** | Frozen multilingual semantic priors (`BAAI/bge-m3`) injected via zero-initialized `Bi-FiLM` gating | Enables robust cross-continental and land-to-ocean generalization without coordinate overfitting |
+| ⚡ **Physics-Anchored Generative Flow** | Analytical clear-sky Brownian bridge + two-step Heun conditional flow + regime variance calibration | Guarantees **`0.00 W m⁻²` nocturnal leakage**, matches 10-min JMA wind `Q99` within **`0.13%`** and BSRN GHI within **`3.1%`**, and boosts daily `PICP90` up to **`77.7%`** |
+
+---
+
+## 🔬 Architecture Overview
 
 <p align="center">
   <img src="docs/assets/overview.svg" alt="SphereClimate-10 closed-loop architecture" width="100%">
 </p>
 
-`SphereClimate-10` couples an icosahedral spherical message-passing GNN and frozen `BAAI/bge-m3` geospatial-climatic `Bi-FiLM` conditioning with an analytical clear-sky Brownian bridge, a two-step Heun conditional flow generator, and a 14-parameter offline empirical-Bayes regime variance calibration table. Every prediction enforces exact hourly anchor matching, strict nocturnal solar zeroing (`0.00 W m^-2`), and top-of-atmosphere radiative ceilings (`<= 1361 W m^-2`).
-
 ---
 
-## Key Scientific Findings
+## 📊 Key Scientific Findings
 
+### 1. Recovering Extreme 10-Minute Solar & Wind Ramps
 <p align="center">
   <img src="docs/assets/discovery.svg" alt="10-minute solar and wind ramp tail recovery" width="100%">
 </p>
 
-- **10-minute ramp tail recovery (`0.13%` JMA wind, `3.1%` BSRN GHI):** Deterministic baselines (`B0`, `B1`, `B2`, `DLinear`, `PatchTST`) erase `>71.9%` of extreme 10-minute solar ramps (`Q99 = 90.37–97.46` vs observed `346.78 W m^-2`) and `>66.1%` of land wind ramps (`0.6667–0.7452` vs `2.2000 m s^-1`). `SphereClimate-10` restores `Q99 = 357.40 W m^-2` on 36 BSRN stations and `2.2029 m s^-1` on 22 JMA stations with `0.00 W m^-2` nocturnal leakage.
+> [!TIP]
+> Conventional deterministic interpolators and sequence models collapse toward the conditional mean, erasing **>71% of extreme 10-minute solar ramps** and **>66% of wind ramps**. `SphereClimate-10` restores physically consistent 10-minute ramp tails (`357.40` vs observed `346.78 W m⁻²` on BSRN; `2.2029` vs `2.2000 m s⁻¹` on JMA) while strictly enforcing exact hourly endpoint conservation.
 
+### 2. Global Spatial Generalization & Renewable Generation Calibration
 <p align="center">
   <img src="docs/assets/results.svg" alt="ARCO-ERA5 9-model global leaderboard and 27,040 station-day PICP90" width="100%">
 </p>
 
-- **Global #1 across 58,320 blind cells & 12 months:** Evaluated in strict FP32 on the 2020 ARCO-ERA5 global companion benchmark (`6,480` train / `58,320` blind `1° × 1°` cells), `SphereClimate-10` achieves `0.02050 ± 0.00756` macro-NMAE, ranking #1 across every calendar month (`0.01942–0.02133`) and all four extreme domains (Tibetan Plateau `0.03430` vs Linear `0.05229`, Andes `0.03061`, Kalahari `0.03379`, Southeast Asia `0.02505`).
-- **Downstream renewable generation calibration (`27,040` station-days):** Daily `90%` prediction interval coverage (`PICP_90`) increases from `0.0%–3.4%` (`B0`) to `68.3%–77.7%` across `15,954` solar PV station-days and from `7.9%–15.6%` to `45.0%–63.9%` across `11,086` wind power station-days.
-
 ---
 
-## Global Benchmark Landscape (`GlobalMet-10`)
+## 🗺️ Three-Track Open-Science Ecosystem (`GlobalMet-10`)
 
 <p align="center">
   <img src="docs/assets/tasks.svg" alt="477-station 7-network 8-variable and 3-track open-science landscape" width="100%">
 </p>
 
-| Track | Artifact | Scope & Licence | Access |
-|---|---|---|---|
-| **Track 1** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h + Receipts | 441 stations (`CF-1.8`, `85.36M` valid obs) + 64,800-cell 96h global (`CC0-1.0`) + 36-station BSRN DOI retrieval | [Figshare DOI `10.6084/m9.figshare.35232337`](https://doi.org/10.6084/m9.figshare.35232337) |
-| **Track 2** | Daily Rolling NOAA GFS 10-Min Archive | Automated `CC0-1.0` NOAA GFS `0.25°` pipeline (`f001–f115`) with hash-chained provenance ledger | Operational Pipeline / HF Feed |
-| **Track 3** | Code Ocean Capsule & GitHub Source | Offline CPU-verified compute capsule + source code + 6-station CF-1.8 sample & 6-region trajectories | [GitHub `YonganZhang/SphereClimate-10`](https://github.com/YonganZhang/SphereClimate-10) |
+| Track | Release Asset | Coverage & Licence | Access |
+| :--- | :--- | :--- | :--- |
+| 📦 **Track 1 · Static Archival DOI** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h Reference + Evaluation Receipts | 441 redistributable CF-1.8 stations (`85.36M` obs) + 64,800-cell 96h global (`CC0-1.0`) + WRMC-compliant 36-station BSRN DOI retrieval | [**Figshare DOI**](https://doi.org/10.6084/m9.figshare.35232337) |
+| 🔄 **Track 2 · Living Daily Feed** | Planned 365-Day Rolling Global 10-Minute Operational Archive | Four-season daily NOAA GFS (`CC0-1.0`) downscaling workflow with cryptographic provenance tracking | Planned on **Hugging Face Datasets** |
+| 🧪 **Track 3 · Reproducible Capsule** | Source Code, Frozen Weights & Offline CPU Compute Capsule | Self-contained MIT codebase + frozen production checkpoints + deterministic offline CPU verification | [**GitHub**](https://github.com/YonganZhang/SphereClimate-10) & **Code Ocean** |
 
 ---
 
-<details>
-<summary><b>Quickstart: Observation Packaging, CPU Inference & Validation</b></summary>
+## ⚡ Quickstart (3-Step Verification)
 
 ```bash
-# 1. Export CF-1.8 Open-Core NetCDF-4 or 6-station lightweight sample & verify compliance
-python -m spheremet10.export_cf_netcdf --warehouse met10min_lakehouse/warehouse --out open_core
-python -m spheremet10.export_cf_netcdf --warehouse met10min_lakehouse/warehouse --out cf_sample --sample
-compliance-checker -t cf:1.8 -c strict open_core/*.nc
+# 1. Clone the repository
+git clone https://github.com/YonganZhang/SphereClimate-10.git && cd SphereClimate-10
 
-# 2. Retrieve & verify the 36-station BSRN cohort directly from PANGAEA DOIs (WRMC-compliant)
-python scripts/fetch_bsrn.py --output local_bsrn --accept-bsrn-terms
+# 2. Install pinned dependencies
+pip install -r environment/requirements.txt
 
-# 3. Run deterministic CPU fixture smoke or operational NOAA GFS 10-min forecast
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m spheremet10.daily_forecast_10min \
-  --dry-run --fixture --horizon 1 --out smoke
-
-python -m spheremet10.daily_forecast_10min \
-  --init "$GFS_CYCLE" --start "$FIRST_VALID_UTC" --horizon 24 \
-  --lat "$LATITUDE_AXIS" --lon "$LONGITUDE_AXIS" \
-  --solar-checkpoint "$SOLAR_WEIGHTS" --solar-sha256 "$SOLAR_SHA" \
-  --wind-checkpoint "$WIND_WEIGHTS" --wind-sha256 "$WIND_SHA" --out issues
-
-# 4. Run validation & test suite
-python -m spheremet10.s4_validation solar --device cuda
-python -m spheremet10.s4_validation wind --device cuda
-python -m pytest -q spheremet10/tests met10min_lakehouse/tests
+# 3. Run the deterministic offline CPU verification workflow
+bash code/run
 ```
 
-</details>
-
 <details>
-<summary><b>Repository Layout</b></summary>
+<summary><b>📂 Repository Structure</b></summary>
 
 ```text
 SphereClimate-10/
-├── README.md
-├── LICENSE                          # MIT License
-├── make_figures.py                  # Pure-CSS @keyframes SVG generator (zero SMIL/JS)
-├── docs/                            # GitHub Pages interactive project website
-│   ├── index.html
-│   ├── style.css
-│   ├── app.js
-│   └── assets/
-│       ├── overview.svg             # Animated architecture flow
-│       ├── discovery.svg            # Animated solar/wind ramp tail recovery
-│       ├── results.svg              # Animated 9-model leaderboard & PICP90
-│       ├── tasks.svg                # 477-station 3-track landscape
-│       └── figs/                    # High-resolution main paper figures (Fig 1–5)
-├── met10min_lakehouse/              # Multi-source curation, 5-bit QC, Gold splits
-├── spheremet10/                     # SphereClimate-10 model, adapters, GFS pipeline, eval
-└── scripts/                         # BSRN DOI retrieval & provenance sanity checks
+├── README.md                    # Project overview & quickstart
+├── LICENSE                      # MIT License
+├── docs/                        # Interactive 5-layer GitHub Pages website & animated SVGs
+├── code/                        # Curation, spherical generative model, evaluation & GFS pipeline
+├── data/                        # Frozen production checkpoints, spherical mesh & climate priors
+├── environment/                 # Pinned Python dependency specification
+└── results/                     # Verified offline CPU trajectory outputs & receipts
 ```
 
 </details>
 
 <details>
-<summary><b>Upstream Data Licences & Attribution</b></summary>
+<summary><b>📜 Upstream Data Licences & Attributions</b></summary>
 
-- **NOAA (`USCRN`, `ASOS`, `NDBC`, `SURFRAD`, `NOAA GFS`; 272 stations):** Public domain (`CC0-1.0`). NOAA does not endorse this derived product.
-- **DWD (147 stations):** `CC-BY-4.0 / GeoNutzV` with 10-minute radiant exposure (`J cm^-2`) converted to mean irradiance flux (`W m^-2`), UTC right-interval alignment, and 5-bit QC flags.
-- **JMA (22 stations):** `PDL-1.0` Japan with JST-to-UTC conversion, wind vector decomposition, and 5-bit QC flags. Not compiled or endorsed by JMA.
-- **WRMC BSRN (36 stations, 387 PANGAEA DOIs):** Accessed directly from `doi.pangaea.de` via the included fetch-and-verify workflow; zero raw BSRN records are redistributed.
-- **ARCO-ERA5:** Contains modified Copernicus Climate Change Service information (2020), retrieved via Google ARCO-ERA5.
+- **NOAA** (USCRN, ASOS, NDBC, SURFRAD; 272 stations): Public Domain (`CC0-1.0`). *NOAA does not endorse this derived product.*
+- **Deutscher Wetterdienst (DWD)** (147 stations): `CC-BY-4.0 / GeoNutzV` (adapted to UTC 10-min flux density with non-destructive QC masks).
+- **Japan Meteorological Agency (JMA)** (22 stations): `PDL-1.0`. *This product is not compiled or endorsed by JMA.*
+- **Baseline Surface Radiation Network (BSRN)** (36 stations, 387 PANGAEA DOIs): Retrieved directly from PANGAEA via the included WRMC-compliant script (`code/scripts/fetch_bsrn.py`) without raw redistribution.
 
 </details>
 
 <details>
-<summary><b>BibTeX Citation</b></summary>
+<summary><b>📖 Citation (BibTeX)</b></summary>
 
 ```bibtex
 @article{zhang2026globalmet10,
@@ -137,8 +145,14 @@ SphereClimate-10/
   author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
   journal = {Scientific Data},
   year    = {2026},
-  note    = {Figshare Data DOI: 10.6084/m9.figshare.35232337}
+  doi     = {10.6084/m9.figshare.35232337}
 }
 ```
 
 </details>
+
+---
+
+<div align="center">
+  <sub>Corresponding authors: <b>Zhiling Guo</b> (zhiling.guo@polyu.edu.hk) · <b>Yuntian Chen</b> (ychen@eitech.edu.cn) · <b>Jinyue Yan</b> (j-jerry.yan@polyu.edu.hk)</sub>
+</div>
