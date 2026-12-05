@@ -46,6 +46,18 @@
 
 ---
 
+## 🎬 Research Logic Explainer Video (English Voiceover · EN/ZH Bilingual Subtitles)
+
+<p align="center">
+  <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4">
+    <img src="docs/assets/video_poster.jpg" alt="Watch SphereClimate-10 Research Logic Video (1080p, English Voiceover, EN/ZH Subtitles)" width="88%">
+  </a>
+  <br>
+  <em>▶️ Click to watch/download the 1080p research-logic walkthrough (English female voiceover · EN/ZH bilingual subtitles · 6:21) — or play inline on our <a href="https://yonganzhang.github.io/SphereClimate-10/#video">Live Project Website</a>.</em>
+</p>
+
+---
+
 ## ✨ Why SphereClimate-10?
 
 Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of the rapid 10-minute cloud-edge solar plunges (`>300 W m⁻²`) and wind-gust ramps that destabilize modern renewable power grids. **SphereClimate-10** resolves this global sub-hourly chasm through three coupled breakthroughs:
