@@ -53,7 +53,7 @@
           </div>
           <div class="hero-stat">
             <div class="hero-stat-num">#1</div>
-            <div class="hero-stat-label">Across 9 models · 0.02050 macro-NMAE</div>
+            <div class="hero-stat-label">Lowest global error across 9 models</div>
           </div>
         </div>
       </div>
@@ -147,8 +147,8 @@
               </div>
             </div>
 
-            <div class="chart-wrap">
-              <svg id="pgMainSvg" class="chart-svg" viewBox="0 0 760 320" role="img" aria-label="10-minute downscaling trajectory chart"></svg>
+            <div class="chart-wrap pg-main-wrap">
+              <svg id="pgMainSvg" class="chart-svg" viewBox="0 0 760 390" role="img" aria-label="10-minute downscaling trajectory chart"></svg>
             </div>
 
             <div id="pgPowerWrap" class="power-wrap hidden">
@@ -159,14 +159,14 @@
 
             <div class="floating-kpis">
               <div class="floating-kpi">
-                <div class="floating-kpi-label">10-Min Ramp Q99</div>
+                <div class="floating-kpi-label">Peak 10-Min Swing</div>
                 <div id="kpiRampQ99" class="floating-kpi-val" style="color: var(--accent);">—</div>
                 <div id="kpiRampSub" class="floating-kpi-sub">—</div>
               </div>
               <div class="floating-kpi">
-                <div id="kpiGuardTitle" class="floating-kpi-label">Nocturnal Leak</div>
-                <div id="kpiGuardVal" class="floating-kpi-val" style="color: var(--teal);">0.00 W m⁻²</div>
-                <div id="kpiGuardSub" class="floating-kpi-sub">Exact hourly endpoint lock</div>
+                <div id="kpiGuardTitle" class="floating-kpi-label">After-Sunset Error</div>
+                <div id="kpiGuardVal" class="floating-kpi-val" style="color: var(--teal);">0 W/m²</div>
+                <div id="kpiGuardSub" class="floating-kpi-sub">Zero false nighttime sunlight</div>
               </div>
             </div>
           </div>

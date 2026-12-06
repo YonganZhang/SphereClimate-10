@@ -142,6 +142,11 @@ a:hover {
 }
 
 /* Full-Bleed Alternating Bands */
+.band,
+section[id],
+footer[id] {
+  scroll-margin-top: 84px;
+}
 .band {
   padding: 108px 0;
 }
@@ -301,17 +306,20 @@ a:hover {
   display: grid;
   grid-template-columns: 336px 1fr;
   gap: 28px;
-  align-items: start;
+  align-items: stretch;
 }
 .pg-controls {
   background: var(--bg-control);
   border: 1px solid var(--hairline);
   border-radius: 22px;
-  padding: 22px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 .control-group + .control-group {
-  margin-top: 20px;
-  padding-top: 18px;
+  margin-top: 16px;
+  padding-top: 16px;
   border-top: 1px solid var(--hairline);
 }
 .control-label {
@@ -488,8 +496,11 @@ a:hover {
   background: var(--bg-surface);
   border: 1px solid var(--hairline);
   border-radius: 24px;
-  padding: 26px 28px;
+  padding: 24px 28px;
   box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 .viz-top {
   display: flex;
@@ -497,7 +508,7 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 .legend-row {
   display: flex;
@@ -534,6 +545,11 @@ a:hover {
   width: 100%;
   overflow: hidden;
 }
+.pg-main-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
 svg.chart-svg {
   width: 100%;
   height: auto;
@@ -541,8 +557,8 @@ svg.chart-svg {
 }
 
 .power-wrap {
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 14px;
+  padding-top: 14px;
   border-top: 1px solid var(--hairline);
 }
 .power-wrap.hidden {
@@ -553,7 +569,7 @@ svg.chart-svg {
 .floating-kpis {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  margin-top: 20px;
+  margin-top: auto;
   padding-top: 18px;
   border-top: 1px solid var(--hairline);
 }
@@ -649,15 +665,17 @@ svg.chart-svg {
   border-left: 1px solid var(--hairline);
 }
 .case-hl-num {
-  font-size: 1.55rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--fg);
 }
 .case-hl-label {
-  margin-top: 4px;
-  font-size: 0.82rem;
+  margin-top: 6px;
+  font-size: 0.84rem;
   color: var(--fg-muted);
+  line-height: 1.4;
 }
 
 /* Section 5: Minimalist Figures Strip */

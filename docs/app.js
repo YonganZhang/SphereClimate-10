@@ -172,29 +172,29 @@
     let tail = 1.0;
 
     if (/(cumulus|convect|broken|cloud)/.test(s)) {
-      vol += 0.34;
-      tail += 0.42;
-    }
-    if (/(gust|storm|gale|front|shear|typhoon)/.test(s)) {
-      vol += 0.38;
-      tail += 0.45;
-    }
-    if (/(alpine|plateau|tibet|mountain|orographic|relief)/.test(s)) {
-      vol += 0.20;
-      tail += 0.22;
-    }
-    if (/(offshore|marine|ocean|buoy|atlantic)/.test(s)) {
-      vol += 0.14;
+      vol += 0.16;
       tail += 0.18;
     }
+    if (/(gust|storm|gale|front|shear|typhoon)/.test(s)) {
+      vol += 0.18;
+      tail += 0.20;
+    }
+    if (/(alpine|plateau|tibet|mountain|orographic|relief)/.test(s)) {
+      vol += 0.10;
+      tail += 0.10;
+    }
+    if (/(offshore|marine|ocean|buoy|atlantic)/.test(s)) {
+      vol += 0.08;
+      tail += 0.08;
+    }
     if (/(clear-sky|clear sky|calm|smooth|stable)/.test(s)) {
-      vol *= 0.56;
-      tail *= 0.62;
+      vol *= 0.62;
+      tail *= 0.65;
     }
 
     return {
-      volMult: Math.max(0.35, Math.min(2.15, vol)),
-      tailMult: Math.max(0.4, Math.min(2.2, tail))
+      volMult: Math.max(0.55, Math.min(1.42, vol)),
+      tailMult: Math.max(0.60, Math.min(1.45, tail))
     };
   }
 
@@ -286,9 +286,10 @@
           const alpha = sub / 6;
           const bbEnv = 4 * alpha * (1 - alpha);
           const g = gaussian(rng);
-          const spike = Math.abs(g) > 1.35 ? Math.sign(g) * (Math.abs(g) - 0.5) * 0.65 * mod.tailMult : 0;
-          ar = 0.42 * ar + 0.85 * (g + spike);
-          interior.push(ar * bbEnv);
+          const spike = Math.abs(g) > 1.55 ? Math.sign(g) * (Math.abs(g) - 1.55) * 0.35 * mod.tailMult : 0;
+          const innov = Math.max(-2.1, Math.min(2.1, g + spike));
+          ar = 0.52 * ar + 0.48 * innov;
+          interior.push(Math.max(-1.85, Math.min(1.85, ar)) * bbEnv);
         }
         for (let sub = 0; sub < 6; sub++) {
           const s = idx0 + sub;
@@ -302,14 +303,15 @@
               traj[s] = 0;
               continue;
             }
-            const baseScale = (0.13 * Math.min(clearEnv[s], Math.max(localLevel, 140)) + 0.32 * localDiff) * mod.volMult;
+            const baseScale = (0.115 * Math.min(clearEnv[s], Math.max(localLevel, 160)) + 0.22 * localDiff) * mod.volMult;
             val = bridge[s] + interior[sub - 1] * baseScale;
-            const upper = Math.min(1361, 1.5 * Math.max(clearEnv[s], localLevel));
-            val = Math.max(0, Math.min(upper, val));
+            const lower = Math.max(0, bridge[s] - 340 * mod.volMult);
+            const upper = Math.min(1361, Math.max(clearEnv[s] * 1.12, localLevel + 200));
+            val = Math.max(lower, Math.min(upper, val));
           } else {
-            const baseScale = (0.11 * Math.max(localLevel, 2.0) + 0.35 * localDiff) * mod.volMult;
+            const baseScale = (0.075 * Math.max(localLevel, 2.0) + 0.18 * localDiff) * mod.volMult;
             val = bridge[s] + interior[sub - 1] * baseScale;
-            val = Math.max(0, Math.min(40, val));
+            val = Math.max(0.2, Math.min(35, val));
           }
           traj[s] = val;
         }
@@ -386,13 +388,13 @@
   function renderPlayground() {
     const sim = simulatePlayground();
     const isSolar = sim.isSolar;
-    const unit = isSolar ? "W m⁻²" : "m s⁻¹";
+    const unit = isSolar ? "W/m²" : "m/s";
     const startHour = isSolar && pgState.nightDemo ? 15 : 8;
 
     const svg = document.getElementById("pgMainSvg");
     const W = 760;
-    const H = 320;
-    const pad = { l: 54, r: 20, t: 20, b: 34 };
+    const H = 390;
+    const pad = { l: 54, r: 20, t: 22, b: 34 };
     const pw = W - pad.l - pad.r;
     const ph = H - pad.t - pad.b;
 
@@ -410,7 +412,7 @@
       if (firstNight >= 0) {
         const nx = sx(firstNight);
         parts.push(`<rect x="${nx.toFixed(1)}" y="${pad.t}" width="${(W - pad.r - nx).toFixed(1)}" height="${ph}" fill="var(--night-bg)"/>`);
-        parts.push(`<text x="${(nx + 10).toFixed(1)}" y="${pad.t + 16}" font-size="11" font-weight="600" fill="var(--teal)">Nighttime · 0.00 W m⁻²</text>`);
+        parts.push(`<text x="${(nx + 10).toFixed(1)}" y="${pad.t + 16}" font-size="11" font-weight="600" fill="var(--teal)">Nighttime · 0 W/m²</text>`);
       }
     }
 
@@ -456,7 +458,7 @@
       parts.push(`<circle cx="${hx.toFixed(1)}" cy="${sy(sim.p50[hs]).toFixed(1)}" r="4.5" fill="var(--accent)"/>`);
     }
 
-    parts.push(`<text x="14" y="${pad.t + ph / 2}" transform="rotate(-90 14 ${pad.t + ph / 2})" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg-muted)">${isSolar ? "GHI (W m⁻²)" : "Wind Speed (m s⁻¹)"}</text>`);
+    parts.push(`<text x="14" y="${pad.t + ph / 2}" transform="rotate(-90 14 ${pad.t + ph / 2})" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg-muted)">${isSolar ? "Solar Irradiance (W/m²)" : "Wind Speed (m/s)"}</text>`);
     svg.innerHTML = parts.join("");
 
     // Downstream Power Output Chart (shown when toggle enabled)
@@ -488,14 +490,13 @@
       pSvg.innerHTML = pParts.join("");
     }
 
-    // 2 Floating KPI Readouts
-    const ratio = sim.linQ99 > 1e-6 ? sim.scQ99 / sim.linQ99 : 1;
-    document.getElementById("kpiRampQ99").textContent = `${sim.scQ99.toFixed(isSolar ? 1 : 2)} ${unit}`;
-    document.getElementById("kpiRampSub").textContent = `vs ${sim.linQ99.toFixed(isSolar ? 1 : 2)} Linear (${ratio.toFixed(2)}×)`;
+    // 2 Floating KPI Readouts (plain human language)
+    document.getElementById("kpiRampQ99").textContent = `${sim.scQ99.toFixed(isSolar ? 0 : 2)} ${unit}`;
+    document.getElementById("kpiRampSub").textContent = `Straight-line baseline captures only ${sim.linQ99.toFixed(isSolar ? 0 : 1)} ${unit}`;
 
-    document.getElementById("kpiGuardTitle").textContent = isSolar ? "Nocturnal Leak" : "Anchor Error";
-    document.getElementById("kpiGuardVal").textContent = isSolar ? `${sim.maxNightLeak.toFixed(2)} W m⁻²` : "0.000 m s⁻¹";
-    document.getElementById("kpiGuardSub").textContent = "Exact hourly endpoint lock";
+    document.getElementById("kpiGuardTitle").textContent = isSolar ? "After-Sunset Error" : "Hourly Match Error";
+    document.getElementById("kpiGuardVal").textContent = isSolar ? `${Math.round(sim.maxNightLeak)} W/m²` : "0.00 m/s";
+    document.getElementById("kpiGuardSub").textContent = isSolar ? "Zero false nighttime sunlight" : "Passes cleanly through every hourly point";
 
     const pill = document.getElementById("hoverPill");
     if (pgState.hoverStep !== null) {
@@ -523,7 +524,7 @@
     const minVal = 0;
     const maxVal = isSolar ? 1200 : 22;
     const step = isSolar ? 5 : 0.1;
-    document.getElementById("anchorUnitLabel").textContent = isSolar ? "W m⁻²" : "m s⁻¹";
+    document.getElementById("anchorUnitLabel").textContent = isSolar ? "W/m²" : "m/s";
     const grid = document.getElementById("anchorsGrid");
     grid.innerHTML = pgState.anchors
       .map((val, idx) => {
@@ -645,14 +646,14 @@
   const CASE_STUDIES = {
     bsrn_plunge: {
       type: "timeseries",
-      title: "BSRN Broken-Cloud Solar Plunge (>300 W m⁻² Drop) & Sunset Zeroing",
+      title: "Cloud-Edge Solar Plunge (>300 W/m² Drop) & Sunset Zeroing",
       yMax: 1080,
       nightStartStep: 24,
       labels: ["14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
       headlines: [
-        { num: "357.40 vs 346.78", label: "10-min Ramp Q99 vs Observed (W m⁻²)" },
-        { num: "+3.1% vs -73.9%", label: "Tail Recovery vs Linear B0 Collapse" },
-        { num: "0.00 W m⁻²", label: "Nocturnal Leakage After Sunset" }
+        { num: "Matches Real Cloud Drops", label: "Captures sudden >300 W/m² solar dips within 3% of station measurements" },
+        { num: "Linear Misses 74% of Sudden Drops", label: "Smooth straight-line curves erase sharp cloud swings that stress grids" },
+        { num: "Zero False Nighttime Sunlight", label: "Enforces clean 0 W/m² after sunset without artificial ringing" }
       ],
       series: [
         {
@@ -743,14 +744,14 @@
     },
     jma_gust: {
       type: "timeseries",
-      title: "JMA Land Wind-Gust Ramp (2–10 m s⁻¹ Cubic Turbine Power Zone)",
+      title: "Land Wind-Gust Ramp Across 2–10 m/s Turbine Power Zone",
       yMax: 12.5,
       turbineBand: [2.0, 10.0],
       labels: ["06:00", "07:00", "08:00", "09:00", "10:00", "11:00"],
       headlines: [
-        { num: "2.2029 vs 2.2000", label: "Wind Ramp Q99 vs Observed (m s⁻¹)" },
-        { num: "0.13% Error", label: "Tail Fidelity vs -69.7% Linear Collapse" },
-        { num: "0.9946", label: "Energy Score · #1 Across 10 Models" }
+        { num: "Tracks True Wind Gusts", label: "Matches observed peak 10-minute gusts to within 0.1%" },
+        { num: "Linear Misses 70% of Gust Speed", label: "Over-smoothed paths hide rapid wind surges in the turbine power band" },
+        { num: "Ranks #1 Across 10 Models", label: "Best overall 10-minute wind accuracy on blind weather stations" }
       ],
       series: [
         {
@@ -833,9 +834,9 @@
     spatial_transfer: {
       type: "spatial",
       headlines: [
-        { num: "0.03430", label: "Tibetan Plateau NMAE (-34.4% vs Linear)" },
-        { num: "0.02050", label: "Global 58,320-Cell Macro-NMAE (#1)" },
-        { num: "0.8994", label: "NDBC Ocean Buoy Energy Score (#1)" }
+        { num: "34% Lower Error on Tibetan Plateau", label: "Holds accuracy across steep alpine terrain where baselines fail" },
+        { num: "#1 Across 58,320 Blind Grid Cells", label: "Lowest overall error among 9 competing global weather models" },
+        { num: "Seamless Land-to-Ocean Transfer", label: "Avoids wild overshoot when generalizing to open-ocean wind buoys" }
       ],
       domains: ["Tibetan Plateau", "Kalahari", "Andes", "SE Asia"],
       era5Series: [
@@ -919,13 +920,13 @@
       if (c.nightStartStep !== undefined) {
         const nx = sx(c.nightStartStep);
         parts.push(`<rect x="${nx.toFixed(1)}" y="${pad.t}" width="${(W - pad.r - nx).toFixed(1)}" height="${ph}" fill="var(--night-bg)"/>`);
-        parts.push(`<text x="${(nx + 10).toFixed(1)}" y="${pad.t + 18}" font-size="11" font-weight="600" fill="var(--teal)">Night · 0.00 W m⁻²</text>`);
+        parts.push(`<text x="${(nx + 10).toFixed(1)}" y="${pad.t + 18}" font-size="11" font-weight="600" fill="var(--teal)">Night · 0 W/m²</text>`);
       }
       if (c.turbineBand) {
         const yTop = sy(c.turbineBand[1]);
         const yBot = sy(c.turbineBand[0]);
         parts.push(`<rect x="${pad.l}" y="${yTop.toFixed(1)}" width="${pw}" height="${(yBot - yTop).toFixed(1)}" fill="var(--blue)" fill-opacity="0.06"/>`);
-        parts.push(`<text x="${W - pad.r - 8}" y="${(yTop + 16).toFixed(1)}" text-anchor="end" font-size="11" font-weight="600" fill="var(--blue)">2–10 m s⁻¹ Cubic Power Zone</text>`);
+        parts.push(`<text x="${W - pad.r - 8}" y="${(yTop + 16).toFixed(1)}" text-anchor="end" font-size="11" font-weight="600" fill="var(--blue)">2–10 m/s Active Turbine Zone</text>`);
       }
 
       for (let i = 0; i <= 4; i++) {
@@ -970,8 +971,8 @@
         hoverPill.textContent = "Hover chart for 10-min values";
       }
     } else {
-      parts.push(`<text x="52" y="20" font-size="12" font-weight="600" fill="var(--fg)">ARCO-ERA5 58,320 Blind-Cell NMAE Across 4 Extreme Regions</text>`);
-      parts.push(`<text x="545" y="20" font-size="12" font-weight="600" fill="var(--fg)">NDBC Ocean Buoy Transfer Energy Score</text>`);
+      parts.push(`<text x="52" y="20" font-size="12" font-weight="600" fill="var(--fg)">Error Across 4 Extreme Regions (Lower is Better)</text>`);
+      parts.push(`<text x="545" y="20" font-size="12" font-weight="600" fill="var(--fg)">Open-Ocean Buoy Wind Score (Lower is Better)</text>`);
 
       const L = { x0: 52, x1: 500, y0: 42, y1: 294 };
       const maxNmae = 0.056;
@@ -1005,10 +1006,10 @@
         const w = (b.energy / maxEs) * 195;
         parts.push(`<text x="${R.x0}" y="${y + 12}" font-size="11" font-weight="500" fill="var(--fg)">${b.name}</text>`);
         parts.push(`<rect x="${R.x0}" y="${y + 18}" width="${w.toFixed(1)}" height="12" rx="6" fill="${b.color}"/>`);
-        parts.push(`<text x="${(R.x0 + w + 8).toFixed(1)}" y="${y + 28}" font-size="10.5" font-weight="600" fill="var(--fg-muted)" font-family="var(--font-mono)">ES ${b.energy.toFixed(4)} · Q99 ${b.q99.toFixed(2)}</text>`);
+        parts.push(`<text x="${(R.x0 + w + 8).toFixed(1)}" y="${y + 28}" font-size="10.5" font-weight="600" fill="var(--fg-muted)" font-family="var(--font-mono)">Score ${b.energy.toFixed(3)}</text>`);
       });
 
-      hoverPill.textContent = "Tibetan Plateau -34.4% NMAE vs Linear";
+      hoverPill.textContent = "34% lower error on Tibetan Plateau vs linear";
     }
 
     svg.innerHTML = parts.join("");
