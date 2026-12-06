@@ -3,22 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SphereClimate-10 &amp; GlobalMet-10 | 10-Minute Meteorological Benchmark &amp; Spherical Downscaling</title>
-  <meta name="description" content="Global 10-minute meteorological benchmark (GlobalMet-10-Obs / GlobalMet-10-Rec) and spherical physics-informed generative downscaling (SphereClimate-10) for renewable energy." />
+  <title>SphereClimate-10 | 10-Minute Global Weather Foresight</title>
+  <meta name="description" content="Turning hourly global weather into 10-minute renewable energy foresight. GlobalMet-10 benchmark and SphereClimate-10 generative downscaling." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Sticky Navigation -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>SphereClimate-10</span>
-      </a>
+      <a href="#top" class="brand">SphereClimate-10</a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#video">Video</a>
         <a href="#playground">Playground</a>
-        <a href="#cases">Extreme Cases</a>
-        <a href="#benchmarks">Benchmarks</a>
+        <a href="#cases">Extremes</a>
         <a href="#figures">Figures</a>
         <a href="#open-science">Open Science</a>
       </nav>
@@ -29,339 +25,225 @@
     </div>
   </header>
 
-  <!-- L1 Hero -->
-  <section id="top" class="hero">
-    <div class="container hero-inner">
-      <div class="venue-pill">
-        <span>Scientific Data · Data Descriptor</span>
-        <span>·</span>
-        <span>CF-1.8 &amp; MIT Open Science</span>
-      </div>
-      <h1>Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy</h1>
-      <div class="authors">
-        Yongan Zhang<sup>1,2,3</sup>, Zhiling Guo<sup>1,2,*</sup>, Yuntian Chen<sup>3,4,*</sup>, Zhenzhong Zeng<sup>5</sup>, Yizheng Li<sup>1,3</sup>, Ruizhe Deng<sup>1,3</sup>, Jinyue Yan<sup>1,2,*</sup>
-      </div>
-      <div class="affiliations">
-        <sup>1</sup>The Hong Kong Polytechnic University · <sup>2</sup>International Centre of Urban Energy Nexus · <sup>3</sup>Eastern Institute of Technology, Ningbo · <sup>4</sup>Ningbo Institute of Digital Twin · <sup>5</sup>Southern University of Science and Technology
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#playground">Interactive Playground</a>
-        <a class="btn" href="https://doi.org/10.6084/m9.figshare.35232337" target="_blank" rel="noopener">Figshare DOI</a>
-        <a class="btn" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">GitHub Code</a>
-        <button id="heroCopyBibtex" class="btn" type="button">Copy BibTeX</button>
-      </div>
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="top" class="band band-primary hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">Scientific Data</div>
+        <h1>SphereClimate-10</h1>
+        <p class="hero-subtitle">Turning hourly global weather into 10-minute renewable energy foresight.</p>
+        <p class="hero-authors">
+          Yongan Zhang, Zhiling Guo*, Yuntian Chen*, Zhenzhong Zeng, Yizheng Li, Ruizhe Deng, Jinyue Yan*
+        </p>
 
-      <div class="kpi-grid">
-        <div class="kpi-card">
-          <div class="kpi-value primary">477 · 93.24M</div>
-          <div class="kpi-label">GlobalMet-10-Obs</div>
-          <div class="kpi-sub">7 networks · 441 Open-Core CF-1.8 + 36 BSRN DOI</div>
+        <div class="hero-actions">
+          <a href="#playground" class="pill-cta">Try Playground</a>
+          <a href="https://doi.org/10.6084/m9.figshare.35232337" target="_blank" rel="noopener" class="link-cta">Figshare DOI →</a>
+          <a href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener" class="link-cta">GitHub →</a>
         </div>
-        <div class="kpi-card">
-          <div class="kpi-value accent">0.02050 (#1)</div>
-          <div class="kpi-label">58,320-Cell Macro-NMAE</div>
-          <div class="kpi-sub">#1 across all 9 models, 12 months &amp; 4 extreme terrains</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-value teal">0.13% / 3.1%</div>
-          <div class="kpi-label">10-Min Q99 Ramp Parity</div>
-          <div class="kpi-sub">JMA wind 2.2029 vs 2.2000 · BSRN GHI 357.40 vs 346.78</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-value">68.3–77.7%</div>
-          <div class="kpi-label">Daily PV Yield PICP₉₀</div>
-          <div class="kpi-sub">27,040 station-days (up from 0.0–3.4% Linear B0)</div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- L2 Live Interactive 10-Minute Downscaling Playground -->
-  
-  <section id="video" class="section" style="padding-top: 2rem; padding-bottom: 2rem;">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">🎬 Research Logic Walkthrough</span>
-        <h2>English Voiceover · EN/ZH Bilingual Subtitles</h2>
-        <p class="lead">A 6-minute motion-graphics walkthrough of the sub-hourly meteorological blind spot, three orthogonal bottlenecks, and the SphereClimate-10 breakthrough architecture.</p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">477</div>
+            <div class="hero-stat-label">Stations · 93.24M 10-min observations</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">10-min</div>
+            <div class="hero-stat-label">Global resolution · 64,800 grid cells</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">#1</div>
+            <div class="hero-stat-label">Across 9 models · 0.02050 macro-NMAE</div>
+          </div>
+        </div>
       </div>
-      <div style="max-width: 960px; margin: 1.5rem auto 0; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px rgba(15,23,42,0.18); border: 1px solid rgba(148,163,184,0.25); background: #0f172a;">
-        <video controls preload="metadata" poster="assets/video_poster.jpg" style="width: 100%; display: block; aspect-ratio: 16/9;">
-          <source src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4" type="video/mp4">
-          Your browser does not support HTML5 video. <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4">Download 1080p MP4</a>.
-        </video>
-      </div>
-    </div>
-  </section>
+    </section>
 
-<section id="playground" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-eyebrow">L2 · Live Interactive Downscaling Simulator</div>
-          <h2 class="section-title">1-Hour → 10-Minute Stochastic Trajectory &amp; Power Ramp Playground</h2>
-          <p class="section-desc">
-            Select a global region, edit the geospatial-climatic semantic text prompt (<code>BAAI/bge-m3</code> + <code>Bi-FiLM</code> modulation), and drag hourly anchor sliders to observe 16 coherent 10-minute trajectories with exact hourly conservation, strict <code>0.00 W m⁻²</code> nocturnal zeroing, and downstream PV / 100 m wind power ramps.
+    <!-- Section 2: 1080p Explainer Video -->
+    <section id="video" class="band band-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">The Science in Six Minutes</h2>
+          <p class="section-subtitle">
+            How spherical climate priors and calibrated Brownian bridges recover sub-hourly weather extremes.
           </p>
         </div>
+
+        <div class="video-frame">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            poster="assets/video_poster.jpg"
+            src="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4"
+          >
+            Your browser does not support HTML5 video playback.
+          </video>
+        </div>
       </div>
+    </section>
 
-      <div class="playground-shell">
-        <!-- Controls -->
-        <div class="panel">
-          <div class="control-group">
-            <div class="control-label"><span>Channel &amp; Physics Mode</span></div>
-            <div class="segmented" role="tablist" aria-label="Channel selection">
-              <button id="chSolar" class="seg-btn active" type="button" data-channel="solar">Solar GHI (W m⁻²)</button>
-              <button id="chWind" class="seg-btn" type="button" data-channel="wind">Wind Speed (m s⁻¹)</button>
-            </div>
-          </div>
+    <!-- Section 3: Live 10-Min Playground -->
+    <section id="playground" class="band band-primary">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Interactive 10-Minute Playground</h2>
+          <p class="section-subtitle">
+            Adjust hourly anchors or climate cues to watch 16 calibrated 10-minute trajectories respond live.
+          </p>
+        </div>
 
-          <div class="control-group">
-            <div class="control-label">
-              <span>Region / Climate Preset (6 Global Sites)</span>
+        <div class="pg-shell">
+          <aside class="pg-controls">
+            <div class="control-group">
+              <div class="control-label"><span>Channel</span></div>
+              <div class="segmented" role="tablist" aria-label="Target meteorological channel">
+                <button type="button" class="seg-btn active" data-channel="solar">Solar GHI</button>
+                <button type="button" class="seg-btn" data-channel="wind">Wind Speed</button>
+              </div>
             </div>
-            <div id="presetGrid" class="preset-grid"></div>
-          </div>
 
-          <div class="control-group">
-            <div class="control-label">
-              <span>Geospatial-Climatic Text Prompt (Bi-FiLM)</span>
+            <div class="control-group">
+              <div class="control-label"><span>Region</span></div>
+              <div id="presetGrid" class="preset-grid"></div>
             </div>
-            <textarea id="promptInput" class="prompt-box" spellcheck="false" aria-label="Geospatial-climatic semantic prompt"></textarea>
-            <div class="chip-row" id="keywordChips">
-              <button type="button" class="chip" data-kw="cumulus">+ cumulus</button>
-              <button type="button" class="chip" data-kw="gust">+ gust</button>
-              <button type="button" class="chip" data-kw="alpine">+ alpine</button>
-              <button type="button" class="chip" data-kw="offshore">+ offshore</button>
-              <button type="button" class="chip" data-kw="clear-sky">+ clear-sky</button>
-              <button type="button" class="chip" data-kw="storm">+ storm</button>
-            </div>
-          </div>
 
-          <div class="control-group">
-            <div class="control-label">
-              <span>Editable Hourly Anchors (6 Steps)</span>
-              <span id="anchorUnitLabel">W m⁻²</span>
+            <div class="control-group">
+              <div class="control-label"><span>Climate Prompt</span></div>
+              <textarea id="promptInput" class="prompt-box" spellcheck="false" aria-label="Geospatial-climatic semantic prompt"></textarea>
+              <div class="chip-row" id="keywordChips">
+                <button type="button" class="chip" data-kw="cumulus">+ cumulus</button>
+                <button type="button" class="chip" data-kw="gust">+ gust</button>
+                <button type="button" class="chip" data-kw="alpine">+ alpine</button>
+                <button type="button" class="chip" data-kw="clear-sky">+ clear-sky</button>
+              </div>
             </div>
-            <div id="anchorsGrid" class="anchors-grid"></div>
-            <div class="mini-actions">
-              <button id="btnResetPreset" type="button" class="btn-xs">Reset Preset</button>
-              <button id="btnNightDemo" type="button" class="btn-xs">Sunset / Night Zeroing</button>
-              <button id="btnReseed" type="button" class="btn-xs">Reseed 16 Members</button>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>Hourly Anchors</span>
+                <span id="anchorUnitLabel">W m⁻²</span>
+              </div>
+              <div id="anchorsGrid" class="anchors-grid"></div>
+              <div class="mini-actions">
+                <button id="btnNightDemo" type="button" class="btn-pill-sm">Sunset</button>
+                <button id="btnReseed" type="button" class="btn-pill-sm">Reseed</button>
+                <button id="btnResetPreset" type="button" class="btn-pill-sm">Reset</button>
+              </div>
+            </div>
+          </aside>
+
+          <div class="pg-canvas">
+            <div class="viz-top">
+              <div class="legend-row">
+                <span class="legend-item"><span class="swatch" style="background: var(--blue); height: 8px; opacity: 0.28;"></span>P10–P90</span>
+                <span class="legend-item"><span class="swatch" style="background: var(--teal); opacity: 0.5;"></span>16 Members</span>
+                <span class="legend-item"><span class="swatch" style="background: var(--accent);"></span>P50</span>
+                <span class="legend-item"><span class="swatch" style="background: var(--neutral-line); border-top: 2px dashed var(--neutral-line); height: 0;"></span>Linear</span>
+              </div>
+              <div class="viz-actions">
+                <div id="hoverPill" class="hover-pill">Hover chart</div>
+                <button id="btnTogglePower" type="button" class="btn-pill-sm">Power Output</button>
+              </div>
+            </div>
+
+            <div class="chart-wrap">
+              <svg id="pgMainSvg" class="chart-svg" viewBox="0 0 760 320" role="img" aria-label="10-minute downscaling trajectory chart"></svg>
+            </div>
+
+            <div id="pgPowerWrap" class="power-wrap hidden">
+              <div class="chart-wrap">
+                <svg id="pgPowerSvg" class="chart-svg" viewBox="0 0 760 155" role="img" aria-label="Downstream renewable power conversion chart"></svg>
+              </div>
+            </div>
+
+            <div class="floating-kpis">
+              <div class="floating-kpi">
+                <div class="floating-kpi-label">10-Min Ramp Q99</div>
+                <div id="kpiRampQ99" class="floating-kpi-val" style="color: var(--accent);">—</div>
+                <div id="kpiRampSub" class="floating-kpi-sub">—</div>
+              </div>
+              <div class="floating-kpi">
+                <div id="kpiGuardTitle" class="floating-kpi-label">Nocturnal Leak</div>
+                <div id="kpiGuardVal" class="floating-kpi-val" style="color: var(--teal);">0.00 W m⁻²</div>
+                <div id="kpiGuardSub" class="floating-kpi-sub">Exact hourly endpoint lock</div>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Visualization -->
-        <div class="panel">
-          <div class="viz-header">
-            <div class="legend-row">
-              <span class="legend-item"><span class="swatch" style="background: var(--primary); height: 10px; opacity: 0.25;"></span>P10–P90 Envelope</span>
-              <span class="legend-item"><span class="swatch" style="background: var(--teal); opacity: 0.5;"></span>16 Trajectories</span>
-              <span class="legend-item"><span class="swatch" style="background: var(--accent); height: 3px;"></span>P50 Median</span>
-              <span class="legend-item"><span class="swatch" style="background: var(--neutral-line); border-top: 2px dashed var(--neutral-line); height: 0;"></span>Linear B0</span>
-              <span class="legend-item"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--fg); display: inline-block;"></span>Hourly Anchors</span>
-            </div>
-            <div id="hoverPill" class="hover-pill">Hover chart for 10-min telemetry</div>
+    <!-- Section 4: Extreme-Weather Multi-Model Comparison -->
+    <section id="cases" class="band band-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Built for Weather Extremes</h2>
+          <p class="section-subtitle">
+            Verified against blind 10-minute station cohorts and 58,320 global grid cells.
+          </p>
+        </div>
+
+        <div class="seg-wrap-center">
+          <div class="segmented-3" role="tablist" aria-label="Extreme weather case studies">
+            <button class="seg-btn active" type="button" data-case-id="bsrn_plunge">Solar Plunge</button>
+            <button class="seg-btn" type="button" data-case-id="jma_gust">Wind Gust</button>
+            <button class="seg-btn" type="button" data-case-id="spatial_transfer">Global Extremes</button>
+          </div>
+        </div>
+
+        <div class="case-panel">
+          <div class="case-toolbar">
+            <div id="caseModelToggles" class="model-toggles" aria-label="Toggle models on chart"></div>
+            <div id="caseHoverPill" class="hover-pill">Hover chart for 10-min values</div>
           </div>
 
           <div class="chart-wrap">
-            <svg id="pgMainSvg" class="chart-svg" viewBox="0 0 760 320" role="img" aria-label="10-minute downscaling trajectory chart"></svg>
+            <svg id="caseSvg" class="chart-svg" viewBox="0 0 920 340" role="img" aria-label="Historical extreme-weather multi-model comparison chart"></svg>
           </div>
 
-          <div class="chart-wrap" style="margin-top: 12px;">
-            <svg id="pgPowerSvg" class="chart-svg" viewBox="0 0 760 155" role="img" aria-label="Downstream renewable power conversion chart"></svg>
-          </div>
-
-          <div class="semantic-bar" id="semanticBar"></div>
-
-          <div class="pg-kpis">
-            <div class="pg-kpi">
-              <div class="pg-kpi-title">10-Min Ramp Q99</div>
-              <div id="kpiRampQ99" class="pg-kpi-val" style="color: var(--accent);">—</div>
-              <div id="kpiRampSub" class="pg-kpi-note">—</div>
-            </div>
-            <div class="pg-kpi">
-              <div id="kpiGuardTitle" class="pg-kpi-title">Nocturnal Leakage</div>
-              <div id="kpiGuardVal" class="pg-kpi-val" style="color: var(--teal);">0.00 W m⁻²</div>
-              <div id="kpiGuardSub" class="pg-kpi-note">Exact anchor match = 0.000</div>
-            </div>
-            <div class="pg-kpi">
-              <div id="kpiPowerTitle" class="pg-kpi-title">PV Power Mean</div>
-              <div id="kpiPowerVal" class="pg-kpi-val" style="color: var(--primary);">—</div>
-              <div id="kpiPowerSub" class="pg-kpi-note">—</div>
-            </div>
-            <div class="pg-kpi">
-              <div class="pg-kpi-title">Peak 10-Min Power Ramp</div>
-              <div id="kpiPowerRampVal" class="pg-kpi-val">—</div>
-              <div id="kpiPowerRampSub" class="pg-kpi-note">—</div>
-            </div>
-          </div>
+          <div id="caseHeadlines" class="case-headlines"></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- L2.5 Historical Extreme-Weather Multi-Model Comparison Showcase -->
-  <section id="cases" class="section">
+    <!-- Section 5: Minimalist Figures Strip -->
+    <section id="figures" class="band band-primary">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Manuscript Figures</h2>
+          <p class="section-subtitle">Click any figure to inspect full detail.</p>
+        </div>
+
+        <div id="figStrip" class="fig-strip"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Open-Science Footer -->
+  <footer id="open-science" class="site-footer">
     <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-eyebrow">Extreme-Weather Multi-Model Comparison</div>
-          <h2 class="section-title">Historical Extreme Cases: Ramp Tails, Nocturnal Zeroing &amp; Spatial Transfer</h2>
-          <p class="section-desc">
-            Switch between three real-world stress cases anchored to our frozen FP32 benchmark receipts. Toggle individual baselines on or off to inspect how deterministic mean collapse, uncalibrated overshoot, and domain shift compare against <code>SphereClimate-10</code>.
-          </p>
-        </div>
+      <h2 class="footer-title">Open Data, Code &amp; Reproducibility</h2>
+      <div class="footer-links">
+        <a href="https://doi.org/10.6084/m9.figshare.35232337" target="_blank" rel="noopener">Figshare DOI: 10.6084/m9.figshare.35232337 →</a>
+        <a href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">GitHub: YonganZhang/SphereClimate-10 →</a>
+        <button id="copyBibtex" class="footer-btn" type="button">Copy BibTeX</button>
       </div>
 
-      <div class="tab-bar" role="tablist" aria-label="Historical extreme cases">
-        <button class="tab-btn active" type="button" data-case-id="bsrn_plunge">1 · BSRN Broken-Cloud Solar Plunge</button>
-        <button class="tab-btn" type="button" data-case-id="jma_gust">2 · JMA Land Wind-Gust Ramp (2–10 m/s)</button>
-        <button class="tab-btn" type="button" data-case-id="spatial_transfer">3 · Tibetan Plateau &amp; North Atlantic Transfer</button>
-      </div>
-
-      <div class="panel">
-        <div class="case-toolbar">
-          <div id="caseModelToggles" class="model-toggles" aria-label="Toggle models on chart"></div>
-          <div id="caseHoverPill" class="hover-pill">Toggle models or hover chart for metrics</div>
-        </div>
-
-        <div class="chart-wrap">
-          <svg id="caseSvg" class="chart-svg" viewBox="0 0 920 340" role="img" aria-label="Historical extreme-weather multi-model comparison chart"></svg>
-        </div>
-
-        <div id="caseBadges" class="case-badges"></div>
-        <p id="caseSummaryNote" class="section-desc" style="font-size:0.82rem;margin-top:12px;"></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- L3 Interactive Benchmark Explorer -->
-  <section id="benchmarks" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-eyebrow">L3 · Strict FP32 Benchmark Explorer</div>
-          <h2 class="section-title">Global 9-Model ERA5 Leaderboard &amp; 10-Model Native 10-Minute Cohorts</h2>
-          <p class="section-desc">
-            Click any column header to sort. All metrics match the frozen FP32 evaluation receipts across 58,320 held-out 1° grid cells and the BSRN (36 stn), JMA (22 stn), and NDBC (32 buoys, ≥100 km spatial block) cohorts.
-          </p>
-        </div>
-      </div>
-
-      <div class="tab-bar" role="tablist">
-        <button class="tab-btn active" type="button" data-bench-tab="era5">ARCO-ERA5 9-Model (58,320 Cells)</button>
-        <button class="tab-btn" type="button" data-bench-tab="station">Native 10-Min 10-Model Cohorts</button>
-        <button class="tab-btn" type="button" data-bench-tab="ablation">Ablations &amp; 27,040-Day PICP₉₀</button>
-      </div>
-
-      <div id="benchFilterRow" class="filter-row"></div>
-      <div class="table-scroll">
-        <table id="benchTable" class="bench"></table>
-      </div>
-      <p id="benchFootnote" class="section-desc" style="font-size: 0.82rem; margin-top: 10px;"></p>
-    </div>
-  </section>
-
-  <!-- L4 High-Resolution Main Figure Gallery -->
-  <section id="figures" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-eyebrow">L4 · Publication Figures</div>
-          <h2 class="section-title">High-Resolution Main Figures (Click to Inspect Full Detail)</h2>
-          <p class="section-desc">
-            All five locked main figures from the manuscript, compressed cleanly for instant web viewing with click-to-zoom lightbox inspection.
-          </p>
-        </div>
-      </div>
-      <div id="figGrid" class="fig-grid"></div>
-    </div>
-  </section>
-
-  <!-- L5 Three-Track Open-Science Hub & Quickstart -->
-  <section id="open-science" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-eyebrow">L5 · FAIR Open-Science Hub</div>
-          <h2 class="section-title">Three-Track Artifacts, Quickstart &amp; Citation</h2>
-          <p class="section-desc">
-            Immutable archival DOI, automated daily CC0-1.0 NOAA GFS 10-minute operational workflow, and offline CPU-verified Code Ocean capsule.
-          </p>
-        </div>
-      </div>
-
-      <div class="track-grid">
-        <div class="track-card">
-          <span class="track-badge">Track 1 · Static Archival DOI</span>
-          <h3 style="margin: 0 0 8px;">Figshare Immutable Deposit</h3>
-          <p style="font-size: 0.88rem; color: var(--fg-muted); margin: 0 0 12px;">
-            Houses the 441-station <code>GlobalMet-10-Obs</code> Open-Core CF-1.8 NetCDF-4 archive (85.36M valid obs), the 96-hour 64,800-cell <code>GlobalMet-10-Rec</code> frozen global benchmark (CC0-1.0), FP32 receipts, and the 36-station BSRN PANGAEA DOI retrieval bundle.
-          </p>
-          <a class="btn" href="https://doi.org/10.6084/m9.figshare.35232337" target="_blank" rel="noopener">doi:10.6084/m9.figshare.35232337</a>
-        </div>
-        <div class="track-card">
-          <span class="track-badge" style="background: var(--teal-soft); color: var(--teal);">Track 2 · Operational Pipeline</span>
-          <h3 style="margin: 0 0 8px;">365-Day Rolling NOAA GFS Feed</h3>
-          <p style="font-size: 0.88rem; color: var(--fg-muted); margin: 0 0 12px;">
-            Locked exclusively to public-domain NOAA GFS 0.25° native hourly cycles (<code>f001–f115</code>, CC0-1.0) with dual anti-lookahead timestamp verification, deterministic FP32 Heun seeds, and a tamper-evident hash-chained provenance ledger.
-          </p>
-          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--fg-subtle);">251.52 s full 64,800-cell 96h run (4× RTX 5080)</span>
-        </div>
-        <div class="track-card">
-          <span class="track-badge" style="background: var(--accent-soft); color: var(--accent);">Track 3 · Compute &amp; Code</span>
-          <h3 style="margin: 0 0 8px;">Code Ocean &amp; MIT GitHub</h3>
-          <p style="font-size: 0.88rem; color: var(--fg-muted); margin: 0 0 12px;">
-            Offline CPU-verified Code Ocean compute capsule reproducing deterministic <code>16 × 6 × 1 × 1 × 9</code> FP32 trajectories alongside the MIT-licensed GitHub source repo, 6-station CF-1.8 sample, and 6-region trajectory fixtures.
-          </p>
-          <a class="btn" href="https://github.com/YonganZhang/SphereClimate-10" target="_blank" rel="noopener">YonganZhang/SphereClimate-10</a>
-        </div>
-      </div>
-
-      <div class="code-grid">
-        <div class="code-card">
-          <div class="code-head">
-            <span>Quickstart Commands (CF-1.8, BSRN Fetch &amp; CPU Inference)</span>
-            <button id="copyQuickstart" class="btn-xs" type="button">Copy</button>
-          </div>
-          <pre id="quickstartCode" class="code-block"># Export 6-station CF-1.8 NetCDF-4 sample &amp; validate strict compliance
-python -m spheremet10.export_cf_netcdf --warehouse met10min_lakehouse/warehouse --out cf_sample --sample
-compliance-checker -t cf:1.8 -c strict cf_sample/*.nc
-
-# Retrieve &amp; verify 36-station BSRN cohort directly from PANGAEA DOIs
-python scripts/fetch_bsrn.py --output local_bsrn --accept-bsrn-terms
-
-# Run offline deterministic CPU fixture inference (16 trajectories)
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m spheremet10.daily_forecast_10min \
-  --dry-run --fixture --horizon 1 --out smoke
-
-# Run validation &amp; test suite
-python -m pytest -q spheremet10/tests met10min_lakehouse/tests</pre>
-        </div>
-
-        <div class="code-card">
-          <div class="code-head">
-            <span>BibTeX Citation</span>
-            <button id="copyBibtex" class="btn-xs" type="button">Copy</button>
-          </div>
-          <pre id="bibtexCode" class="code-block">@article{zhang2026globalmet10,
+      <details class="bibtex-drawer">
+        <summary>View BibTeX citation</summary>
+        <pre id="bibtexCode" class="bibtex-pre">@article{zhang2026globalmet10,
   title   = {Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy},
   author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
   journal = {Scientific Data},
   year    = {2026},
   note    = {Figshare Data DOI: 10.6084/m9.figshare.35232337}
 }</pre>
-        </div>
-      </div>
-    </div>
-  </section>
+      </details>
 
-  <footer>
-    <div class="container">
-      SphereClimate-10 &amp; GlobalMet-10 · MIT License · Data DOI <a href="https://doi.org/10.6084/m9.figshare.35232337" target="_blank" rel="noopener">10.6084/m9.figshare.35232337</a>
+      <div class="footer-legal">
+        SphereClimate-10 &amp; GlobalMet-10 · MIT License · CC0-1.0 Archival Benchmark
+      </div>
     </div>
   </footer>
 
@@ -371,9 +253,9 @@ python -m pytest -q spheremet10/tests met10min_lakehouse/tests</pre>
       <div class="lightbox-top">
         <span id="lbTitle">Figure</span>
         <div style="display:flex;gap:8px;">
-          <button id="lbPrev" class="btn-xs" type="button">← Prev</button>
-          <button id="lbNext" class="btn-xs" type="button">Next →</button>
-          <button id="lbClose" class="btn-xs" type="button">Close (Esc)</button>
+          <button id="lbPrev" class="btn-pill-sm" type="button">← Prev</button>
+          <button id="lbNext" class="btn-pill-sm" type="button">Next →</button>
+          <button id="lbClose" class="btn-pill-sm" type="button">Close</button>
         </div>
       </div>
       <div class="lightbox-img-wrap">
