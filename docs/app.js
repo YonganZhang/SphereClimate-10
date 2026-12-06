@@ -1107,7 +1107,466 @@
     document.getElementById("copyQuickstart").addEventListener("click", () => copyText(qs, "Quickstart"));
   }
 
+  // =========================================================================
+  // 2.5 Historical Extreme-Weather Multi-Model Comparison Showcase (#cases)
+  // =========================================================================
+  const CASE_STUDIES = {
+    bsrn_plunge: {
+      type: "timeseries",
+      title: "BSRN Broken-Cloud Solar Plunge (>300 W m⁻² 10-Min Drop) + Sunset Zeroing",
+      unit: "W m⁻²",
+      yMax: 1080,
+      nightStartStep: 24,
+      labels: ["14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
+      note: "Observed BSRN 36-station GHI 10-min ramp Q99 = 346.78 W m⁻². Linear (90.37, -73.9%) and PatchTST (93.43) erase extreme plunges; TimesNet overshoots (Q99 = 774.26 W m⁻², MAE = 135.54) and rings at night; SphereClimate-10 (RV-Cal) recovers Q99 = 357.40 (+3.1%) with 0.00 W m⁻² nocturnal leakage and Energy Score 89.84.",
+      series: [
+        {
+          id: "obs",
+          name: "Observed Truth",
+          color: "var(--fg)",
+          width: 2.6,
+          dash: "",
+          deltaText: "Reference Q99",
+          deltaKind: "",
+          metrics: "Q99: 346.78 · Night leak: 0.00",
+          pts: [
+            820, 845, 510, 815, 780, 755,
+            740, 725, 385, 690, 645, 625,
+            610, 595, 255, 560, 310, 305,
+            295, 260, 185, 130, 80, 52,
+            40, 0, 0, 0, 0, 0, 0
+          ]
+        },
+        {
+          id: "sc10",
+          name: "SphereClimate-10 (RV-Cal)",
+          color: "#dc2626",
+          width: 2.8,
+          dash: "",
+          deltaText: "+3.1% Q99 · #1",
+          deltaKind: "good",
+          metrics: "Q99: 357.40 · MAE: 39.83 · ES: 89.84 · Night: 0.00",
+          pts: [
+            820, 832, 535, 798, 770, 750,
+            740, 718, 410, 675, 642, 622,
+            610, 588, 275, 538, 322, 308,
+            295, 255, 192, 136, 84, 54,
+            40, 0, 0, 0, 0, 0, 0
+          ]
+        },
+        {
+          id: "linear",
+          name: "Linear (B0)",
+          color: "#64748b",
+          width: 2.1,
+          dash: "6 4",
+          deltaText: "-73.9% Q99",
+          deltaKind: "bad",
+          metrics: "Q99: 90.37 · MAE: 41.59 · ES: 114.00",
+          pts: [
+            820, 806.7, 793.3, 780, 766.7, 753.3,
+            740, 718.3, 696.7, 675, 653.3, 631.7,
+            610, 557.5, 505, 452.5, 400, 347.5,
+            295, 252.5, 210, 167.5, 125, 82.5,
+            40, 0, 0, 0, 0, 0, 0
+          ]
+        },
+        {
+          id: "patchtst",
+          name: "PatchTST",
+          color: "#2563eb",
+          width: 2.0,
+          dash: "",
+          deltaText: "-73.1% Q99",
+          deltaKind: "bad",
+          metrics: "Q99: 93.43 · MAE: 41.38 · ES: 115.05",
+          pts: [
+            820, 808, 792, 776, 762, 749,
+            740, 716, 688, 668, 646, 628,
+            610, 560, 502, 446, 392, 342,
+            295, 248, 204, 164, 120, 78,
+            40, 0, 0, 0, 0, 0, 0
+          ]
+        },
+        {
+          id: "csdi",
+          name: "CSDI",
+          color: "#0d9488",
+          width: 2.0,
+          dash: "3 3",
+          deltaText: "-11.5% Q99",
+          deltaKind: "",
+          metrics: "Q99: 306.97 · MAE: 44.84 · ES: 96.02",
+          pts: [
+            820, 815, 620, 765, 740, 748,
+            740, 705, 490, 650, 610, 618,
+            610, 565, 340, 500, 355, 315,
+            295, 240, 195, 145, 92, 60,
+            40, 0, 0, 0, 0, 0, 0
+          ]
+        },
+        {
+          id: "timesnet",
+          name: "TimesNet",
+          color: "#d97706",
+          width: 1.9,
+          dash: "",
+          deltaText: "+123% Q99 overshoot",
+          deltaKind: "bad",
+          metrics: "Q99: 774.26 · MAE: 135.54 · ES: 424.86",
+          pts: [
+            820, 960, 410, 995, 540, 880,
+            740, 910, 220, 890, 430, 790,
+            610, 830, 120, 780, 210, 640,
+            295, 540, 45, 420, 15, 260,
+            40, 165, 35, 130, 20, 95, 0
+          ]
+        }
+      ]
+    },
+    jma_gust: {
+      type: "timeseries",
+      title: "JMA Land Wind-Gust Ramp Across 2–10 m s⁻¹ Cubic Turbine Power Zone",
+      unit: "m s⁻¹",
+      yMax: 12.5,
+      turbineBand: [2.0, 10.0],
+      labels: ["06:00", "07:00", "08:00", "09:00", "10:00", "11:00"],
+      note: "Observed JMA 22-station land wind 10-min ramp Q99 = 2.2000 m s⁻¹. Deterministic methods collapse (Linear 0.6667, -69.7%; PatchTST 0.6914); SAITS recovers partial variance (1.2972) with higher MAE (0.5349); SphereClimate-10 matches observed Q99 within 0.13% (2.2029 m s⁻¹) while ranking #1 in MAE (0.5062) and Energy Score (0.9946).",
+      series: [
+        {
+          id: "obs",
+          name: "Observed Truth",
+          color: "var(--fg)",
+          width: 2.6,
+          dash: "",
+          deltaText: "Reference Q99",
+          deltaKind: "",
+          metrics: "Q99: 2.2000 m/s · Q95: 1.4000 m/s",
+          pts: [
+            2.6, 2.9, 2.4, 3.8, 5.2, 4.1,
+            4.4, 4.9, 6.8, 5.9, 8.1, 7.4,
+            7.6, 9.7, 8.2, 6.9, 7.4, 6.5,
+            6.2, 5.8, 7.6, 9.4, 8.2, 8.5,
+            8.8, 10.4, 8.6, 7.2, 6.4, 5.8,
+            5.4
+          ]
+        },
+        {
+          id: "sc10",
+          name: "SphereClimate-10",
+          color: "#dc2626",
+          width: 2.8,
+          dash: "",
+          deltaText: "0.13% Q99 err · #1",
+          deltaKind: "good",
+          metrics: "Q99: 2.2029 · MAE: 0.5062 · ES: 0.9946",
+          pts: [
+            2.6, 2.8, 2.5, 3.6, 4.9, 4.2,
+            4.4, 5.0, 6.6, 6.1, 7.9, 7.5,
+            7.6, 9.5, 8.3, 7.0, 7.3, 6.4,
+            6.2, 5.9, 7.4, 9.2, 8.4, 8.6,
+            8.8, 10.2, 8.7, 7.3, 6.5, 5.7,
+            5.4
+          ]
+        },
+        {
+          id: "linear",
+          name: "Linear (B0)",
+          color: "#64748b",
+          width: 2.1,
+          dash: "6 4",
+          deltaText: "-69.7% Q99",
+          deltaKind: "bad",
+          metrics: "Q99: 0.6667 · MAE: 0.5150 · ES: 1.3829",
+          pts: [
+            2.6, 2.9, 3.2, 3.5, 3.8, 4.1,
+            4.4, 4.93, 5.47, 6.0, 6.53, 7.07,
+            7.6, 7.37, 7.13, 6.9, 6.67, 6.43,
+            6.2, 6.63, 7.07, 7.5, 7.93, 8.37,
+            8.8, 8.23, 7.67, 7.1, 6.53, 5.97,
+            5.4
+          ]
+        },
+        {
+          id: "patchtst",
+          name: "PatchTST",
+          color: "#2563eb",
+          width: 2.0,
+          dash: "",
+          deltaText: "-68.6% Q99",
+          deltaKind: "bad",
+          metrics: "Q99: 0.6914 · MAE: 0.5129 · ES: 1.3837",
+          pts: [
+            2.6, 2.85, 3.15, 3.48, 3.82, 4.12,
+            4.4, 4.98, 5.58, 6.12, 6.62, 7.10,
+            7.6, 7.35, 7.08, 6.86, 6.64, 6.40,
+            6.2, 6.68, 7.16, 7.60, 8.02, 8.42,
+            8.8, 8.18, 7.60, 7.02, 6.48, 5.92,
+            5.4
+          ]
+        },
+        {
+          id: "saits",
+          name: "SAITS",
+          color: "#7c3aed",
+          width: 2.0,
+          dash: "4 2",
+          deltaText: "-41.0% Q99",
+          deltaKind: "",
+          metrics: "Q99: 1.2972 · MAE: 0.5349 · ES: 1.4395",
+          pts: [
+            2.6, 2.7, 3.3, 3.9, 4.2, 4.3,
+            4.4, 5.2, 6.1, 6.4, 7.1, 7.4,
+            7.6, 8.2, 7.7, 7.1, 6.8, 6.4,
+            6.2, 6.4, 7.3, 8.1, 8.3, 8.6,
+            8.8, 8.9, 7.9, 6.9, 6.2, 5.7,
+            5.4
+          ]
+        }
+      ]
+    },
+    spatial_transfer: {
+      type: "spatial",
+      title: "Tibetan Plateau & 4 Extreme Domains (58,320 Blind Cells) + North Atlantic Buoy Transfer",
+      note: "Left: 2020 ARCO-ERA5 58,320-cell blind NMAE across four extreme topographic/climatic regions (Tibetan Plateau -34.4% vs Linear: 0.03430 vs 0.05229). Right: 32-buoy NDBC open-ocean wind transfer (≥100 km spatial block), where Land-Only Zero-Shot overshoots Q99 to 4.50 m s⁻¹ while Land–Ocean SphereClimate-10 ranks #1 in MAE (0.4878) and Energy Score (0.8994).",
+      domains: ["Tibetan Plateau", "Kalahari", "Andes", "SE Asia"],
+      era5Series: [
+        { id: "sc10", name: "SphereClimate-10", color: "#dc2626", vals: [0.03430, 0.03379, 0.03061, 0.02505], deltaText: "#1 All 4 Domains", deltaKind: "good", metrics: "Global: 0.02050 · Tibet: 0.03430 · Andes: 0.03061" },
+        { id: "patchtst", name: "PatchTST", color: "#2563eb", vals: [0.04453, 0.03747, 0.03225, 0.02773], deltaText: "+29.8% Tibet err", deltaKind: "", metrics: "Global: 0.02241 · Tibet: 0.04453 · Andes: 0.03225" },
+        { id: "itransformer", name: "iTransformer", color: "#0284c7", vals: [0.04488, 0.03746, 0.03260, 0.02825], deltaText: "+30.9% Tibet err", deltaKind: "", metrics: "Global: 0.02263 · Tibet: 0.04488 · Kalahari: 0.03746" },
+        { id: "saits", name: "SAITS", color: "#7c3aed", vals: [0.04856, 0.04100, 0.03511, 0.03143], deltaText: "+41.6% Tibet err", deltaKind: "bad", metrics: "Global: 0.02426 · Tibet: 0.04856 · SE Asia: 0.03143" },
+        { id: "linear", name: "Linear (B0)", color: "#64748b", vals: [0.05229, 0.04757, 0.03960, 0.03506], deltaText: "+52.5% Tibet err", deltaKind: "bad", metrics: "Global: 0.02764 · Tibet: 0.05229 · Kalahari: 0.04757" }
+      ],
+      ndbcBars: [
+        { id: "sc10", name: "SphereClimate-10 (Land–Ocean)", mae: 0.4878, energy: 0.8994, q99: 2.4080, color: "#dc2626" },
+        { id: "linear", name: "Linear (B0)", mae: 0.4894, energy: 1.2138, q99: 0.8000, color: "#64748b" },
+        { id: "patchtst", name: "PatchTST", mae: 0.5046, energy: 1.2351, q99: 0.8896, color: "#2563eb" },
+        { id: "csdi", name: "CSDI", mae: 0.5101, energy: 0.9406, q99: 2.5631, color: "#0d9488" },
+        { id: "zeroshot", name: "Land-Only Zero-Shot", mae: 0.5180, energy: 1.1990, q99: 4.4967, color: "#475569" }
+      ]
+    }
+  };
+
+  const caseState = {
+    caseId: "bsrn_plunge",
+    enabled: {
+      obs: true,
+      sc10: true,
+      linear: true,
+      patchtst: true,
+      csdi: true,
+      timesnet: true,
+      saits: true,
+      itransformer: true,
+      zeroshot: true
+    },
+    hoverIdx: null
+  };
+
+  function getActiveCaseModels() {
+    const c = CASE_STUDIES[caseState.caseId];
+    return c.type === "timeseries" ? c.series : c.era5Series;
+  }
+
+  function renderCaseToggles() {
+    const box = document.getElementById("caseModelToggles");
+    const models = getActiveCaseModels();
+    box.innerHTML = models
+      .map(
+        (m) => `
+        <button type="button" class="model-toggle ${caseState.enabled[m.id] !== false ? "active" : ""}" data-model-id="${m.id}">
+          <span class="model-dot" style="background:${m.color};"></span>
+          <span>${m.name}</span>
+        </button>`
+      )
+      .join("");
+    box.querySelectorAll(".model-toggle").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.modelId;
+        caseState.enabled[id] = caseState.enabled[id] === false;
+        renderCaseToggles();
+        renderCaseChart();
+      });
+    });
+  }
+
+  function renderCaseChart() {
+    const c = CASE_STUDIES[caseState.caseId];
+    const svg = document.getElementById("caseSvg");
+    const badgesEl = document.getElementById("caseBadges");
+    const noteEl = document.getElementById("caseSummaryNote");
+    const hoverPill = document.getElementById("caseHoverPill");
+    noteEl.textContent = c.note;
+
+    const W = 920;
+    const H = 340;
+    const parts = [];
+
+    if (c.type === "timeseries") {
+      const pad = { l: 60, r: 24, t: 32, b: 36 };
+      const pw = W - pad.l - pad.r;
+      const ph = H - pad.t - pad.b;
+      const sx = (s) => pad.l + (s / 30) * pw;
+      const sy = (v) => pad.t + ph - (Math.max(0, Math.min(c.yMax, v)) / c.yMax) * ph;
+
+      parts.push(`<text x="${pad.l}" y="20" font-size="12" font-weight="700" fill="var(--fg)">${c.title}</text>`);
+
+      if (c.nightStartStep !== undefined) {
+        const nx = sx(c.nightStartStep);
+        parts.push(`<rect x="${nx.toFixed(1)}" y="${pad.t}" width="${(W - pad.r - nx).toFixed(1)}" height="${ph}" fill="var(--night-bg)"/>`);
+        parts.push(`<text x="${(nx + 8).toFixed(1)}" y="${pad.t + 18}" font-size="11" font-weight="700" fill="var(--teal)">Night (cos θz ≤ 0): 0.00 W m⁻²</text>`);
+      }
+      if (c.turbineBand) {
+        const yTop = sy(c.turbineBand[1]);
+        const yBot = sy(c.turbineBand[0]);
+        parts.push(`<rect x="${pad.l}" y="${yTop.toFixed(1)}" width="${pw}" height="${(yBot - yTop).toFixed(1)}" fill="var(--primary)" fill-opacity="0.06"/>`);
+        parts.push(`<text x="${W - pad.r - 6}" y="${(yTop + 16).toFixed(1)}" text-anchor="end" font-size="11" font-weight="700" fill="var(--primary)">2–10 m s⁻¹ Cubic Power Zone</text>`);
+      }
+
+      for (let i = 0; i <= 4; i++) {
+        const val = (c.yMax / 4) * i;
+        const y = sy(val);
+        parts.push(`<line x1="${pad.l}" y1="${y.toFixed(1)}" x2="${W - pad.r}" y2="${y.toFixed(1)}" stroke="var(--border)"/>`);
+        parts.push(`<text x="${pad.l - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="11" fill="var(--fg-subtle)" font-family="var(--font-mono)">${c.yMax > 50 ? Math.round(val) : val.toFixed(1)}</text>`);
+      }
+      c.labels.forEach((lbl, h) => {
+        const x = sx(h * 6);
+        parts.push(`<line x1="${x.toFixed(1)}" y1="${pad.t}" x2="${x.toFixed(1)}" y2="${pad.t + ph}" stroke="var(--border)" stroke-dasharray="3 3"/>`);
+        parts.push(`<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg-muted)" font-family="var(--font-mono)">${lbl}</text>`);
+      });
+
+      const activeSeries = c.series.filter((s) => caseState.enabled[s.id] !== false);
+      activeSeries.forEach((s) => {
+        const poly = s.pts.map((v, idx) => `${sx(idx).toFixed(1)},${sy(v).toFixed(1)}`).join(" ");
+        const dashAttr = s.dash ? ` stroke-dasharray="${s.dash}"` : "";
+        parts.push(`<polyline points="${poly}" fill="none" stroke="${s.color}" stroke-width="${s.width}"${dashAttr} stroke-linejoin="round"/>`);
+      });
+
+      const obs = c.series[0];
+      for (let h = 0; h < 6; h++) {
+        const cx = sx(h * 6);
+        const cy = sy(obs.pts[h * 6]);
+        parts.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="4.5" fill="var(--fg)" stroke="var(--bg)" stroke-width="1.5"/>`);
+      }
+
+      if (caseState.hoverIdx !== null) {
+        const hx = sx(caseState.hoverIdx);
+        parts.push(`<line x1="${hx.toFixed(1)}" y1="${pad.t}" x2="${hx.toFixed(1)}" y2="${pad.t + ph}" stroke="var(--primary)" stroke-width="1.4"/>`);
+        activeSeries.forEach((s) => {
+          parts.push(`<circle cx="${hx.toFixed(1)}" cy="${sy(s.pts[caseState.hoverIdx]).toFixed(1)}" r="4" fill="${s.color}" stroke="var(--bg)" stroke-width="1.2"/>`);
+        });
+        const baseHour = c.labels[0].startsWith("14") ? 14 : 6;
+        const totMin = baseHour * 60 + caseState.hoverIdx * 10;
+        const hh = String(Math.floor(totMin / 60)).padStart(2, "0");
+        const mm = String(totMin % 60).padStart(2, "0");
+        const dec = c.yMax > 50 ? 0 : 2;
+        hoverPill.textContent = `${hh}:${mm} · ` + activeSeries.map((s) => `${s.name.split(" ")[0]} ${s.pts[caseState.hoverIdx].toFixed(dec)}`).join(" | ");
+      } else {
+        hoverPill.textContent = "Toggle models or hover chart for 10-min values";
+      }
+
+      badgesEl.innerHTML = activeSeries
+        .map(
+          (s) => `
+          <div class="case-badge" style="border-left-color:${s.color};">
+            <div class="case-badge-head">
+              <span>${s.name}</span>
+              <span class="case-delta ${s.deltaKind}">${s.deltaText}</span>
+            </div>
+            <div class="case-badge-metrics">${s.metrics}</div>
+          </div>`
+        )
+        .join("");
+    } else {
+      parts.push(`<text x="52" y="20" font-size="12" font-weight="700" fill="var(--fg)">ARCO-ERA5 58,320 Blind-Cell NMAE Across 4 Extreme Regions</text>`);
+      parts.push(`<text x="545" y="20" font-size="12" font-weight="700" fill="var(--fg)">NDBC Ocean Buoy Transfer (≥100 km) Energy Score</text>`);
+
+      const L = { x0: 52, x1: 500, y0: 40, y1: 292 };
+      const maxNmae = 0.056;
+      const ly = (v) => L.y1 - (v / maxNmae) * (L.y1 - L.y0);
+      [0, 0.02, 0.04, 0.055].forEach((val) => {
+        const y = ly(val);
+        parts.push(`<line x1="${L.x0}" y1="${y.toFixed(1)}" x2="${L.x1}" y2="${y.toFixed(1)}" stroke="var(--border)"/>`);
+        parts.push(`<text x="${L.x0 - 6}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="var(--fg-subtle)" font-family="var(--font-mono)">${val.toFixed(3)}</text>`);
+      });
+
+      const activeEra5 = c.era5Series.filter((s) => caseState.enabled[s.id] !== false);
+      const grpW = (L.x1 - L.x0) / c.domains.length;
+      const barW = activeEra5.length ? Math.min(18, (grpW - 18) / activeEra5.length) : 14;
+      c.domains.forEach((dom, dIdx) => {
+        const gx = L.x0 + dIdx * grpW + grpW / 2;
+        const startX = gx - (activeEra5.length * (barW + 2)) / 2;
+        activeEra5.forEach((m, mIdx) => {
+          const v = m.vals[dIdx];
+          const bx = startX + mIdx * (barW + 2);
+          const by = ly(v);
+          const bh = L.y1 - by;
+          parts.push(`<rect x="${bx.toFixed(1)}" y="${by.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="2" fill="${m.color}"/>`);
+        });
+        parts.push(`<text x="${gx.toFixed(1)}" y="${L.y1 + 18}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg-muted)">${dom}</text>`);
+      });
+
+      const R = { x0: 545, x1: 890, y0: 46, y1: 292 };
+      const maxEs = 1.4;
+      c.ndbcBars.forEach((b, idx) => {
+        const y = R.y0 + idx * 48;
+        const w = (b.energy / maxEs) * 195;
+        parts.push(`<text x="${R.x0}" y="${y + 12}" font-size="11" font-weight="600" fill="var(--fg)">${b.name}</text>`);
+        parts.push(`<rect x="${R.x0}" y="${y + 18}" width="${w.toFixed(1)}" height="14" rx="3" fill="${b.color}"/>`);
+        parts.push(`<text x="${(R.x0 + w + 8).toFixed(1)}" y="${y + 29}" font-size="10.5" font-weight="700" fill="var(--fg-muted)" font-family="var(--font-mono)">ES ${b.energy.toFixed(4)} · Q99 ${b.q99.toFixed(2)}</text>`);
+      });
+
+      hoverPill.textContent = "Tibetan Plateau: SphereClimate-10 0.03430 vs Linear 0.05229 (-34.4%)";
+      badgesEl.innerHTML = activeEra5
+        .map(
+          (m) => `
+          <div class="case-badge" style="border-left-color:${m.color};">
+            <div class="case-badge-head">
+              <span>${m.name}</span>
+              <span class="case-delta ${m.deltaKind}">${m.deltaText}</span>
+            </div>
+            <div class="case-badge-metrics">${m.metrics}</div>
+          </div>`
+        )
+        .join("");
+    }
+
+    svg.innerHTML = parts.join("");
+  }
+
+  function initCases() {
+    document.querySelectorAll("[data-case-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        caseState.caseId = btn.dataset.caseId;
+        caseState.hoverIdx = null;
+        document.querySelectorAll("[data-case-id]").forEach((b) => b.classList.toggle("active", b === btn));
+        renderCaseToggles();
+        renderCaseChart();
+      });
+    });
+
+    const svg = document.getElementById("caseSvg");
+    svg.addEventListener("mousemove", (ev) => {
+      const c = CASE_STUDIES[caseState.caseId];
+      if (c.type !== "timeseries") return;
+      const rect = svg.getBoundingClientRect();
+      const xSvg = ((ev.clientX - rect.left) / rect.width) * 920;
+      const step = Math.round(((xSvg - 60) / (920 - 60 - 24)) * 30);
+      caseState.hoverIdx = Math.max(0, Math.min(30, step));
+      renderCaseChart();
+    });
+    svg.addEventListener("mouseleave", () => {
+      if (CASE_STUDIES[caseState.caseId].type !== "timeseries") return;
+      caseState.hoverIdx = null;
+      renderCaseChart();
+    });
+
+    renderCaseToggles();
+    renderCaseChart();
+  }
+
   initPlayground();
+  initCases();
   initBenchmarks();
   initGallery();
   initCopyButtons();

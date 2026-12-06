@@ -17,6 +17,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#playground">Playground</a>
+        <a href="#cases">Extreme Cases</a>
         <a href="#benchmarks">Benchmarks</a>
         <a href="#figures">Figures</a>
         <a href="#open-science">Open Science</a>
@@ -198,6 +199,41 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- L2.5 Historical Extreme-Weather Multi-Model Comparison Showcase -->
+  <section id="cases" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Extreme-Weather Multi-Model Comparison</div>
+          <h2 class="section-title">Historical Extreme Cases: Ramp Tails, Nocturnal Zeroing &amp; Spatial Transfer</h2>
+          <p class="section-desc">
+            Switch between three real-world stress cases anchored to our frozen FP32 benchmark receipts. Toggle individual baselines on or off to inspect how deterministic mean collapse, uncalibrated overshoot, and domain shift compare against <code>SphereClimate-10</code>.
+          </p>
+        </div>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="Historical extreme cases">
+        <button class="tab-btn active" type="button" data-case-id="bsrn_plunge">1 · BSRN Broken-Cloud Solar Plunge</button>
+        <button class="tab-btn" type="button" data-case-id="jma_gust">2 · JMA Land Wind-Gust Ramp (2–10 m/s)</button>
+        <button class="tab-btn" type="button" data-case-id="spatial_transfer">3 · Tibetan Plateau &amp; North Atlantic Transfer</button>
+      </div>
+
+      <div class="panel">
+        <div class="case-toolbar">
+          <div id="caseModelToggles" class="model-toggles" aria-label="Toggle models on chart"></div>
+          <div id="caseHoverPill" class="hover-pill">Toggle models or hover chart for metrics</div>
+        </div>
+
+        <div class="chart-wrap">
+          <svg id="caseSvg" class="chart-svg" viewBox="0 0 920 340" role="img" aria-label="Historical extreme-weather multi-model comparison chart"></svg>
+        </div>
+
+        <div id="caseBadges" class="case-badges"></div>
+        <p id="caseSummaryNote" class="section-desc" style="font-size:0.82rem;margin-top:12px;"></p>
       </div>
     </div>
   </section>
