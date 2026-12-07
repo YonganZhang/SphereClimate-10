@@ -42,7 +42,7 @@
 
 > [!IMPORTANT]
 > **🚀 Try the Live Interactive 10-Minute Downscaling Playground:** [**https://yonganzhang.github.io/SphereClimate-10/**](https://yonganzhang.github.io/SphereClimate-10/)  
-> Select any of **6 global climate regions**, edit the **geospatial-climatic text prompt**, drag **hourly solar & wind anchor sliders**, and watch **SphereClimate-10** reconstruct 16 probabilistic 10-minute trajectories and downstream PV/wind power ramps in real time.
+> Explore **real 58,320-cell global error maps** (`Spherical Global Generalization`, click any `1° × 1°` location for live 9-model rankings + 477 real stations), test the **10-minute clear-sky bridge sandbox**, and compare **historical extreme-weather cases** in real time.
 
 ---
 
