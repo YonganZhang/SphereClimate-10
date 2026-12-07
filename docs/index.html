@@ -13,6 +13,7 @@
       <a href="#top" class="brand">SphereClimate-10</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#video">Video</a>
+        <a href="#global-map">Global Map</a>
         <a href="#playground">Playground</a>
         <a href="#cases">Extremes</a>
         <a href="#figures">Figures</a>
@@ -83,8 +84,73 @@
       </div>
     </section>
 
+    <!-- Section 2.5: Windy-Style Global 10-Minute Viewport -->
+    <section id="global-map" class="band band-primary">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Global 10-Minute Pulse</h2>
+          <p class="section-subtitle">
+            Scrub through 24 hours of planetary solar cycles, wind streams, and ramp extremes, or click anywhere to inspect.
+          </p>
+        </div>
+
+        <div id="globeViewport" class="globe-viewport">
+          <canvas id="mapThermalCanvas" class="globe-canvas" aria-hidden="true"></canvas>
+          <canvas id="mapParticleCanvas" class="globe-canvas" aria-hidden="true"></canvas>
+          <div id="mapPinsLayer" class="globe-pins" aria-label="Global climate hotspots"></div>
+
+          <!-- Top-left scale indicator -->
+          <div class="map-hud-legend" aria-hidden="true">
+            <span id="mapLayerTitle">Solar Irradiance</span>
+            <span id="mapLegendBar" class="map-legend-bar solar"></span>
+            <span id="mapLegendRange" class="map-legend-range">0 → 1100 W/m²</span>
+          </div>
+
+          <!-- Right-side floating vertical layer switcher -->
+          <div class="map-layer-dock" role="tablist" aria-label="Map layer selector">
+            <button type="button" class="map-layer-btn active" data-map-layer="solar">
+              <span class="map-layer-ico" aria-hidden="true">☀</span>
+              <span>Solar GHI</span>
+            </button>
+            <button type="button" class="map-layer-btn" data-map-layer="wind">
+              <span class="map-layer-ico" aria-hidden="true">≈</span>
+              <span>Wind Speed</span>
+            </button>
+            <button type="button" class="map-layer-btn" data-map-layer="ramp">
+              <span class="map-layer-ico" aria-hidden="true">⚡</span>
+              <span>10-Min Ramp</span>
+            </button>
+          </div>
+
+          <!-- Click-to-inspect glass popup -->
+          <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Location 10-minute inspection">
+            <div class="map-popup-head">
+              <div>
+                <div id="mapPopupName" class="map-popup-name">—</div>
+                <div id="mapPopupCoords" class="map-popup-coords">—</div>
+              </div>
+              <button id="mapPopupClose" type="button" class="map-popup-close" aria-label="Close popup">×</button>
+            </div>
+            <div id="mapPopupVal" class="map-popup-val">—</div>
+            <svg id="mapPopupSvg" class="map-popup-svg" viewBox="0 0 236 68" role="img" aria-label="6-hour local 10-minute sparkline"></svg>
+            <div class="map-popup-legend">
+              <span><i style="background:#fb7185;"></i>SphereClimate-10</span>
+              <span><i style="background:#94a3b8;opacity:0.75;"></i>Linear</span>
+            </div>
+          </div>
+
+          <!-- Bottom floating 10-minute UTC timeline scrubber -->
+          <div class="map-timeline-bar">
+            <button id="mapPlayBtn" type="button" class="map-play-btn" aria-label="Play or pause 10-minute timeline">▶</button>
+            <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="143" step="1" value="48" aria-label="UTC time in 10-minute steps" />
+            <span id="mapTimeReadout" class="map-time-readout">08:00 UTC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 3: Live 10-Min Playground -->
-    <section id="playground" class="band band-primary">
+    <section id="playground" class="band band-alt">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Interactive 10-Minute Playground</h2>
@@ -175,7 +241,7 @@
     </section>
 
     <!-- Section 4: Extreme-Weather Multi-Model Comparison -->
-    <section id="cases" class="band band-alt">
+    <section id="cases" class="band band-primary">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Built for Weather Extremes</h2>
@@ -208,7 +274,7 @@
     </section>
 
     <!-- Section 5: Minimalist Figures Strip -->
-    <section id="figures" class="band band-primary">
+    <section id="figures" class="band band-alt">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Manuscript Figures</h2>

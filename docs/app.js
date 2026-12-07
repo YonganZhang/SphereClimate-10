@@ -652,7 +652,7 @@
       labels: ["14:00", "15:00", "16:00", "17:00", "18:00", "19:00"],
       headlines: [
         { num: "Matches Real Cloud Drops", label: "Captures sudden >300 W/m² solar dips within 3% of station measurements" },
-        { num: "Linear Misses 74% of Sudden Drops", label: "Smooth straight-line curves erase sharp cloud swings that stress grids" },
+        { num: "Linear Misses 74% of Drops", label: "Smooth straight-line curves erase sharp cloud swings that stress grids" },
         { num: "Zero False Nighttime Sunlight", label: "Enforces clean 0 W/m² after sunset without artificial ringing" }
       ],
       series: [
@@ -1156,6 +1156,476 @@
     document.getElementById("copyBibtex").addEventListener("click", () => copyText(bib, "BibTeX"));
   }
 
+  // =========================================================================
+  // 2.5 Windy-Style Global 10-Minute Meteorological Viewport (#global-map)
+  // =========================================================================
+  const MAP_HOTSPOTS = [
+    { id: "tibet", name: "Tibetan Plateau", lat: 32.5, lon: 82.5 },
+    { id: "atlantic", name: "North Atlantic", lat: 42.5, lon: -42.5 },
+    { id: "africa", name: "Africa Savanna", lat: -12.5, lon: 27.5 },
+    { id: "east_asia", name: "East Asia", lat: 35.5, lon: 139.5 },
+    { id: "europe", name: "Europe", lat: 50.5, lon: 8.5 },
+    { id: "north_america", name: "North America", lat: 39.5, lon: -105.5 }
+  ];
+
+  // Simplified equirectangular continent outlines [lon, lat]
+  const WORLD_POLYS = [
+    // North & Central America
+    [[-168, 66], [-162, 70], [-140, 70], [-125, 71], [-105, 72], [-84, 70], [-78, 62], [-65, 60], [-54, 52], [-60, 46], [-70, 42], [-76, 35], [-81, 30], [-81, 25], [-84, 29], [-90, 29], [-97, 26], [-96, 19], [-88, 21], [-86, 15], [-83, 10], [-78, 8], [-80, 9], [-85, 11], [-92, 15], [-105, 19], [-110, 24], [-115, 31], [-123, 38], [-124, 48], [-132, 54], [-145, 60], [-160, 56], [-166, 61]],
+    // Greenland
+    [[-54, 60], [-42, 60], [-32, 68], [-20, 76], [-28, 82], [-50, 82], [-68, 77], [-55, 70]],
+    // South America
+    [[-78, 9], [-72, 11], [-62, 10], [-50, 1], [-35, -6], [-39, -15], [-42, -23], [-52, -33], [-62, -40], [-67, -50], [-68, -55], [-74, -52], [-73, -42], [-71, -30], [-70, -18], [-77, -12], [-81, -5], [-79, 2]],
+    // UK & Ireland
+    [[-10, 52], [-6, 55], [-2, 58], [1, 53], [-5, 50]],
+    // Europe + Scandinavia
+    [[-9, 37], [-9, 43], [-2, 43], [-4, 48], [2, 51], [8, 55], [10, 58], [5, 61], [15, 69], [28, 71], [32, 69], [28, 60], [21, 55], [14, 54], [24, 60], [32, 60], [36, 46], [28, 41], [23, 38], [16, 38], [12, 44], [5, 43], [0, 39], [-5, 36]],
+    // Africa
+    [[-17, 15], [-13, 28], [-6, 36], [10, 37], [15, 32], [32, 31], [43, 12], [51, 12], [45, 2], [40, -10], [35, -24], [28, -33], [18, -34], [14, -22], [12, -6], [9, 4], [2, 6], [-8, 5], [-16, 11]],
+    // Madagascar
+    [[44, -25], [47, -25], [50, -14], [46, -15]],
+    // Eurasia (Asia + Arabian Peninsula + India + SE Asia)
+    [[28, 41], [36, 36], [35, 30], [43, 13], [59, 22], [55, 26], [49, 30], [58, 25], [68, 23], [77, 8], [80, 13], [88, 22], [94, 18], [98, 12], [103, 2], [104, 10], [109, 13], [108, 21], [120, 25], [122, 32], [118, 39], [126, 38], [129, 35], [131, 43], [141, 52], [138, 57], [152, 60], [162, 60], [174, 66], [165, 69], [135, 72], [105, 76], [72, 72], [58, 70], [42, 67], [32, 69], [32, 60], [36, 46]],
+    // Japan
+    [[130, 32], [135, 34], [140, 36], [142, 41], [145, 44], [140, 42], [137, 37], [132, 34]],
+    // Maritime SE Asia / Sumatra / Borneo / New Guinea
+    [[96, 5], [105, -6], [114, -8], [116, -2], [104, 1]],
+    [[109, -3], [118, -3], [118, 6], [110, 2]],
+    [[132, -2], [141, -3], [150, -10], [142, -9], [133, -4]],
+    // Australia
+    [[114, -22], [123, -16], [132, -12], [141, -13], [143, -11], [153, -26], [150, -37], [140, -38], [131, -32], [115, -34]],
+    // New Zealand
+    [[167, -46], [173, -41], [178, -37], [174, -42]],
+    // Antarctica strip
+    [[-180, -72], [-120, -73], [-60, -65], [-30, -75], [30, -70], [90, -68], [150, -72], [180, -72], [180, -90], [-180, -90]]
+  ];
+
+  const mapState = {
+    layer: "solar",
+    step: 48, // 08:00 UTC
+    playing: false,
+    playTimer: null,
+    selected: null, // { name, lat, lon }
+    particles: []
+  };
+
+  function utcStrFromStep(step) {
+    const mins = ((step % 144) + 144) % 144 * 10;
+    const hh = String(Math.floor(mins / 60)).padStart(2, "0");
+    const mm = String(mins % 60).padStart(2, "0");
+    return `${hh}:${mm}`;
+  }
+
+  function solarCosZ(latDeg, lonDeg, step) {
+    const utcH = (step * 10) / 60;
+    const declRad = (14 * Math.PI) / 180;
+    const latRad = (latDeg * Math.PI) / 180;
+    const subLon = (12 - utcH) * 15;
+    const haRad = ((lonDeg - subLon) * Math.PI) / 180;
+    return Math.sin(latRad) * Math.sin(declRad) + Math.cos(latRad) * Math.cos(declRad) * Math.cos(haRad);
+  }
+
+  function windVectorAt(latDeg, lonDeg, step) {
+    const t = (step / 144) * Math.PI * 2;
+    const latR = (latDeg * Math.PI) / 180;
+    const lonR = (lonDeg * Math.PI) / 180;
+    // Trade easterlies near equator, strong mid-latitude westerlies, polar easterlies
+    const absLat = Math.abs(latDeg);
+    let u = 0;
+    if (absLat < 28) {
+      u = -6.5 * Math.cos((absLat / 28) * (Math.PI / 2)) - 1.5;
+    } else if (absLat < 64) {
+      u = 9.5 * Math.sin(((absLat - 28) / 36) * Math.PI) + 2.5;
+    } else {
+      u = -4.0 * Math.sin(((absLat - 64) / 26) * Math.PI);
+    }
+    // Rossby waves + ocean storm track intensity
+    u += 2.6 * Math.cos(2 * lonR - t) * Math.cos(latR);
+    const v = 3.2 * Math.sin(3 * lonR + 0.7 * t) * Math.cos(latR) + 1.4 * Math.sin(2 * latR + lonR);
+    return { u, v, speed: Math.hypot(u, v) };
+  }
+
+  function fieldValueAt(latDeg, lonDeg, step, layer) {
+    const cosZ = solarCosZ(latDeg, lonDeg, step);
+    const w = windVectorAt(latDeg, lonDeg, step);
+    // Orographic / cloud activity modulation around Tibetan Plateau, tropics, storm tracks
+    const tibetProx = Math.exp(-((latDeg - 33) ** 2 / 140 + (lonDeg - 86) ** 2 / 320));
+    const cloudMod = 0.86 + 0.12 * Math.sin((lonDeg * 0.08) + (latDeg * 0.11) + step * 0.18);
+    if (layer === "solar") {
+      if (cosZ <= -0.02) return 0;
+      const c = Math.max(0, cosZ);
+      const ghi = 1090 * (1 + 0.12 * tibetProx) * c * Math.exp(-0.055 / Math.max(0.05, c)) * cloudMod;
+      return Math.max(0, Math.min(1180, ghi));
+    }
+    if (layer === "wind") {
+      return Math.max(0.5, Math.min(24, w.speed * (1 + 0.18 * tibetProx)));
+    }
+    // 10-Min Ramp Index (W/m² equivalent convective + gust ramp intensity)
+    const dayBoost = cosZ > 0 ? 180 * Math.pow(cosZ, 0.7) : 35;
+    const ramp = (dayBoost + w.speed * 14) * (1 + 0.45 * tibetProx) * (0.75 + 0.35 * Math.abs(Math.sin(lonDeg * 0.07 + step * 0.25)));
+    return Math.max(12, Math.min(420, ramp));
+  }
+
+  function formatFieldVal(val, layer) {
+    if (layer === "solar") return `${Math.round(val)} W/m²`;
+    if (layer === "wind") return `${val.toFixed(1)} m/s`;
+    return `${Math.round(val)} W/m² ramp`;
+  }
+
+  function colorForField(val, layer) {
+    if (layer === "solar") {
+      if (val <= 1) return "rgba(10, 18, 36, 0.42)";
+      const t = Math.min(1, val / 1000);
+      const r = Math.round(180 + 75 * t);
+      const g = Math.round(70 + 165 * t);
+      const b = Math.round(18 + 90 * Math.pow(t, 2));
+      return `rgba(${r}, ${g}, ${b}, ${(0.18 + 0.46 * t).toFixed(2)})`;
+    }
+    if (layer === "wind") {
+      const t = Math.min(1, val / 18);
+      const r = Math.round(14 + 150 * Math.pow(t, 1.8));
+      const g = Math.round(120 + 95 * (1 - Math.abs(t - 0.5) * 1.4));
+      const b = Math.round(215 + 35 * (1 - t));
+      return `rgba(${r}, ${g}, ${b}, ${(0.12 + 0.38 * t).toFixed(2)})`;
+    }
+    const t = Math.min(1, val / 360);
+    const r = Math.round(50 + 201 * t);
+    const g = Math.round(65 + 70 * (1 - t));
+    const b = Math.round(95 + 30 * (1 - t));
+    return `rgba(${r}, ${g}, ${b}, ${(0.10 + 0.50 * t).toFixed(2)})`;
+  }
+
+  function renderMapThermal() {
+    const canvas = document.getElementById("mapThermalCanvas");
+    if (!canvas || typeof canvas.getContext !== "function") return;
+    const rect = canvas.getBoundingClientRect();
+    const w = Math.max(640, Math.round(rect.width || 960));
+    const h = Math.max(360, Math.round(rect.height || 540));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    ctx.clearRect(0, 0, w, h);
+
+    // Subtle ocean gradient
+    const bgGrad = ctx.createLinearGradient(0, 0, 0, h);
+    bgGrad.addColorStop(0, "#071222");
+    bgGrad.addColorStop(0.5, "#0b1a30");
+    bgGrad.addColorStop(1, "#060f1d");
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Soft graticule lines
+    ctx.strokeStyle = "rgba(148, 163, 184, 0.08)";
+    ctx.lineWidth = 1;
+    [-60, -30, 0, 30, 60].forEach((lat) => {
+      const y = ((90 - lat) / 180) * h;
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.lineTo(w, y);
+      ctx.stroke();
+    });
+    [-120, -60, 0, 60, 120].forEach((lon) => {
+      const x = ((lon + 180) / 360) * w;
+      ctx.beginPath();
+      ctx.moveTo(x, 0);
+      ctx.lineTo(x, h);
+      ctx.stroke();
+    });
+
+    // Crisp continent silhouettes
+    ctx.fillStyle = "rgba(26, 41, 66, 0.92)";
+    ctx.strokeStyle = "rgba(148, 163, 184, 0.28)";
+    ctx.lineWidth = 1.1;
+    WORLD_POLYS.forEach((poly) => {
+      ctx.beginPath();
+      poly.forEach(([lon, lat], idx) => {
+        const x = ((lon + 180) / 360) * w;
+        const y = ((90 - lat) / 180) * h;
+        if (idx === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    });
+
+    // Thermal / Diurnal Glow Grid Overlay
+    const cols = 72;
+    const rows = 36;
+    const cw = w / cols;
+    const ch = h / rows;
+    for (let r = 0; r < rows; r++) {
+      const lat = 90 - ((r + 0.5) / rows) * 180;
+      for (let c = 0; c < cols; c++) {
+        const lon = -180 + ((c + 0.5) / cols) * 360;
+        const val = fieldValueAt(lat, lon, mapState.step, mapState.layer);
+        ctx.fillStyle = colorForField(val, mapState.layer);
+        ctx.fillRect(c * cw - 0.5, r * ch - 0.5, cw + 1, ch + 1);
+      }
+    }
+
+    // Crisp coastline highlight on top of glow
+    ctx.strokeStyle = "rgba(226, 232, 240, 0.22)";
+    ctx.lineWidth = 0.9;
+    WORLD_POLYS.forEach((poly) => {
+      ctx.beginPath();
+      poly.forEach(([lon, lat], idx) => {
+        const x = ((lon + 180) / 360) * w;
+        const y = ((90 - lat) / 180) * h;
+        if (idx === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.closePath();
+      ctx.stroke();
+    });
+
+    // Update legend HUD
+    const titleEl = document.getElementById("mapLayerTitle");
+    const barEl = document.getElementById("mapLegendBar");
+    const rangeEl = document.getElementById("mapLegendRange");
+    if (mapState.layer === "solar") {
+      titleEl.textContent = "Solar Irradiance";
+      barEl.className = "map-legend-bar solar";
+      rangeEl.textContent = "0 → 1100 W/m²";
+    } else if (mapState.layer === "wind") {
+      titleEl.textContent = "Wind Speed";
+      barEl.className = "map-legend-bar wind";
+      rangeEl.textContent = "0 → 22 m/s";
+    } else {
+      titleEl.textContent = "10-Min Ramp Risk";
+      barEl.className = "map-legend-bar ramp";
+      rangeEl.textContent = "Calm → Extreme";
+    }
+  }
+
+  function initParticles(count) {
+    mapState.particles = [];
+    for (let i = 0; i < count; i++) {
+      mapState.particles.push({
+        lon: -180 + Math.random() * 360,
+        lat: -75 + Math.random() * 150,
+        age: Math.floor(Math.random() * 80),
+        maxAge: 55 + Math.floor(Math.random() * 45)
+      });
+    }
+  }
+
+  function stepParticles() {
+    const canvas = document.getElementById("mapParticleCanvas");
+    if (canvas && typeof canvas.getContext === "function") {
+      const rect = canvas.getBoundingClientRect();
+      const w = Math.max(640, Math.round(rect.width || 960));
+      const h = Math.max(360, Math.round(rect.height || 540));
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+      }
+      const ctx = canvas.getContext("2d");
+      if (ctx) {
+        if (mapState.layer === "solar") {
+          // Subtle faint solar-zenith contour breeze; keep Solar crisp and calm
+          ctx.clearRect(0, 0, w, h);
+        } else {
+          ctx.globalCompositeOperation = "destination-in";
+          ctx.fillStyle = "rgba(0, 0, 0, 0.88)";
+          ctx.fillRect(0, 0, w, h);
+          ctx.globalCompositeOperation = "source-over";
+
+          const speedScale = mapState.layer === "ramp" ? 0.19 : 0.14;
+          ctx.lineWidth = mapState.layer === "ramp" ? 1.5 : 1.25;
+
+          for (let i = 0; i < mapState.particles.length; i++) {
+            const p = mapState.particles[i];
+            const x0 = ((p.lon + 180) / 360) * w;
+            const y0 = ((90 - p.lat) / 180) * h;
+
+            const vec = windVectorAt(p.lat, p.lon, mapState.step);
+            p.lon += vec.u * speedScale;
+            p.lat += vec.v * speedScale * 0.7;
+            p.age++;
+
+            if (p.lon > 180) p.lon -= 360;
+            if (p.lon < -180) p.lon += 360;
+            if (p.lat > 78 || p.lat < -78 || p.age > p.maxAge) {
+              p.lon = -180 + Math.random() * 360;
+              p.lat = -74 + Math.random() * 148;
+              p.age = 0;
+              continue;
+            }
+
+            const x1 = ((p.lon + 180) / 360) * w;
+            const y1 = ((90 - p.lat) / 180) * h;
+            if (Math.abs(x1 - x0) > w * 0.3) continue;
+
+            const alpha = Math.min(0.85, 0.25 + (vec.speed / 16) * 0.6);
+            ctx.strokeStyle =
+              mapState.layer === "ramp"
+                ? `rgba(251, 146, 60, ${alpha.toFixed(2)})`
+                : `rgba(125, 211, 252, ${alpha.toFixed(2)})`;
+            ctx.beginPath();
+            ctx.moveTo(x0, y0);
+            ctx.lineTo(x1, y1);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+    if (typeof window.requestAnimationFrame === "function") {
+      window.requestAnimationFrame(stepParticles);
+    }
+  }
+
+  function renderMapPins() {
+    const pinsLayer = document.getElementById("mapPinsLayer");
+    pinsLayer.innerHTML = MAP_HOTSPOTS.map((spot) => {
+      const leftPct = ((spot.lon + 180) / 360) * 100;
+      const topPct = ((90 - spot.lat) / 180) * 100;
+      const isAct = mapState.selected && mapState.selected.name === spot.name;
+      return `
+        <button type="button" class="map-pin ${isAct ? "active" : ""}" data-spot-id="${spot.id}" style="left:${leftPct.toFixed(2)}%;top:${topPct.toFixed(2)}%;">
+          <span class="map-pin-dot"></span>
+          <span>${spot.name}</span>
+        </button>`;
+    }).join("");
+
+    pinsLayer.querySelectorAll(".map-pin").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const spot = MAP_HOTSPOTS.find((x) => x.id === btn.dataset.spotId);
+        if (spot) {
+          mapState.selected = { ...spot };
+          renderMapPins();
+          renderMapPopup();
+        }
+      });
+    });
+  }
+
+  function renderMapPopup() {
+    const popup = document.getElementById("mapPopup");
+    if (!mapState.selected) {
+      popup.classList.add("hidden");
+      return;
+    }
+    popup.classList.remove("hidden");
+    const { name, lat, lon } = mapState.selected;
+    const latStr = `${Math.abs(lat).toFixed(1)}°${lat >= 0 ? "N" : "S"}`;
+    const lonStr = `${Math.abs(lon).toFixed(1)}°${lon >= 0 ? "E" : "W"}`;
+    document.getElementById("mapPopupName").textContent = name;
+    document.getElementById("mapPopupCoords").textContent = `${latStr}, ${lonStr} · ${utcStrFromStep(mapState.step)} UTC`;
+
+    const currVal = fieldValueAt(lat, lon, mapState.step, mapState.layer);
+    document.getElementById("mapPopupVal").textContent = formatFieldVal(currVal, mapState.layer);
+
+    // 6-hour sparkline centered on current UTC step (-18..+18 ten-min steps)
+    const svg = document.getElementById("mapPopupSvg");
+    const steps = [];
+    const scVals = [];
+    const linVals = [];
+    for (let d = -18; d <= 18; d++) {
+      const s = (mapState.step + d + 144) % 144;
+      steps.push(s);
+      const base = fieldValueAt(lat, lon, s, mapState.layer);
+      const subNoise = base > 2 ? Math.sin(s * 0.95 + lat * 0.3) * 0.09 * base + Math.cos(s * 1.7 + lon * 0.2) * 0.06 * base : 0;
+      const sc = mapState.layer === "solar" && base <= 1 ? 0 : Math.max(0, base + subNoise);
+      scVals.push(sc);
+      linVals.push(base);
+    }
+    const maxV = Math.max(10, ...scVals, ...linVals) * 1.12;
+    const W = 236;
+    const H = 68;
+    const sx = (i) => 6 + (i / (steps.length - 1)) * (W - 12);
+    const sy = (v) => H - 8 - (v / maxV) * (H - 16);
+
+    const linPts = linVals.map((v, i) => `${sx(i).toFixed(1)},${sy(v).toFixed(1)}`).join(" ");
+    const scPts = scVals.map((v, i) => `${sx(i).toFixed(1)},${sy(v).toFixed(1)}`).join(" ");
+    const cx = sx(18);
+    const cy = sy(scVals[18]);
+
+    svg.innerHTML = `
+      <line x1="6" y1="${H - 8}" x2="${W - 6}" y2="${H - 8}" stroke="rgba(255,255,255,0.12)" />
+      <polyline points="${linPts}" fill="none" stroke="#94a3b8" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="4 3" />
+      <polyline points="${scPts}" fill="none" stroke="#fb7185" stroke-width="2.1" stroke-linejoin="round" />
+      <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="3.6" fill="#ffffff" stroke="#fb7185" stroke-width="1.6" />
+    `;
+  }
+
+  function initGlobalMap() {
+    const viewport = document.getElementById("globeViewport");
+    const slider = document.getElementById("mapTimeSlider");
+    const readout = document.getElementById("mapTimeReadout");
+    const playBtn = document.getElementById("mapPlayBtn");
+
+    function updateTime(step) {
+      mapState.step = ((step % 144) + 144) % 144;
+      slider.value = String(mapState.step);
+      readout.textContent = `${utcStrFromStep(mapState.step)} UTC`;
+      renderMapThermal();
+      renderMapPopup();
+    }
+
+    document.querySelectorAll("[data-map-layer]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        mapState.layer = btn.dataset.mapLayer;
+        document.querySelectorAll("[data-map-layer]").forEach((b) => b.classList.toggle("active", b === btn));
+        renderMapThermal();
+        renderMapPopup();
+      });
+    });
+
+    slider.addEventListener("input", (e) => {
+      e.stopPropagation();
+      updateTime(Number(e.target.value));
+    });
+    document.querySelector(".map-timeline-bar").addEventListener("click", (e) => e.stopPropagation());
+    document.getElementById("mapPopup").addEventListener("click", (e) => e.stopPropagation());
+    document.getElementById("mapPopupClose").addEventListener("click", (e) => {
+      e.stopPropagation();
+      mapState.selected = null;
+      renderMapPins();
+      renderMapPopup();
+    });
+
+    playBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      mapState.playing = !mapState.playing;
+      playBtn.textContent = mapState.playing ? "❚❚" : "▶";
+      if (mapState.playing) {
+        mapState.playTimer = setInterval(() => updateTime(mapState.step + 1), 160);
+      } else {
+        clearInterval(mapState.playTimer);
+        mapState.playTimer = null;
+      }
+    });
+
+    viewport.addEventListener("click", (ev) => {
+      const rect = viewport.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const fx = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
+      const fy = Math.max(0, Math.min(1, (ev.clientY - rect.top) / rect.height));
+      const lon = -180 + fx * 360;
+      const lat = 90 - fy * 180;
+      mapState.selected = { name: "Custom Point", lat, lon };
+      renderMapPins();
+      renderMapPopup();
+    });
+
+    if (typeof window.addEventListener === "function") {
+      window.addEventListener("resize", renderMapThermal);
+    }
+
+    initParticles(380);
+    renderMapPins();
+    updateTime(mapState.step);
+    stepParticles();
+  }
+
+  initGlobalMap();
   initPlayground();
   initCases();
   initGallery();
