@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SphereClimate-10 | 10-Minute Global Weather Foresight</title>
   <meta name="description" content="Turning hourly global weather into 10-minute renewable energy foresight. GlobalMet-10 benchmark and SphereClimate-10 generative downscaling." />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -95,26 +96,25 @@
         </div>
 
         <div id="globeViewport" class="globe-viewport">
+          <div id="leafletMap" class="leaflet-map-host" aria-label="Interactive global weather map"></div>
           <canvas id="mapThermalCanvas" class="globe-canvas" aria-hidden="true"></canvas>
-          <canvas id="mapParticleCanvas" class="globe-canvas" aria-hidden="true"></canvas>
-          <div id="mapPinsLayer" class="globe-pins" aria-label="Global climate hotspots"></div>
+          <canvas id="mapParticleCanvas" class="globe-canvas globe-particles" aria-hidden="true"></canvas>
 
-          <!-- Top-left scale indicator -->
-          <div class="map-hud-legend" aria-hidden="true">
-            <span id="mapLayerTitle">Solar Irradiance</span>
-            <span id="mapLegendBar" class="map-legend-bar solar"></span>
-            <span id="mapLegendRange" class="map-legend-range">0 → 1100 W/m²</span>
+          <!-- Top-left subtle layer status pill -->
+          <div class="map-hud-badge" aria-hidden="true">
+            <span class="map-hud-dot"></span>
+            <span id="mapLayerTitle">10m Wind Streamlines</span>
           </div>
 
-          <!-- Right-side floating vertical layer switcher -->
-          <div class="map-layer-dock" role="tablist" aria-label="Map layer selector">
-            <button type="button" class="map-layer-btn active" data-map-layer="solar">
+          <!-- Right-side Windy vertical layer rail -->
+          <div id="mapLayerDock" class="map-layer-dock" role="tablist" aria-label="Map layer selector">
+            <button type="button" class="map-layer-btn active" data-map-layer="wind">
+              <span class="map-layer-ico" aria-hidden="true">≈</span>
+              <span>Wind</span>
+            </button>
+            <button type="button" class="map-layer-btn" data-map-layer="solar">
               <span class="map-layer-ico" aria-hidden="true">☀</span>
               <span>Solar GHI</span>
-            </button>
-            <button type="button" class="map-layer-btn" data-map-layer="wind">
-              <span class="map-layer-ico" aria-hidden="true">≈</span>
-              <span>Wind Speed</span>
             </button>
             <button type="button" class="map-layer-btn" data-map-layer="ramp">
               <span class="map-layer-ico" aria-hidden="true">⚡</span>
@@ -122,8 +122,8 @@
             </button>
           </div>
 
-          <!-- Click-to-inspect glass popup -->
-          <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Location 10-minute inspection">
+          <!-- Bottom-left click-to-inspect 10-min meteogram card -->
+          <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Location 10-minute meteogram">
             <div class="map-popup-head">
               <div>
                 <div id="mapPopupName" class="map-popup-name">—</div>
@@ -132,17 +132,30 @@
               <button id="mapPopupClose" type="button" class="map-popup-close" aria-label="Close popup">×</button>
             </div>
             <div id="mapPopupVal" class="map-popup-val">—</div>
-            <svg id="mapPopupSvg" class="map-popup-svg" viewBox="0 0 236 68" role="img" aria-label="6-hour local 10-minute sparkline"></svg>
+            <svg id="mapPopupSvg" class="map-popup-svg" viewBox="0 0 248 72" role="img" aria-label="6-hour local 10-minute meteogram"></svg>
             <div class="map-popup-legend">
               <span><i style="background:#fb7185;"></i>SphereClimate-10</span>
               <span><i style="background:#94a3b8;opacity:0.75;"></i>Linear</span>
             </div>
           </div>
 
-          <!-- Bottom floating 10-minute UTC timeline scrubber -->
-          <div class="map-timeline-bar">
+          <!-- Bottom-right continuous Windy color scale legend -->
+          <div id="mapScaleLegend" class="map-scale-legend" aria-hidden="true">
+            <div id="mapScaleBar" class="map-scale-bar wind"></div>
+            <div id="mapScaleTicks" class="map-scale-ticks">
+              <span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25 m/s</span>
+            </div>
+          </div>
+
+          <!-- Bottom full-width Windy timeline bar -->
+          <div id="mapTimelineBar" class="map-timeline-bar">
             <button id="mapPlayBtn" type="button" class="map-play-btn" aria-label="Play or pause 10-minute timeline">▶</button>
-            <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="143" step="1" value="48" aria-label="UTC time in 10-minute steps" />
+            <div class="map-timeline-track">
+              <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="143" step="1" value="48" aria-label="UTC time in 10-minute steps" />
+              <div class="map-timeline-ticks" aria-hidden="true">
+                <span>00</span><span>03</span><span>06</span><span>09</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24 UTC</span>
+              </div>
+            </div>
             <span id="mapTimeReadout" class="map-time-readout">08:00 UTC</span>
           </div>
         </div>
@@ -333,6 +346,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite">Copied to clipboard</div>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js"></script>
 </body>
 </html>
