@@ -49,7 +49,7 @@
 ## 🎬 Research Logic Explainer Video (English Voiceover · EN/ZH Bilingual Subtitles)
 
 <p align="center">
-  <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic-1080p.mp4">
+  <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4">
     <img src="docs/assets/video_poster.jpg" alt="Watch SphereClimate-10 Research Logic Video (1080p, English Voiceover, EN/ZH Subtitles)" width="88%">
   </a>
   <br>
