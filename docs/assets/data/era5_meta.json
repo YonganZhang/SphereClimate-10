@@ -1,0 +1,1 @@
+{"shape":[9,180,360],"models":["Linear","Cubic","MLP","DLinear","PatchTST","TimesNet","iTransformer","SAITS","SphereClimate-10"],"blind_means":[0.02764,0.02422,0.02291,0.02384,0.02241,0.02377,0.02263,0.02426,0.0205],"vmin":0.006276290863752365,"vmax":0.08604154735803604,"scale":0.0003140364428908806,"sentinel":255,"lat0":-89.5,"lon0":-179.5,"blind_cells":58320,"train_cells":6480}

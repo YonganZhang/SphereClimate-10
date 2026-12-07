@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SphereClimate-10 | 10-Minute Global Weather Foresight</title>
   <meta name="description" content="Turning hourly global weather into 10-minute renewable energy foresight. GlobalMet-10 benchmark and SphereClimate-10 generative downscaling." />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -85,52 +84,52 @@
       </div>
     </section>
 
-    <!-- Section 2.5: Windy-Style Global 10-Minute Viewport -->
+    <!-- Section 2.5: Real 58,320-Cell Global Error Arena -->
     <section id="global-map" class="band band-primary">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Global 10-Minute Pulse</h2>
+          <h2 class="section-title">Global 58,320-Cell Error Arena</h2>
           <p class="section-subtitle">
-            Scrub through 24 hours of planetary solar cycles, wind streams, and ramp extremes, or click anywhere to inspect.
+            Real 2020 ARCO-ERA5 1° × 1° blind generalization errors across 9 models. Click any grid cell to inspect live rankings.
           </p>
         </div>
 
         <div id="globeViewport" class="globe-viewport">
-          <div id="leafletMap" class="leaflet-map-host" aria-label="Interactive global weather map"></div>
           <canvas id="mapThermalCanvas" class="globe-canvas" aria-hidden="true"></canvas>
-          <canvas id="mapParticleCanvas" class="globe-canvas globe-particles" aria-hidden="true"></canvas>
+          <canvas id="mapVectorCanvas" class="globe-canvas globe-vectors" aria-label="Interactive global model error map"></canvas>
 
-          <!-- Top-left Basemap Switcher + Layer Badge -->
+          <!-- Top-left Station Toggle, Zoom & Status -->
           <div id="mapTopBar" class="map-top-left-bar">
-            <div id="mapBasemapSwitch" class="map-basemap-switch" role="group" aria-label="Basemap style">
-              <button type="button" class="map-base-btn active" data-basemap="dark">Dark</button>
-              <button type="button" class="map-base-btn" data-basemap="satellite">Satellite</button>
-              <button type="button" class="map-base-btn" data-basemap="terrain">Terrain</button>
+            <button id="btnToggleStations" type="button" class="map-pill-btn">Show 477 Stations</button>
+            <div class="map-zoom-group" role="group" aria-label="Map zoom controls">
+              <button id="mapZoomIn" type="button" class="map-zoom-btn" aria-label="Zoom in">+</button>
+              <button id="mapZoomOut" type="button" class="map-zoom-btn" aria-label="Zoom out">−</button>
+              <button id="mapZoomReset" type="button" class="map-zoom-btn" aria-label="Reset map view">↺</button>
             </div>
             <div class="map-hud-badge" aria-hidden="true">
               <span class="map-hud-dot"></span>
-              <span id="mapLayerTitle">10m Wind Streamlines</span>
+              <span id="mapLayerTitle">SphereClimate-10 · 0.02050 NMAE (#1)</span>
             </div>
           </div>
 
-          <!-- Right-side Windy vertical layer rail -->
-          <div id="mapLayerDock" class="map-layer-dock" role="tablist" aria-label="Map layer selector">
-            <button type="button" class="map-layer-btn active" data-map-layer="wind">
-              <span class="map-layer-ico" aria-hidden="true">≈</span>
-              <span>Wind</span>
+          <!-- Right-side 4-view real scientific layer switcher -->
+          <div id="mapLayerDock" class="map-layer-dock" role="tablist" aria-label="Global error map views">
+            <button type="button" class="map-layer-btn active" data-map-layer="sc10">
+              <span>SphereClimate-10 Error</span>
             </button>
-            <button type="button" class="map-layer-btn" data-map-layer="solar">
-              <span class="map-layer-ico" aria-hidden="true">☀</span>
-              <span>Solar GHI</span>
+            <button type="button" class="map-layer-btn" data-map-layer="gain_linear">
+              <span>vs. Linear Gain</span>
             </button>
-            <button type="button" class="map-layer-btn" data-map-layer="ramp">
-              <span class="map-layer-ico" aria-hidden="true">⚡</span>
-              <span>10-Min Ramp</span>
+            <button type="button" class="map-layer-btn" data-map-layer="gain_patchtst">
+              <span>vs. PatchTST Gain</span>
+            </button>
+            <button type="button" class="map-layer-btn" data-map-layer="linear">
+              <span>Linear Baseline Error</span>
             </button>
           </div>
 
-          <!-- Bottom-left click-to-inspect 10-min meteogram card -->
-          <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Location 10-minute meteogram">
+          <!-- Bottom-left Click-any-cell 9-model ranking popup -->
+          <div id="mapPopup" class="map-popup hidden" role="dialog" aria-label="Cell 9-model error ranking">
             <div class="map-popup-head">
               <div>
                 <div id="mapPopupName" class="map-popup-name">—</div>
@@ -138,39 +137,17 @@
               </div>
               <button id="mapPopupClose" type="button" class="map-popup-close" aria-label="Close popup">×</button>
             </div>
-            <div id="mapPopupVal" class="map-popup-val">—</div>
-            <svg id="mapPopupSvg" class="map-popup-svg" viewBox="0 0 248 72" role="img" aria-label="6-hour local 10-minute meteogram"></svg>
-            <div class="map-popup-legend">
-              <span><i style="background:#fb7185;"></i>SphereClimate-10</span>
-              <span><i style="background:#94a3b8;opacity:0.75;"></i>Linear</span>
-            </div>
+            <div id="mapPopupBadgeRow" class="map-popup-badges"></div>
+            <div id="mapPopupBars" class="map-popup-bars"></div>
           </div>
 
-          <!-- Bottom-right continuous Windy color scale legend -->
+          <!-- Bottom-right continuous color scale bar -->
           <div id="mapScaleLegend" class="map-scale-legend" aria-hidden="true">
-            <div id="mapScaleBar" class="map-scale-bar wind"></div>
+            <div id="mapScaleLabel" class="map-scale-title">Blind Cell NMAE (lower is better)</div>
+            <div id="mapScaleBar" class="map-scale-bar nmae"></div>
             <div id="mapScaleTicks" class="map-scale-ticks">
-              <span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25 m/s</span>
+              <span>0.000</span><span>0.014</span><span>0.028</span><span>0.042</span><span>0.055</span>
             </div>
-          </div>
-
-          <!-- Bottom full-width 96-hour (4-day) Windy timeline bar -->
-          <div id="mapTimelineBar" class="map-timeline-bar">
-            <button id="mapPlayBtn" type="button" class="map-play-btn" aria-label="Play or pause 96-hour timeline">▶</button>
-            <button id="mapSpeedBtn" type="button" class="map-speed-btn" aria-label="Toggle playback speed">1×</button>
-            <div class="map-timeline-track">
-              <div class="map-day-pills" role="group" aria-label="Forecast day">
-                <button type="button" class="map-day-pill active" data-day="0">Day 1</button>
-                <button type="button" class="map-day-pill" data-day="1">Day 2</button>
-                <button type="button" class="map-day-pill" data-day="2">Day 3</button>
-                <button type="button" class="map-day-pill" data-day="3">Day 4</button>
-              </div>
-              <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="575" step="1" value="48" aria-label="96-hour UTC timeline in 10-minute steps" />
-              <div class="map-timeline-ticks" aria-hidden="true">
-                <span>00h</span><span>24h</span><span>48h</span><span>72h</span><span>96h UTC</span>
-              </div>
-            </div>
-            <span id="mapTimeReadout" class="map-time-readout">D1 · 08:00 UTC</span>
           </div>
         </div>
       </div>
@@ -180,9 +157,9 @@
     <section id="playground" class="band band-alt">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Interactive 10-Minute Playground</h2>
+          <h2 class="section-title">Interactive Analytical Clear-Sky Bridge &amp; Stochastic Flow Sandbox</h2>
           <p class="section-subtitle">
-            Adjust hourly anchors or climate cues to watch 16 calibrated 10-minute trajectories respond live.
+            Adjust hourly anchors or climate regime cues to watch 16 calibrated 10-minute trajectories respond live.
           </p>
         </div>
 
@@ -360,7 +337,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite">Copied to clipboard</div>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js"></script>
 </body>
 </html>
