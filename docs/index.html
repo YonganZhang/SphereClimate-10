@@ -100,10 +100,17 @@
           <canvas id="mapThermalCanvas" class="globe-canvas" aria-hidden="true"></canvas>
           <canvas id="mapParticleCanvas" class="globe-canvas globe-particles" aria-hidden="true"></canvas>
 
-          <!-- Top-left subtle layer status pill -->
-          <div class="map-hud-badge" aria-hidden="true">
-            <span class="map-hud-dot"></span>
-            <span id="mapLayerTitle">10m Wind Streamlines</span>
+          <!-- Top-left Basemap Switcher + Layer Badge -->
+          <div id="mapTopBar" class="map-top-left-bar">
+            <div id="mapBasemapSwitch" class="map-basemap-switch" role="group" aria-label="Basemap style">
+              <button type="button" class="map-base-btn active" data-basemap="dark">Dark</button>
+              <button type="button" class="map-base-btn" data-basemap="satellite">Satellite</button>
+              <button type="button" class="map-base-btn" data-basemap="terrain">Terrain</button>
+            </div>
+            <div class="map-hud-badge" aria-hidden="true">
+              <span class="map-hud-dot"></span>
+              <span id="mapLayerTitle">10m Wind Streamlines</span>
+            </div>
           </div>
 
           <!-- Right-side Windy vertical layer rail -->
@@ -147,16 +154,23 @@
             </div>
           </div>
 
-          <!-- Bottom full-width Windy timeline bar -->
+          <!-- Bottom full-width 96-hour (4-day) Windy timeline bar -->
           <div id="mapTimelineBar" class="map-timeline-bar">
-            <button id="mapPlayBtn" type="button" class="map-play-btn" aria-label="Play or pause 10-minute timeline">▶</button>
+            <button id="mapPlayBtn" type="button" class="map-play-btn" aria-label="Play or pause 96-hour timeline">▶</button>
+            <button id="mapSpeedBtn" type="button" class="map-speed-btn" aria-label="Toggle playback speed">1×</button>
             <div class="map-timeline-track">
-              <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="143" step="1" value="48" aria-label="UTC time in 10-minute steps" />
+              <div class="map-day-pills" role="group" aria-label="Forecast day">
+                <button type="button" class="map-day-pill active" data-day="0">Day 1</button>
+                <button type="button" class="map-day-pill" data-day="1">Day 2</button>
+                <button type="button" class="map-day-pill" data-day="2">Day 3</button>
+                <button type="button" class="map-day-pill" data-day="3">Day 4</button>
+              </div>
+              <input id="mapTimeSlider" class="map-time-slider" type="range" min="0" max="575" step="1" value="48" aria-label="96-hour UTC timeline in 10-minute steps" />
               <div class="map-timeline-ticks" aria-hidden="true">
-                <span>00</span><span>03</span><span>06</span><span>09</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24 UTC</span>
+                <span>00h</span><span>24h</span><span>48h</span><span>72h</span><span>96h UTC</span>
               </div>
             </div>
-            <span id="mapTimeReadout" class="map-time-readout">08:00 UTC</span>
+            <span id="mapTimeReadout" class="map-time-readout">D1 · 08:00 UTC</span>
           </div>
         </div>
       </div>

@@ -1236,13 +1236,40 @@
     ])
   };
 
+  const TOTAL_FORECAST_STEPS = 576; // 96 hours * 6 steps/hr (4 days)
+
+  const BASEMAP_CFG = {
+    dark: {
+      url: "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png",
+      labels: "https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png",
+      subdomains: "abcd",
+      attr: "&copy; OpenStreetMap &copy; CARTO"
+    },
+    satellite: {
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      labels: "https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png",
+      subdomains: null,
+      attr: "Tiles &copy; Esri &amp; CARTO"
+    },
+    terrain: {
+      url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png",
+      labels: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png",
+      subdomains: "abcd",
+      attr: "&copy; OpenStreetMap &copy; CARTO"
+    }
+  };
+
   const mapState = {
     layer: "wind",
-    step: 48, // 08:00 UTC
+    basemap: "dark",
+    step: 48, // Day 1 · 08:00 UTC
+    speed: 1, // 1x or 3x
     playing: false,
     playTimer: null,
     selected: null,
     leafletMap: null,
+    baseLayer: null,
+    labelsLayer: null,
     hotspotMarkers: [],
     customMarker: null,
     moveRaf: 0,
@@ -1254,14 +1281,16 @@
   }
 
   function utcStrFromStep(step) {
-    const mins = (((step % 144) + 144) % 144) * 10;
+    const s = ((step % TOTAL_FORECAST_STEPS) + TOTAL_FORECAST_STEPS) % TOTAL_FORECAST_STEPS;
+    const day = Math.floor(s / 144) + 1;
+    const mins = (s % 144) * 10;
     const hh = String(Math.floor(mins / 60)).padStart(2, "0");
     const mm = String(mins % 60).padStart(2, "0");
-    return `${hh}:${mm}`;
+    return `D${day} · ${hh}:${mm}`;
   }
 
   function solarCosZ(latDeg, lonDeg, step) {
-    const utcH = (step * 10) / 60;
+    const utcH = ((step % 144) * 10) / 60;
     const declRad = (14 * Math.PI) / 180;
     const latRad = (latDeg * Math.PI) / 180;
     const subLon = (12 - utcH) * 15;
@@ -1552,7 +1581,7 @@
     const scVals = [];
     const linVals = [];
     for (let d = -18; d <= 18; d++) {
-      const s = (mapState.step + d + 144) % 144;
+      const s = (mapState.step + d + TOTAL_FORECAST_STEPS) % TOTAL_FORECAST_STEPS;
       steps.push(s);
       const base = fieldValueAt(lat, lon, s, mapState.layer);
       const subNoise = base > 2 ? Math.sin(s * 0.95 + lat * 0.3) * 0.09 * base + Math.cos(s * 1.7 + lon * 0.2) * 0.06 * base : 0;
@@ -1583,13 +1612,43 @@
     const slider = document.getElementById("mapTimeSlider");
     const readout = document.getElementById("mapTimeReadout");
     const playBtn = document.getElementById("mapPlayBtn");
+    const speedBtn = document.getElementById("mapSpeedBtn");
 
     function updateTime(step) {
-      mapState.step = ((step % 144) + 144) % 144;
+      mapState.step = ((step % TOTAL_FORECAST_STEPS) + TOTAL_FORECAST_STEPS) % TOTAL_FORECAST_STEPS;
       slider.value = String(mapState.step);
       readout.textContent = `${utcStrFromStep(mapState.step)} UTC`;
+      const activeDay = Math.floor(mapState.step / 144);
+      document.querySelectorAll("[data-day]").forEach((b) => {
+        b.classList.toggle("active", Number(b.dataset.day) === activeDay);
+      });
       renderMapThermal();
       renderMapPopup();
+    }
+
+    function applyBasemap(mode) {
+      mapState.basemap = mode;
+      document.querySelectorAll("[data-basemap]").forEach((b) => b.classList.toggle("active", b.dataset.basemap === mode));
+      const map = mapState.leafletMap;
+      if (!map || typeof L === "undefined") return;
+      const cfg = BASEMAP_CFG[mode] || BASEMAP_CFG.dark;
+      if (mapState.baseLayer) map.removeLayer(mapState.baseLayer);
+      if (mapState.labelsLayer) map.removeLayer(mapState.labelsLayer);
+
+      const baseOpts = { attribution: cfg.attr, maxZoom: 19 };
+      if (cfg.subdomains) baseOpts.subdomains = cfg.subdomains;
+      mapState.baseLayer = L.tileLayer(cfg.url, baseOpts).addTo(map);
+      mapState.labelsLayer = L.tileLayer(cfg.labels, {
+        pane: "labelsPane",
+        subdomains: "abcd",
+        maxZoom: 19
+      }).addTo(map);
+    }
+
+    function startPlayback() {
+      if (mapState.playTimer) clearInterval(mapState.playTimer);
+      const intervalMs = mapState.speed === 3 ? 60 : 180;
+      mapState.playTimer = setInterval(() => updateTime(mapState.step + 1), intervalMs);
     }
 
     if (typeof L !== "undefined") {
@@ -1601,15 +1660,15 @@
         worldCopyJump: true,
         zoomControl: true
       });
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-        attribution: "&copy; OpenStreetMap &copy; CARTO",
-        subdomains: "abcd",
-        maxZoom: 19
-      }).addTo(map);
+      const labelsPane = map.createPane("labelsPane");
+      labelsPane.style.zIndex = "450";
+      labelsPane.style.pointerEvents = "none";
+
       mapState.leafletMap = map;
+      applyBasemap(mapState.basemap);
 
       // Prevent clicks/scrolls inside floating UI panels from panning/clicking the map
-      ["mapLayerDock", "mapTimelineBar", "mapPopup", "mapScaleLegend"].forEach((id) => {
+      ["mapTopBar", "mapLayerDock", "mapTimelineBar", "mapPopup", "mapScaleLegend"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) {
           L.DomEvent.disableClickPropagation(el);
@@ -1659,6 +1718,21 @@
       });
     }
 
+    document.querySelectorAll("[data-basemap]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        applyBasemap(btn.dataset.basemap);
+      });
+    });
+
+    document.querySelectorAll("[data-day]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const dayIdx = Number(btn.dataset.day);
+        updateTime(dayIdx * 144 + (mapState.step % 144));
+      });
+    });
+
     document.querySelectorAll("[data-map-layer]").forEach((btn) => {
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -1685,12 +1759,20 @@
       renderMapPopup();
     });
 
+    speedBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      mapState.speed = mapState.speed === 1 ? 3 : 1;
+      speedBtn.textContent = `${mapState.speed}×`;
+      speedBtn.classList.toggle("fast", mapState.speed === 3);
+      if (mapState.playing) startPlayback();
+    });
+
     playBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       mapState.playing = !mapState.playing;
       playBtn.textContent = mapState.playing ? "❚❚" : "▶";
       if (mapState.playing) {
-        mapState.playTimer = setInterval(() => updateTime(mapState.step + 1), 160);
+        startPlayback();
       } else {
         clearInterval(mapState.playTimer);
         mapState.playTimer = null;

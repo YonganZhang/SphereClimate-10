@@ -420,12 +420,48 @@ footer[id] {
   100% { box-shadow: 0 0 0 0 rgba(255, 107, 53, 0); }
 }
 
-/* Top-Left Subtle Layer Badge */
-.map-hud-badge {
+/* Top-Left Basemap Switcher + Subtle Layer Badge */
+.map-top-left-bar {
   position: absolute;
   top: 16px;
   left: 16px;
-  z-index: 450;
+  z-index: 650;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.map-basemap-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(10, 17, 29, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+.map-base-btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.map-base-btn:hover {
+  color: #ffffff;
+}
+.map-base-btn.active {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-weight: 600;
+}
+.map-hud-badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -454,7 +490,7 @@ footer[id] {
   top: 50%;
   right: 16px;
   transform: translateY(-50%);
-  z-index: 450;
+  z-index: 650;
   display: flex;
   flex-direction: column;
   gap: 5px;
@@ -499,8 +535,8 @@ footer[id] {
 .map-popup {
   position: absolute;
   left: 16px;
-  bottom: 78px;
-  z-index: 460;
+  bottom: 94px;
+  z-index: 660;
   width: 276px;
   padding: 14px 16px;
   border-radius: 18px;
@@ -583,8 +619,8 @@ footer[id] {
 .map-scale-legend {
   position: absolute;
   right: 16px;
-  bottom: 78px;
-  z-index: 450;
+  bottom: 94px;
+  z-index: 650;
   padding: 7px 12px;
   border-radius: 12px;
   background: rgba(10, 17, 29, 0.76);
@@ -616,19 +652,19 @@ footer[id] {
   color: rgba(255, 255, 255, 0.78);
 }
 
-/* Bottom Full-Width Windy Timeline Bar */
+/* Bottom Full-Width 96-Hour Windy Timeline Bar */
 .map-timeline-bar {
   position: absolute;
   left: 16px;
   right: 16px;
   bottom: 14px;
-  z-index: 460;
+  z-index: 660;
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 8px 16px;
+  gap: 10px;
+  padding: 8px 14px;
   border-radius: 16px;
-  background: rgba(10, 17, 29, 0.80);
+  background: rgba(10, 17, 29, 0.82);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.16);
@@ -654,11 +690,53 @@ footer[id] {
   transform: scale(1.06);
   filter: brightness(1.08);
 }
+.map-speed-btn {
+  padding: 5px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.10);
+  color: #f8fafc;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+.map-speed-btn:hover,
+.map-speed-btn.fast {
+  background: rgba(255, 107, 53, 0.25);
+  border-color: #ff6b35;
+}
 .map-timeline-track {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
+}
+.map-day-pills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.map-day-pill {
+  border: none;
+  border-radius: 6px;
+  padding: 2px 6px;
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.68rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+.map-day-pill:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.14);
+}
+.map-day-pill.active {
+  background: rgba(255, 107, 53, 0.28);
+  color: #ffffff;
 }
 .map-time-slider {
   width: 100%;
@@ -676,13 +754,13 @@ footer[id] {
 }
 .map-time-readout {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   color: #ffffff;
-  padding: 5px 10px;
+  padding: 6px 10px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.10);
-  min-width: 84px;
+  min-width: 108px;
   text-align: center;
 }
 
@@ -1274,10 +1352,11 @@ pre.bibtex-pre {
   .floating-kpi + .floating-kpi, .case-headline + .case-headline { border-left: none; border-top: 1px solid var(--hairline); padding: 16px 0 0; }
   .segmented-3 { display: grid; grid-template-columns: 1fr; width: 100%; }
   .fig-strip { grid-template-columns: 1fr; }
-  .globe-viewport { height: 460px; }
-  .map-layer-dock { top: 14px; right: 12px; transform: none; flex-direction: row; padding: 4px; }
+  .globe-viewport { height: 480px; }
+  .map-top-left-bar { top: 12px; left: 12px; }
+  .map-layer-dock { top: 52px; right: 12px; transform: none; flex-direction: row; padding: 4px; }
   .map-layer-btn { padding: 6px 8px; font-size: 0.7rem; }
   .map-hud-badge, .map-scale-legend { display: none; }
-  .map-popup { width: calc(100% - 24px); left: 12px; bottom: 82px; }
+  .map-popup { width: calc(100% - 24px); left: 12px; bottom: 96px; }
   .map-timeline-ticks { display: none; }
 }
