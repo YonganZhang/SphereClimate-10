@@ -25,6 +25,7 @@
 <p>
   <a href="https://www.nature.com/sdata/"><img src="https://img.shields.io/badge/Target%20Journal-Scientific%20Data-0F4C81?style=for-the-badge&logo=springer&logoColor=white" alt="Scientific Data"></a>
   <a href="https://yonganzhang.github.io/SphereClimate-10/"><img src="https://img.shields.io/badge/Interactive%20Website-Live%20Playground-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
+  <a href="https://yonganzhang.github.io/"><img src="https://img.shields.io/badge/Author%20Homepage-yonganzhang.github.io-1D1D1F?style=for-the-badge&logo=homepage&logoColor=white" alt="Author Homepage"></a>
   <a href="https://doi.org/10.6084/m9.figshare.35232337"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35232337-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
 </p>
