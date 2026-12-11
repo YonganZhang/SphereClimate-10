@@ -169,3 +169,32 @@ SphereClimate-10/
 <div align="center">
   <sub>Corresponding authors: <b>Zhiling Guo</b> (zhiling.guo@polyu.edu.hk) · <b>Yuntian Chen</b> (ychen@eitech.edu.cn) · <b>Jinyue Yan</b> (j-jerry.yan@polyu.edu.hk)</sub>
 </div>
+
+
+---
+
+## 🏆 GlobalMet-10-Bench Official Leaderboard (2020 Standard Year)
+
+Because no continuous global 10-minute observational grid exists on Earth, **GlobalMet-10-Bench** provides the first open-source **three-track global benchmark** for high-resolution meteorological imputation:
+1. **Track 1 — All-Network 70%/30% Native 10-Min Spatial Holdout** (142 blind test stations across 7 networks, >=100.98 km isolation buffer, 12 fair models x 3 seeds)
+2. **Track 2 — Global 1° x 1° Unmonitored Spatial Generalization** (2020 standard year, 58,320 blind cells covering Tibetan Plateau, Andes, SE Asia, Southern Africa)
+3. **Track 3 — Extreme Sub-Hourly Ramp & Mechanistic Stress Tests** (Q95/Q99 cloud-passage and wind-gust ramps)
+
+### Track 1 Headline Leaderboard (70%/30% Native 10-Minute Spatial Holdout)
+
+| Rank | Model | Solar GHI MAE (W m⁻²) | Solar CRPS (W m⁻²) | Solar Q99 Ramp Rec. | Wind MAE (m s⁻¹) | Wind CRPS (m s⁻¹) | Wind 90% Cov. |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1** | **SphereClimate-10 (Ours)** | **39.38** | **31.25** | **106.5%** | **0.442** | **0.336** | **84.7%** |
+| 2 | Prob-B1 | 40.68 | 33.38 | 104.5% | 0.445 | 0.332 | 80.0% |
+| 3 | B1 Clear-sky Linear | 40.69 | 40.69 | 26.4% | 0.445 | 0.445 | — |
+| 4 | MLP | 40.83 | 40.83 | 26.5% | 0.445 | 0.445 | — |
+| 5 | SAITS | 40.87 | 40.87 | 26.6% | 0.444 | 0.444 | — |
+| 6 | TimesNet | 40.91 | 40.91 | 26.7% | 0.445 | 0.445 | — |
+| 7 | DLinear | 41.09 | 41.09 | 26.7% | 0.445 | 0.445 | — |
+| 8 | PatchTST | 41.21 | 41.21 | 26.9% | 0.449 | 0.449 | — |
+| 9 | iTransformer | 41.26 | 41.26 | 27.1% | 0.447 | 0.447 | — |
+| 10 | B0 Linear | 41.39 | 41.39 | 26.1% | 0.445 | 0.445 | — |
+| 11 | B2 Cubic | 43.32 | 43.32 | 28.2% | 0.468 | 0.468 | — |
+| 12 | CSDI | 43.70 | 34.64 | 77.5% | 0.456 | 0.341 | 69.7% |
+
+> **Full Benchmark Data & Splits**: Download `metrics.csv`, `metrics_all8vars.csv`, `split.json`, and high-res benchmark figures directly from Hugging Face Datasets: [`ZhangYA9989/GlobalMet-10-Rec-Rolling/benchmark_native10_holdout`](https://huggingface.co/datasets/ZhangYA9989/GlobalMet-10-Rec-Rolling/tree/main/benchmark_native10_holdout).
