@@ -1,0 +1,523 @@
+{
+  "model": "WAR-C (single-cell adaptation)",
+  "upstream": "https://github.com/CHE-L-V/WeatherAttRes-ConvLSTM",
+  "doi": "10.1038/s41597-026-08745-4",
+  "scope": "Frozen 2020 ARCO-ERA5 odd-hour to even-hour reconstruction. No FuXi input or upstream pretrained weights. One cell per example, so no spatial neighbor information. Not a reproduction of the 6-hour forecasting task.",
+  "architecture": "Official 3-layer ConvLSTM with 32/64/64 channels, attention, residuals and 3D readout. On a 1 x 1 field only the center of each 3 x 3 kernel is active. Input: 5 channels plus validity at 14 chronological anchors. Five-channel output at index 7 (right bracketing anchor), residuals include full-window means. FP32 fused CPU implementation checked against literal forward and gradients.",
+  "training": "Same seeded windows and optimizer as the 5 added neural comparators. Seed 42, 8 epochs x 524288 windows, batch 1024, AdamW cosine 0.001 to 0.00001. Train-only scaling. Frozen before blind scoring. No parameter-count matching.",
+  "protocol": {
+    "training_cells": 6480,
+    "blind_cells": 58320,
+    "target_hours_per_cell": 420,
+    "target_parity": "even UTC hours",
+    "dates": "Days 14-16 inclusive each month",
+    "source_hours": 864,
+    "variables": [
+      "temp_c",
+      "rh_pct",
+      "pressure_hpa",
+      "wind_speed_ms",
+      "ghi_wm2"
+    ],
+    "units": {
+      "temp_c": "deg C",
+      "rh_pct": "%",
+      "pressure_hpa": "hPa",
+      "wind_speed_ms": "m/s",
+      "ghi_wm2": "W/m2"
+    },
+    "train_mean": [
+      6.126400470733643,
+      75.37921142578125,
+      967.5127563476562,
+      6.416493892669678,
+      162.35836791992188
+    ],
+    "train_std": [
+      20.747243881225586,
+      15.544933319091797,
+      94.42184448242188,
+      3.7283337116241455,
+      246.21420288085938
+    ],
+    "standard_source_url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3",
+    "window_normalization": "Masked mean over observed odd anchors in train-standardized space. Missing slots set to zero after centering; mean restored before converting back to SI.",
+    "nmae_definition": "Mean absolute error divided by per-variable training-cell standard deviation, averaged equally over variables, UTC target hours, months, and grid cells (no cosine area weighting of scores)."
+  },
+  "boxes_west_east_south_north": {
+    "Andes": [
+      -82,
+      -52,
+      -45,
+      5
+    ],
+    "Kalahari and southern Africa": [
+      10,
+      42,
+      -34,
+      6
+    ],
+    "Tibetan Plateau": [
+      72,
+      106,
+      22,
+      44
+    ],
+    "Southeast Asia": [
+      95,
+      142,
+      -12,
+      22
+    ]
+  },
+  "blind_cell_hours": 24494400,
+  "global_nmae": 0.04217279329895973,
+  "global_mae": {
+    "temp_c": 0.7016955614089966,
+    "rh_pct": 0.8879178762435913,
+    "pressure_hpa": 0.9064182639122009,
+    "wind_speed_ms": 0.23884449899196625,
+    "ghi_wm2": 11.390297889709473
+  },
+  "feature_nmae": {
+    "temp_c": 0.03382119536399841,
+    "rh_pct": 0.05711950361728668,
+    "pressure_hpa": 0.00959975179284811,
+    "wind_speed_ms": 0.06406199187040329,
+    "ghi_wm2": 0.04626172408461571
+  },
+  "monthly_nmae": [
+    0.03974645212292671,
+    0.040931783616542816,
+    0.04271453246474266,
+    0.04341846704483032,
+    0.041431911289691925,
+    0.043150048702955246,
+    0.04147801175713539,
+    0.041253797709941864,
+    0.04363270103931427,
+    0.04356727749109268,
+    0.04335912689566612,
+    0.04138937592506409
+  ],
+  "extreme_regions": {
+    "Andes": 0.054029740393161774,
+    "Kalahari and southern Africa": 0.0614069402217865,
+    "Tibetan Plateau": 0.06742072850465775,
+    "Southeast Asia": 0.0417560413479805
+  },
+  "sphereclimate10": {
+    "global_nmae": 0.02050466276705265,
+    "global_mae": {
+      "temp_c": 0.12422677129507065,
+      "rh_pct": 0.49803268909454346,
+      "pressure_hpa": 0.16427657008171082,
+      "wind_speed_ms": 0.11418405920267105,
+      "ghi_wm2": 7.911233425140381
+    },
+    "monthly_nmae": [
+      0.01942191645503044,
+      0.01996496133506298,
+      0.020630382001399994,
+      0.020998945459723473,
+      0.020401697605848312,
+      0.021329378709197044,
+      0.02061469480395317,
+      0.020594317466020584,
+      0.021023845300078392,
+      0.02069653384387493,
+      0.020310403779149055,
+      0.020068878307938576
+    ],
+    "extreme_regions": {
+      "Andes": 0.03060748241841793,
+      "Kalahari and southern Africa": 0.03378550335764885,
+      "Tibetan Plateau": 0.03429822623729706,
+      "Southeast Asia": 0.025050973519682884
+    },
+    "feature_nmae": {
+      "temp_c": 0.005987596232444048,
+      "rh_pct": 0.03203843533992767,
+      "pressure_hpa": 0.0017398172058165073,
+      "wind_speed_ms": 0.03062608651816845,
+      "ghi_wm2": 0.032131295651197433
+    }
+  },
+  "sphereclimate10_reduction_pct": 51.37940562367626,
+  "gain_definition": "100 * (1 - SphereClimate-10 NMAE / WAR-C NMAE)",
+  "comparison": [
+    {
+      "scope": "global",
+      "key": "macro",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04217279329895973,
+      "sphereclimate10_nmae": 0.02050466276705265,
+      "relative_reduction_pct": 51.37940562367626
+    },
+    {
+      "scope": "variable",
+      "key": "temp_c",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "deg C",
+      "warc_mae": 0.7016955614089966,
+      "sphereclimate10_mae": 0.12422677129507065,
+      "warc_nmae": 0.03382119536399841,
+      "sphereclimate10_nmae": 0.005987596232444048,
+      "relative_reduction_pct": 82.29631990234842
+    },
+    {
+      "scope": "variable",
+      "key": "rh_pct",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "%",
+      "warc_mae": 0.8879178762435913,
+      "sphereclimate10_mae": 0.49803268909454346,
+      "warc_nmae": 0.05711950361728668,
+      "sphereclimate10_nmae": 0.03203843533992767,
+      "relative_reduction_pct": 43.90981484259338
+    },
+    {
+      "scope": "variable",
+      "key": "pressure_hpa",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "hPa",
+      "warc_mae": 0.9064182639122009,
+      "sphereclimate10_mae": 0.16427657008171082,
+      "warc_nmae": 0.00959975179284811,
+      "sphereclimate10_nmae": 0.0017398172058165073,
+      "relative_reduction_pct": 81.8764355229196
+    },
+    {
+      "scope": "variable",
+      "key": "wind_speed_ms",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "m/s",
+      "warc_mae": 0.23884449899196625,
+      "sphereclimate10_mae": 0.11418405920267105,
+      "warc_nmae": 0.06406199187040329,
+      "sphereclimate10_nmae": 0.03062608651816845,
+      "relative_reduction_pct": 52.193046728667625
+    },
+    {
+      "scope": "variable",
+      "key": "ghi_wm2",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 420,
+      "unit": "W/m2",
+      "warc_mae": 11.390297889709473,
+      "sphereclimate10_mae": 7.911233425140381,
+      "warc_nmae": 0.04626172408461571,
+      "sphereclimate10_nmae": 0.032131295651197433,
+      "relative_reduction_pct": 30.54453484607016
+    },
+    {
+      "scope": "month",
+      "key": "2020-01",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.03974645212292671,
+      "sphereclimate10_nmae": 0.01942191645503044,
+      "relative_reduction_pct": 51.135471425316446
+    },
+    {
+      "scope": "month",
+      "key": "2020-02",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.040931783616542816,
+      "sphereclimate10_nmae": 0.01996496133506298,
+      "relative_reduction_pct": 51.22381784752221
+    },
+    {
+      "scope": "month",
+      "key": "2020-03",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04271453246474266,
+      "sphereclimate10_nmae": 0.020630382001399994,
+      "relative_reduction_pct": 51.70172582731959
+    },
+    {
+      "scope": "month",
+      "key": "2020-04",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04341846704483032,
+      "sphereclimate10_nmae": 0.020998945459723473,
+      "relative_reduction_pct": 51.6359123456807
+    },
+    {
+      "scope": "month",
+      "key": "2020-05",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.041431911289691925,
+      "sphereclimate10_nmae": 0.020401697605848312,
+      "relative_reduction_pct": 50.758492739570606
+    },
+    {
+      "scope": "month",
+      "key": "2020-06",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.043150048702955246,
+      "sphereclimate10_nmae": 0.021329378709197044,
+      "relative_reduction_pct": 50.56928242183827
+    },
+    {
+      "scope": "month",
+      "key": "2020-07",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04147801175713539,
+      "sphereclimate10_nmae": 0.02061469480395317,
+      "relative_reduction_pct": 50.29970355219145
+    },
+    {
+      "scope": "month",
+      "key": "2020-08",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.041253797709941864,
+      "sphereclimate10_nmae": 0.020594317466020584,
+      "relative_reduction_pct": 50.07897791417757
+    },
+    {
+      "scope": "month",
+      "key": "2020-09",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04363270103931427,
+      "sphereclimate10_nmae": 0.021023845300078392,
+      "relative_reduction_pct": 51.81631024598884
+    },
+    {
+      "scope": "month",
+      "key": "2020-10",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04356727749109268,
+      "sphereclimate10_nmae": 0.02069653384387493,
+      "relative_reduction_pct": 52.49523257884009
+    },
+    {
+      "scope": "month",
+      "key": "2020-11",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04335912689566612,
+      "sphereclimate10_nmae": 0.020310403779149055,
+      "relative_reduction_pct": 53.15771964684293
+    },
+    {
+      "scope": "month",
+      "key": "2020-12",
+      "blind_cells": 58320,
+      "target_hours_per_cell": 35,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.04138937592506409,
+      "sphereclimate10_nmae": 0.020068878307938576,
+      "relative_reduction_pct": 51.512005534286146
+    },
+    {
+      "scope": "region",
+      "key": "Andes",
+      "blind_cells": 1360,
+      "target_hours_per_cell": 420,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.054029740393161774,
+      "sphereclimate10_nmae": 0.03060748241841793,
+      "relative_reduction_pct": 43.350676505764326
+    },
+    {
+      "scope": "region",
+      "key": "Kalahari and southern Africa",
+      "blind_cells": 1161,
+      "target_hours_per_cell": 420,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.0614069402217865,
+      "sphereclimate10_nmae": 0.03378550335764885,
+      "relative_reduction_pct": 44.980969193996536
+    },
+    {
+      "scope": "region",
+      "key": "Tibetan Plateau",
+      "blind_cells": 668,
+      "target_hours_per_cell": 420,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.06742072850465775,
+      "sphereclimate10_nmae": 0.03429822623729706,
+      "relative_reduction_pct": 49.12806936678595
+    },
+    {
+      "scope": "region",
+      "key": "Southeast Asia",
+      "blind_cells": 1412,
+      "target_hours_per_cell": 420,
+      "unit": "",
+      "warc_mae": null,
+      "sphereclimate10_mae": null,
+      "warc_nmae": 0.0417560413479805,
+      "sphereclimate10_nmae": 0.025050973519682884,
+      "relative_reduction_pct": 40.00634947427923
+    }
+  ],
+  "audit": {
+    "source_manifest_sha256": "29989f259aa1cb00283778fc7d779cabbcb3f189d915866e8abc7311050d3e0f",
+    "cube_sha256": "ab67e0a0029777c6788c33f4a189319d88894c49c7d67ef70f8e139c8c0ace82",
+    "reference_sha256": "7f4e3c44a36439c626c6e088fb8d3210d5b33c1b25b25034d09d83f79a50f954",
+    "reference_map_sha256": "2aab98c6a3e4fe0d4cdf68d6144e718cbcb350e01a7913b63d2d1627aef28b38",
+    "benchmark_code_sha256": {
+      "experiment.py": "428de1a4f122ad582ce483acee443c124496ab0cf1c9b97d7b88fb39545ddf83",
+      "models.py": "635f7b72403ce20aea59cec5c6d0a4ea00cc85ebd04aa360f611817bedf806d1",
+      "publish.py": "911daa93651b763a92ce2061ccdd84d917fba71f71cc033457d7a1e2932ae168"
+    },
+    "train_mask_sha256": "40e238faf253c65824fc9b99935f36747a8910b8ff9d395d02bfef51c7207595",
+    "matched_support_sha256": "541fd7d135ac99e1a15d9b926dfe329564931fad36b17a228053f5ea6d0baf6b",
+    "checked_hourly_fields": 5184,
+    "max_abs_diff_vs_reassembled_chunks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "git_revision": "7a4789237af6610486b89bf0346562523fbac9c0",
+    "model_file_sha256": "02b550c53ff2891579b0d50be7d6573fe2314bb3368afa9c53a70951854b733a",
+    "regions_n": {
+      "Andes": 1360,
+      "Kalahari and southern Africa": 1161,
+      "Tibetan Plateau": 668,
+      "Southeast Asia": 1412
+    }
+  },
+  "fit": {
+    "code": {
+      "check_data.py": "a693f104c49aa33a09538b69d2923252b70f59dd7536c140670b7bf396478a1f",
+      "warc.py": "89f0ee3b5048d1e349a01306fc7142457ffb1605da866f00ebf9f328c96b1bf4",
+      "run.py": "d6b054300fa4759cc9d964c2d844bf3aecce392523d1742d06f1a79291ff79be"
+    },
+    "checkpoint_sha256": "0cdbcc0cb7ea7733fd63b01d1873154a121f1c22d727cde9bf36060e2f68a270",
+    "parameters": 569640,
+    "active_parameters": 71976,
+    "curve": [
+      {
+        "epoch": 1,
+        "mean_l1": 0.16388395428657532,
+        "lr": 0.001,
+        "window_sha256": "46ecdd5e93d1f533898af51b1aa069ce9699fd128d15bea8b0938d31d29add90",
+        "seconds": 49.27403275901452
+      },
+      {
+        "epoch": 2,
+        "mean_l1": 0.1112394630908966,
+        "lr": 0.000962320368593087,
+        "window_sha256": "388b4bb097a1b35af4cb856b3efa9e916574642a5417dd1f50505dfc1215d5e3",
+        "seconds": 54.65588526701322
+      },
+      {
+        "epoch": 3,
+        "mean_l1": 0.08166661113500595,
+        "lr": 0.000855017856687341,
+        "window_sha256": "7fba0853131c103c3b77c395e72ef1082af2035bf7de8daccc9a275468f721e2",
+        "seconds": 97.60892836999847
+      },
+      {
+        "epoch": 4,
+        "mean_l1": 0.0735519677400589,
+        "lr": 0.0006944282990207195,
+        "window_sha256": "7801cac357997e84de196764854278c6f4c347cd932e5d31f5790298f81758d5",
+        "seconds": 337.42855534295086
+      },
+      {
+        "epoch": 5,
+        "mean_l1": 0.053095269948244095,
+        "lr": 0.000505,
+        "window_sha256": "f5ea98551f365f9324a475af95f0204ba13f11bf14e6365258f9b7cfc0489bda",
+        "seconds": 35.35820572596276
+      },
+      {
+        "epoch": 6,
+        "mean_l1": 0.04705330729484558,
+        "lr": 0.0003155717009792806,
+        "window_sha256": "ab2d12178d8b54fa0961fdcae98b61271c27634c259eb50c58aac0fb14c438a7",
+        "seconds": 30.879916317993775
+      },
+      {
+        "epoch": 7,
+        "mean_l1": 0.04409327358007431,
+        "lr": 0.00015498214331265898,
+        "window_sha256": "2401ed8d77a7c88114c2d8b1dd2aa95228c575154498c0313e56c104adfb5fe9",
+        "seconds": 35.980202848033514
+      },
+      {
+        "epoch": 8,
+        "mean_l1": 0.04253574088215828,
+        "lr": 4.7679631406913064e-05,
+        "window_sha256": "ddff338dc4058d1d6849968b91c48a5e72c156c04581ba15d41ed76a859d280c",
+        "seconds": 29.730973296042066
+      }
+    ],
+    "parity_check": {
+      "output_max_abs": 4.76837158203125e-07,
+      "gradient_max_abs": 1.1444091796875e-05,
+      "frozen_max_abs": 9.5367431640625e-07
+    },
+    "torch": "2.13.0+cu130",
+    "numpy": "2.2.6",
+    "threads": 4
+  },
+  "training_seconds": 670.9166999270092,
+  "scoring_seconds": 343.89274212997407,
+  "grid_sha256": "db040bcdb3ae055d73119e4cec88a1ee668e887dcd19c5fe3d6d549d7cc8b140",
+  "aggregation_sha256": "86ebac67559bf42a8baf64fff629ce81c3b62d0540b006203a73af98368b1696"
+}

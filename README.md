@@ -198,3 +198,5 @@ Because no continuous global 10-minute observational grid exists on Earth, **Glo
 | 12 | CSDI | 43.70 | 34.64 | 77.5% | 0.456 | 0.341 | 69.7% |
 
 > **Full Benchmark Data & Splits**: Download `metrics.csv`, `metrics_all8vars.csv`, `split.json`, and high-res benchmark figures directly from Hugging Face Datasets: [`ZhangYA9989/GlobalMet-10-Rec-Rolling/benchmark_native10_holdout`](https://huggingface.co/datasets/ZhangYA9989/GlobalMet-10-Rec-Rolling/tree/main/benchmark_native10_holdout).
+
+- **Additional Grid-Architecture Diagnostic (`WAR-C`, Wang et al., *Sci. Data* 2026)**: Fixed-budget single-cell adaptation on the frozen 58,320 blind ERA5 grid cells (no spatial neighbours, FuXi inputs, or upstream pretrained weights) achieves global Macro NMAE **0.0422** (Tibetan Plateau **0.0674**) vs. `SphereClimate-10` **0.0205**; full scripts and FP64-verified receipts are archived in [`benchmarks/era5_warc_comparison/`](benchmarks/era5_warc_comparison/).
