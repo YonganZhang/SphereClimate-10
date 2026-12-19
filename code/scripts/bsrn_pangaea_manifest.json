@@ -1,0 +1,3101 @@
+{
+  "snapshot_id": "s0002",
+  "files": [
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914470?format=textfile",
+      "sha256": "8e453e8526512742c8c7702e398840c589bbdf5707f2c8e275381252692458d1",
+      "bytes": 3216607
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914471?format=textfile",
+      "sha256": "9506598214166dffd2f1c2963cb9a19ca1d80ed8ea95f87175a2f0b4e9207b5d",
+      "bytes": 3001914
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914472?format=textfile",
+      "sha256": "064d55a1f0057ccc8817e149effd0611dc8b3bab53b8800db496dc83c8ebc0e8",
+      "bytes": 3196195
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917535?format=textfile",
+      "sha256": "7a6679263f6233471bded547d458a272c463ab62ecaff94b69aa9c1b2109d311",
+      "bytes": 3080682
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921247?format=textfile",
+      "sha256": "5c6ed536010982506f5d3e8aeac4476371505ea3b35806a0b6bd643179a11a8b",
+      "bytes": 3172280
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921248?format=textfile",
+      "sha256": "f7e66b821ff36ec94d72083e9debc907d208a983163f11df4d640c7608365d0e",
+      "bytes": 3067054
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922201?format=textfile",
+      "sha256": "ecd95bdb129f64d335ebc249eb3ef05613fc92e07adba1d2fd5dbe0f67effd0b",
+      "bytes": 3164755
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923640?format=textfile",
+      "sha256": "83020675b9a56ea193092a37e36673856a777dadd540dc661d417bed85e5670e",
+      "bytes": 3167986
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924658?format=textfile",
+      "sha256": "f1a7577422cbfa0f8b9b62c45b5fd9a0fcd02280542a179f7984954c5a567697",
+      "bytes": 3086983
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925593?format=textfile",
+      "sha256": "3e08f285acfc040b52cebe42a39bf3b32891ec6a2bddf3fcf52435762bfe41a1",
+      "bytes": 3203348
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927381?format=textfile",
+      "sha256": "afd0c9ae354c1a12959e780d1529a1fc4dff9bb082177c0b376ecf3161cfcc21",
+      "bytes": 3109596
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GOB",
+      "file": "GOB_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927382?format=textfile",
+      "sha256": "c2cd10f336dbe9f9b4685cef0a49d36bba49b9825c767bb890ce054257529c54",
+      "bytes": 3209337
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919952?format=textfile",
+      "sha256": "1f5d9cf0e2b893df8b7916bb8d3cc5ad505ca107629b024ffd31b48e5540bc3c",
+      "bytes": 5093285
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919953?format=textfile",
+      "sha256": "9e9bf196e00d8eccd89cf8de60a72e187847244334e64a9eacf8eaa146f26ad7",
+      "bytes": 4892515
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919954?format=textfile",
+      "sha256": "5682fb6345dba73a76c8585ab4c4d43bdb19106f9dd19fc7c7575fc336f36bfb",
+      "bytes": 5281468
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919955?format=textfile",
+      "sha256": "d0445cae5deedd2a9a9527addaf5e095696b220fb300c71d7b00214dbf866018",
+      "bytes": 5278271
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919956?format=textfile",
+      "sha256": "3a79b06cc6ee63463d726c8a1b465f06329f3e04b63b02b267aa373e1f688061",
+      "bytes": 5421080
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923205?format=textfile",
+      "sha256": "3eceb165f5f15e65cd0fb734d5536b85d5f0bdfa130ec8e623e41e68957b0162",
+      "bytes": 5184340
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923211?format=textfile",
+      "sha256": "3fc628b0dc943b0645f78f5fad79a46407a84ca196784ccf9a165e5c89fb8470",
+      "bytes": 5423333
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923217?format=textfile",
+      "sha256": "65f9ae22c70f8bae4c41c751d77facf0f06ae6a6fa40be1fec730d413d225dc9",
+      "bytes": 5399010
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926663?format=textfile",
+      "sha256": "a8b191fdb519c36f038744a20657e8dc94569278cf4ec7cea5dff1c5b4f3c1d1",
+      "bytes": 4415948
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926665?format=textfile",
+      "sha256": "7392705a6635da4f211c17b0f669762abf5460effeb58c15845ad74134860f4f",
+      "bytes": 4819549
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926668?format=textfile",
+      "sha256": "e461dd9819deb743fea96b3c3fe9158e7539c730945e534a424880a6edb1b31b",
+      "bytes": 4935357
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BUD",
+      "file": "BUD_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926671?format=textfile",
+      "sha256": "3c4b9916bb02dad32ff1cc485c030f75b7d84febd4707b1f6d531326f7b38f57",
+      "bytes": 5032625
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.945939?format=textfile",
+      "sha256": "f9e80d41339585f89e6847b6b97d843fbd8dda48ff5541d7cb84b9a2b5966c45",
+      "bytes": 3774969
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.945946?format=textfile",
+      "sha256": "71994b9a7e6cc0c5ad93dd81c63a200b12d87e5a09a760950e36ffd702679d5c",
+      "bytes": 3546347
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.945953?format=textfile",
+      "sha256": "60be739f4b13020f7a7ef8983f2cfb2d5561561afc9f2ccb10a61a85065585d3",
+      "bytes": 3900362
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.948159?format=textfile",
+      "sha256": "1349a46828ab900172a4d36ff389ccd8eee8f3772ceb1427ec4fdeffdafcd67f",
+      "bytes": 3907288
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.948160?format=textfile",
+      "sha256": "0e4981f72f048130a5567114e10bdfbeb724351efc1aa3de5a114004f493e783",
+      "bytes": 4058986
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.948161?format=textfile",
+      "sha256": "8037ccd2d033304082bfd9647ada80db042c2d09324613b2302ec5d52e4affaa",
+      "bytes": 3950146
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.950328?format=textfile",
+      "sha256": "371bbc92f5ad81a6947c0f49a04ef4faf7b0bf417a3b729b6514d7f0285f1aa5",
+      "bytes": 4108414
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.950329?format=textfile",
+      "sha256": "2f7e1063436b3f15d5ea9b4881bc5a210808e32520dcdc9d4315ea5db29de168",
+      "bytes": 4059925
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.951585?format=textfile",
+      "sha256": "8dc8edcd25cb4973d43de6ac9feb8b66586175d17db45f98f7cd889fdc3a525c",
+      "bytes": 3889682
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.951586?format=textfile",
+      "sha256": "084996383d83890b7d53e36fcac4db5abda6b53e5338437791b102abb08be94a",
+      "bytes": 3862579
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.951587?format=textfile",
+      "sha256": "b9d5b7c81443c5fd90b677b00472eb1e51d23461bd11079003ae8c308d1df683",
+      "bytes": 3679301
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LIN",
+      "file": "LIN_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.951588?format=textfile",
+      "sha256": "f641280e2740ba19844450f954474adc5898d57e739c18ea5d0e1a73cd817728",
+      "bytes": 3735009
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.911869?format=textfile",
+      "sha256": "ba913a2a675a9507149b0f691583cd3df402c48736e59ae0504219b5452be68b",
+      "bytes": 5057189
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913473?format=textfile",
+      "sha256": "c4f4225ffb0ad17cf7e2561cdee56ca14cdcdafb52d154fc5a211e36901a14aa",
+      "bytes": 4807211
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914475?format=textfile",
+      "sha256": "d051284ef4d56631a0f94b8371acbcd901784bbdb80c6c7b3c431af75a9b1906",
+      "bytes": 5263621
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917724?format=textfile",
+      "sha256": "e40dba99274fa369574cb8822099d9991302391e3610b6ba11805ce389f0d85d",
+      "bytes": 5192507
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921048?format=textfile",
+      "sha256": "0cae33ad219b165dc0addef5c3a6c9fe2da8ef56bfe0f8a8869ed911826557a5",
+      "bytes": 5453902
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921050?format=textfile",
+      "sha256": "71713df8b33fa6f2f8e884ed6b24ff4f2960e6ec1b8bf5f34dcc2546ffba4732",
+      "bytes": 5246066
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921882?format=textfile",
+      "sha256": "405d048e63cf7c70efec5e282f8a6af09c0db9bf86fbc5bcc01dc3bb0370346c",
+      "bytes": 5408088
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922581?format=textfile",
+      "sha256": "85daebc62caa69d783d05d10937d4402a199cfac3c92ac76142ed0741d2879ce",
+      "bytes": 5392478
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924359?format=textfile",
+      "sha256": "6958262ce5bbacdc7df2c285fdea3179b18e0b098e4731ddbe3e92b9912b1602",
+      "bytes": 5158665
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925330?format=textfile",
+      "sha256": "f53bb42e955bfd35d4e650e5d367e67af03db33232b433dcacf56c86977444c5",
+      "bytes": 5186462
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927033?format=textfile",
+      "sha256": "4fc05ef55869f1f75760e8eab28fc4f2052a609b13c3137238e54192edf350d2",
+      "bytes": 4977777
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CAB",
+      "file": "CAB_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927034?format=textfile",
+      "sha256": "5b023c7a0ca5798500007321343a3b776497854854ccbebfc0372403973f9d9a",
+      "bytes": 5049150
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.912246?format=textfile",
+      "sha256": "9e5c95d6f096b827a4661b9e2347209e49f07e5dd6b6ac6032b029b2438fe8fa",
+      "bytes": 2075470
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913689?format=textfile",
+      "sha256": "29d5dcc9a9147c6b096f139128f3b3ef025f7fd81adb0e2c04dd1603c36441b4",
+      "bytes": 1962851
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914854?format=textfile",
+      "sha256": "bf3194e1b68862518e2d5a4bcd30201a9308cec109126f05085b2cfecfa7c22a",
+      "bytes": 2136936
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917536?format=textfile",
+      "sha256": "7c3d1d55a2ba434850c077a1606c4e3094bf7c7b61bc53d6d87354839677a59f",
+      "bytes": 2093189
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918694?format=textfile",
+      "sha256": "51fd95bfbda2ab3a9c1d389b018702bbdffb8d5fb22c6627015b4eb54d264885",
+      "bytes": 2168569
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.920199?format=textfile",
+      "sha256": "0a2b6a8bc4970e417a0cea8fff5ec67f61edeb35a649bfe41c210f55706e5041",
+      "bytes": 2121347
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921773?format=textfile",
+      "sha256": "86d75e2f4b61a9b4428a5276980d7f207d31bf0a1c68c5c462c0bc64ff1b0c82",
+      "bytes": 2204799
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924800?format=textfile",
+      "sha256": "1569eccccee51820b2661d0166b18bcc4f66cfa9b8beaf1fd625a32f89097592",
+      "bytes": 2201836
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924196?format=textfile",
+      "sha256": "7672340a5d8fe10dd27e3d4acabb49c1782e2acddf66102e6c90550bdb22eff5",
+      "bytes": 2119641
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924801?format=textfile",
+      "sha256": "7bf45498ed13277fd71e0404c2a6abf0c7c6b1793bf1da994772eb459d98c4a9",
+      "bytes": 2175758
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926561?format=textfile",
+      "sha256": "84de9bf030e2c7c43ae6093c043a0397658ea6ef5941f0ddc4c9592cd8d88a5d",
+      "bytes": 2063303
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LRC",
+      "file": "LRC_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926562?format=textfile",
+      "sha256": "23200ddf4cce4575364cc0eef1d31ff60d13fb231f49531e33c60e501b4cd9fb",
+      "bytes": 2109689
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937974?format=textfile",
+      "sha256": "d054ffb77e891c16ea3cf2f3c0172a7af36fa4b6a88a4890302a26e5f31d9c8c",
+      "bytes": 3845344
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937975?format=textfile",
+      "sha256": "b8161ee97ec8b59d8c49365adaeff80b5615fe9af3e7d61d49bfc6ac55ad0b35",
+      "bytes": 3650364
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937976?format=textfile",
+      "sha256": "6d2eaa6f182fde4eed3fa622c159aec962283a404763ea422a6cf4e49efd176f",
+      "bytes": 3946630
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937977?format=textfile",
+      "sha256": "aca6c9cef18941e878a6fb0a6a99b29e4dc108bb2376b8300ea1f1ab79ddb993",
+      "bytes": 3974207
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937978?format=textfile",
+      "sha256": "7707194017375284f7cc3598d7c6dd9eb7487d1f51b13847b666586afeff8138",
+      "bytes": 4147637
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937979?format=textfile",
+      "sha256": "06a8c591e4066a6d9e39d679d6263e174218b3233ea997bd8005da8ba756cee9",
+      "bytes": 3966764
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941297?format=textfile",
+      "sha256": "6a9158881f187b5f9088fedd2e5855fa0a70b2027de1288b2fdef43bfeef022d",
+      "bytes": 4130219
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941298?format=textfile",
+      "sha256": "b2331079868fc2781528f65b48ec655ccf2bbf5408b30e256b87cbb32f0f721e",
+      "bytes": 4093115
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941299?format=textfile",
+      "sha256": "0b2ca452810d3c4ed00967feff9edcb0b1fd6ac217d9afe14944528c0a949c33",
+      "bytes": 3928578
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941425?format=textfile",
+      "sha256": "19cdee9b13fb1a1bc18a7e63f75ceb2b429fc46b9f374af2fda23c9eb77534f4",
+      "bytes": 3906844
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941427?format=textfile",
+      "sha256": "1cb25dd11f88daa5ac56ffbdf469fc592d01339c8f606869243f048176784aa3",
+      "bytes": 3795241
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAL",
+      "file": "PAL_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.941429?format=textfile",
+      "sha256": "71a5a7e9574ef05366505043be2422dfbb89ee168ac53e7e17ef8100ca9b7262",
+      "bytes": 3775677
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913150?format=textfile",
+      "sha256": "54b076548540c898b04ef8c343b25b5a50b169acf49b75d910bea7b4c97a753d",
+      "bytes": 2352444
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913530?format=textfile",
+      "sha256": "54699044d1540ee2a44699729d1796883f9c27f41fc3f7eadea8857e01cbd3d3",
+      "bytes": 2181072
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917578?format=textfile",
+      "sha256": "9533c1488666a1be715414804578d01ee8f8c61ba6fd03479153ec518a1821b0",
+      "bytes": 2407677
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917580?format=textfile",
+      "sha256": "ab6fbeb0090424efa61cfaad2750ad5536f31fff4f2848120c72e2dd94aef120",
+      "bytes": 2442799
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919255?format=textfile",
+      "sha256": "9ca87443252b77159a385ea229c8850b2c1c396a81aaff7cacc9b200e4794037",
+      "bytes": 2516905
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921083?format=textfile",
+      "sha256": "91bea6adc052cff39b1dd249c25cc6df3c525c9d8ac5b81458aafab3c390b0b7",
+      "bytes": 2399349
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922187?format=textfile",
+      "sha256": "62b68a9c6af6d7f76e9bcbedb540522287037bdb702e24e102ade0442d178b66",
+      "bytes": 2489938
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922949?format=textfile",
+      "sha256": "2f2b7d0fd706dd17e954cdf4db953a2a49ba396539cbdfc48ff9c4d9d7d56332",
+      "bytes": 2430398
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925490?format=textfile",
+      "sha256": "ada452a1b68b2e7f273a465e25e8486746115baa858e76f8c6ed7972d1131486",
+      "bytes": 2259902
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925492?format=textfile",
+      "sha256": "b56afcd0f2d2471354375846594cff21b8ddd4927e330ba3d1af06822e097df5",
+      "bytes": 2284107
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925494?format=textfile",
+      "sha256": "5ec7757f4a51d93ec64d304bf9dfd2ecdc453325c37d515f3ea2e16fad9f6ff6",
+      "bytes": 2225195
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NYA",
+      "file": "NYA_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927396?format=textfile",
+      "sha256": "f845b26f5b4ab0e15510a242b3a0be6f311e6aa14948e25ca68fecc5bde43c18",
+      "bytes": 2340922
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919132?format=textfile",
+      "sha256": "72fbee499ace56f5cc32aec773d7183bd3dccd6d154e5b8798bf9ead7d8fdeb2",
+      "bytes": 2528136
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931562?format=textfile",
+      "sha256": "2e183485e257bbdd3d75825be07d3686644d600f46fbe7bc41b4f48b8d91a710",
+      "bytes": 2311734
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931565?format=textfile",
+      "sha256": "1ec25acb4e588ada1902e92c815273be0c47361ffb3f72183dd7c9f98fc5145c",
+      "bytes": 2440722
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931568?format=textfile",
+      "sha256": "3c15c85089fe9e02db967651e514e14508c65e7b86e90e7713a06d7505a1bfa2",
+      "bytes": 2293303
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931571?format=textfile",
+      "sha256": "b79c6a641f111d8343829e35cb0bd5a6c5077d6c3307b2cf383727e2ce8684f4",
+      "bytes": 2335018
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931575?format=textfile",
+      "sha256": "f01ae87811139ad4adde5e218eceaf77505849a41ad99fc2d46ef377a87ca57e",
+      "bytes": 2255861
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931578?format=textfile",
+      "sha256": "0740c67c4023bc0555c061d7885855a6804866d875e454268b75419f47c9f2e2",
+      "bytes": 2320946
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931583?format=textfile",
+      "sha256": "9e6a0a999eba37b7a9ee7b89d3b398f25a1cc9356025d724dff77968b86e4bc9",
+      "bytes": 2366575
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931591?format=textfile",
+      "sha256": "a5c0194ea373a1b4b9e0d3a89dae4de9acc9b52e332a1ff8e5d4282556caa603",
+      "bytes": 2351229
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931594?format=textfile",
+      "sha256": "c8aaec719711737f5f86771feb36ca1ff639db4adc763f377dee6131bb4155d7",
+      "bytes": 2501110
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931598?format=textfile",
+      "sha256": "58d4cea6e3fafbab2d2e2412ad6fb44b1809fd7bbf13f1ec698e489160210162",
+      "bytes": 2449230
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GVN",
+      "file": "GVN_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931601?format=textfile",
+      "sha256": "d5bea09cc62e44e86f7c4920d9aa95d317ba83f4372675d546bd0f36040e7789",
+      "bytes": 2539115
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921562?format=textfile",
+      "sha256": "7fdf53a4140d03cb29c0a3bfdaaae8be675ded07454a8fdad63594468058d771",
+      "bytes": 3916420
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921563?format=textfile",
+      "sha256": "f84a18238b8963f7dd13b8a2aec5ab1b5d5181d115400e4dadf27717fbe06aea",
+      "bytes": 3664039
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921564?format=textfile",
+      "sha256": "daefd088c0c7ce75bae207dd5779ba70c1b47345d09b57167f7f359b5607df39",
+      "bytes": 3918780
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921565?format=textfile",
+      "sha256": "6f81ab9a0a5a6ab0dd425bf8e54816ddc451913378274154049f28129a110db3",
+      "bytes": 3822295
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921559?format=textfile",
+      "sha256": "72cfe60b67fe0adffb1ece345bf03fbb5bb08ab7a4697678bc9ca8251f028bf1",
+      "bytes": 3895424
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921560?format=textfile",
+      "sha256": "faa2475e4d90aa60fb81b398ef77651fb675b0cd5163270ba082bd576ee02cb4",
+      "bytes": 3945112
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928173?format=textfile",
+      "sha256": "659c1a2f61ceec86143c11031a97fb4aa2833a514331462d9acbc5fccfb7b824",
+      "bytes": 4016550
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928174?format=textfile",
+      "sha256": "093556852a97d48a6184107177ef01a01503122b9d8b48057cef4d5a258f4fe8",
+      "bytes": 3954747
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928176?format=textfile",
+      "sha256": "8c2721136fb05ee86023ae4778d28ec7fc4bd460ceab7fc96d1b0577ff090fd6",
+      "bytes": 3818386
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928178?format=textfile",
+      "sha256": "cbe17fe1389665068226db06b70d73830a898def6ba0838daaf4b743e522a862",
+      "bytes": 3931581
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928179?format=textfile",
+      "sha256": "0460c8419854d76bd7a9f9255232feb1850f1775676c6f6ecc7393116a48a073",
+      "bytes": 3676339
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LYU",
+      "file": "LYU_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.935623?format=textfile",
+      "sha256": "178d73168fcf70b1c6cc951acf32f00f966c0be1ab1f228a6d6b6e5616c7ec12",
+      "bytes": 3857182
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930975?format=textfile",
+      "sha256": "f2c3e926f65c0f046ff340d17d63fe5e4100c655b59202b0ff886673660c5cc9",
+      "bytes": 3995473
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930984?format=textfile",
+      "sha256": "ca7fdadbc5b1bacaff4fbec43dfd6e9bd86be3648a583f800eeca8919e31f8ad",
+      "bytes": 3783130
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930985?format=textfile",
+      "sha256": "fb025fbcafa4d622c71c145c693538d07fe8af1631a304fc9f1ac8e13610a132",
+      "bytes": 3995797
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930986?format=textfile",
+      "sha256": "190e888e7ffb624b09aeec14b907ff8d571227debc5828a500f6a9c700ac54c5",
+      "bytes": 3907661
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932532?format=textfile",
+      "sha256": "0fc0e83460f3e2d90c6859787401c4a7d36d3027a9a1d098f510c82c9ff43685",
+      "bytes": 4024896
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930987?format=textfile",
+      "sha256": "00d1ea21fc67d0a6becf36a63345004f64539164edc428067bea1ef1da9b214f",
+      "bytes": 3729182
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930988?format=textfile",
+      "sha256": "d8a8cba8e9471cbc8ea59dca144eb4b7fd8880e0762c3556240047a62d3817af",
+      "bytes": 4025794
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930989?format=textfile",
+      "sha256": "375b41e723992613ceaa29b06b6301d8ba1dd4718e46f1759bf18105b8478aa1",
+      "bytes": 4039030
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930990?format=textfile",
+      "sha256": "1f79cd269e0e73c222bc7619be2bb1204c259ae85082fa01e77f9748aed84100",
+      "bytes": 3919953
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930991?format=textfile",
+      "sha256": "8400f1b8ec95e4a490dc2a44a63d70c9523c8821ad1a654fe58bbf5232303bb4",
+      "bytes": 4042790
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930992?format=textfile",
+      "sha256": "3cdfed4c049bf71498636df2ebc8cb6fec1038b6ec40535a9964b6a0b967a513",
+      "bytes": 3915415
+    },
+    {
+      "source": "bsrn",
+      "station_id": "RUN",
+      "file": "RUN_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930993?format=textfile",
+      "sha256": "71d3755669432d4cce56e98b0577c1b48f3504d576f9a7b4f636cea9c5fe0712",
+      "bytes": 3927745
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918080?format=textfile",
+      "sha256": "336b9b3e83109831a4d9ebb03aaedf2b7fdd887dd14ecde166a30750cda1b2fb",
+      "bytes": 5317477
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918081?format=textfile",
+      "sha256": "87296355c5ac0e142fd81ae463d9643ebe9ad92fec36c05f04edff7be5a6afa0",
+      "bytes": 4996335
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919418?format=textfile",
+      "sha256": "bb8ebd92daa39ef6a4cb1a719aa23205e877238161f399c9e24ad25c14b3133e",
+      "bytes": 5377454
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919421?format=textfile",
+      "sha256": "3293b8acff42afd2654d9ba838874714d4e2fb4b0ea2ae1c9e9ad6ec96d8c6b5",
+      "bytes": 5233289
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919422?format=textfile",
+      "sha256": "0b9fe52901cf9a11c2db90cb441fc4597e2e5b20084d04fab9c040e069b0ee3d",
+      "bytes": 5373457
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921269?format=textfile",
+      "sha256": "d3c0bc6d0d1af31f3a6f26ba1f695556da34d13f6cabee3dd6a2700b9fa1b68a",
+      "bytes": 5143321
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921272?format=textfile",
+      "sha256": "339af76dc5278aec73cd051be3be3338d156ec52dc2748b1d056b3715f77b8ec",
+      "bytes": 5369559
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926474?format=textfile",
+      "sha256": "d3aac1e9a24ff058c035f37bdab283cfcd733816816dfa9966aa7c3fd2670f45",
+      "bytes": 5108788
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925277?format=textfile",
+      "sha256": "8d7b0fc425f693a47260518a4c8cf292ece1aacc2a325c8c05c6364f67304a7b",
+      "bytes": 4787200
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925279?format=textfile",
+      "sha256": "9d10dde213c1a56cff789e855181040c3c393c1464691566a54ba044c160fed8",
+      "bytes": 5279376
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928427?format=textfile",
+      "sha256": "d1026f59ff95f8e5eca85b9f2885f3e4be47afc7db32ad500fb609d43d5a5c7f",
+      "bytes": 5108522
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SEL",
+      "file": "SEL_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926476?format=textfile",
+      "sha256": "185e95fb7a6d6dc99bff58c4659e2639bc5bae86fc6ea73369286abc56a5a5bc",
+      "bytes": 5291358
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.912524?format=textfile",
+      "sha256": "005f9c8c92103c997c863bde1c2d46185c031da858a414a3eebaef9eaaba585c",
+      "bytes": 3968463
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913525?format=textfile",
+      "sha256": "6d519c5490705c9b321e9daea389efe30785c7e11880ed60547e9bb9c90ad530",
+      "bytes": 2822776
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.915867?format=textfile",
+      "sha256": "4c4645907a9652839f33f9385d99c933e473467cf85058a7b7e303a0d3b97460",
+      "bytes": 4033320
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918002?format=textfile",
+      "sha256": "808d0583761aa5851d246c7de9188fc8b3421307661ede638ce5ac7810c0d465",
+      "bytes": 3932302
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925332?format=textfile",
+      "sha256": "1a12e32f017bb0b4ac542960bdb9a267e95849c6e5fd934cd783a2f3685acd24",
+      "bytes": 4122446
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925333?format=textfile",
+      "sha256": "6da2a095ee5f17f403753426f58f94a78b453895236a0a5f887e61d78effa2ff",
+      "bytes": 3991714
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925334?format=textfile",
+      "sha256": "0419ad15acaed11fb869ad874826b8a90a01f27902cfce65c37880963bfac7ce",
+      "bytes": 4154353
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925335?format=textfile",
+      "sha256": "f6d66b409bbbc5962c8a3cc093ef82030df21173c7ff38e272b88c604edad670",
+      "bytes": 3958927
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925785?format=textfile",
+      "sha256": "12a07cee63938d4572a1d6eea5241db0eaedd23c77782be90ddbb18aa9133b60",
+      "bytes": 3968119
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925336?format=textfile",
+      "sha256": "e3f7329fc45ff225d3542aa28cc1f93397685bca08c709605f0bbfca2c524509",
+      "bytes": 4024042
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925786?format=textfile",
+      "sha256": "c35128edea48f4ee22a4b7ca47e434952b172c4b16d1d363bf9fcdafefaccdec",
+      "bytes": 3871324
+    },
+    {
+      "source": "bsrn",
+      "station_id": "CNR",
+      "file": "CNR_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930851?format=textfile",
+      "sha256": "d6236e92dd6187bb29f4c8e8f50ab1896add5cb2328ba0e0fa688df6a7bb2936",
+      "bytes": 3932566
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922626?format=textfile",
+      "sha256": "3ebb61810a8b5676896c52587ac97bd324d3ddd820213bbb8fec8e1e11255fba",
+      "bytes": 4012236
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922627?format=textfile",
+      "sha256": "e81d4ab8a0d1cd4047850142a7a630552b3541e56d4e90986e8c107b57739087",
+      "bytes": 3587468
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922633?format=textfile",
+      "sha256": "f273249316c8e4ae55b4f989539700fcda1cca782cd53187c7a59a6b74e48831",
+      "bytes": 3782163
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921551?format=textfile",
+      "sha256": "1511a13584a6f349a83ac6b68560dcf7d26651c9ee64b0cb70ebe578e101f9a7",
+      "bytes": 3220980
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921552?format=textfile",
+      "sha256": "786bc5b5553d1f5785d7309063568728ff8872e56ba5bcb5a970120390c825e5",
+      "bytes": 3967106
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921553?format=textfile",
+      "sha256": "70981c6971747dd474379d4189e3cf7b9a408f751a3d09af11e061afcf18dc33",
+      "bytes": 3948024
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928165?format=textfile",
+      "sha256": "7ed1a8c1ddea09d4a83ee740f53786bdd52f213620ab5ab5e9b2dd253d736257",
+      "bytes": 4040228
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928166?format=textfile",
+      "sha256": "9683ce72f892e713552de92b3143862605bfd5bbcc16f62e7e7f23ddf4c8ba40",
+      "bytes": 4005603
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928167?format=textfile",
+      "sha256": "d6d40039dc32096d354b683c3610e807e3683202a258a2fdeef6ca984dd5190e",
+      "bytes": 3867421
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928168?format=textfile",
+      "sha256": "02cca53f597cb8fb4ce1a1e0042ad40e977ca5dd707c1520486922ae147557e7",
+      "bytes": 3998194
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928169?format=textfile",
+      "sha256": "1b84c5648496e7e52866c3d60a1f79abaa44f925183e4215b3e57e0558df2eb6",
+      "bytes": 3850947
+    },
+    {
+      "source": "bsrn",
+      "station_id": "YUS",
+      "file": "YUS_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.936704?format=textfile",
+      "sha256": "4fc148e3413dfa4a13d66ed5808662501d644fb3ad66c6ac9e6fdad363af3106",
+      "bytes": 3984143
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913944?format=textfile",
+      "sha256": "2f6b72c98069f1aefde211c7ade4c3b6b33da9366ac755cff8ef008ef01127db",
+      "bytes": 3830384
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913947?format=textfile",
+      "sha256": "cb5c6976c45df11d324fad8ab44e36919d2d9ede757d42ad1112d75c0da94a09",
+      "bytes": 3701804
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914473?format=textfile",
+      "sha256": "284525dd3396dabcf0403ea9039ecebfecf84e45990b486194631a24df11345e",
+      "bytes": 3970097
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.915971?format=textfile",
+      "sha256": "53bc2642a122200d3bf4a2da5e32b3747c862525051f68b3ff7a076ac089f883",
+      "bytes": 3893328
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919274?format=textfile",
+      "sha256": "16dc6eef205cb31df969aedd16ff7cd3173da7926563726bec6150218f0516aa",
+      "bytes": 3917078
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921052?format=textfile",
+      "sha256": "c5be7b7f3957b62164158353c5ceaa05e79eecc751f5bbc040082131d29f30a7",
+      "bytes": 3831128
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922189?format=textfile",
+      "sha256": "ea8ec191e8680078ce9567340fb023b14350d21574e64c0e3b8d0eda29f989e8",
+      "bytes": 3963076
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924862?format=textfile",
+      "sha256": "2fb6ccd8336e357ce25ffe158c8028d34235ce1cb9dd44a3b3a66ecd737b86ab",
+      "bytes": 3910231
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924865?format=textfile",
+      "sha256": "34d60b058f75b65adfe314836a7ca3a6c388c76293114c0747d88f05eca451f6",
+      "bytes": 3667382
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924868?format=textfile",
+      "sha256": "6b2fecd9486f16d94ed855b935cd8353299bf27206f553e40ef7c14d07bd4a6e",
+      "bytes": 3717976
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928432?format=textfile",
+      "sha256": "ca150a67f90fdd8d160e37fb7a7e199bdaf5851a9d3f5597cd98549f9722567b",
+      "bytes": 3767011
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SON",
+      "file": "SON_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.929382?format=textfile",
+      "sha256": "43eae6e8b71133a5840f526c7f8ac06c76c837a5825bd7085290499e86782940",
+      "bytes": 3873119
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959289?format=textfile",
+      "sha256": "d4fd0ae91c000bf6bf4434da0e6c1269d7fff67bf217b9790228cc60dc49a57f",
+      "bytes": 3516888
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959286?format=textfile",
+      "sha256": "084d668ed7ffe05646ac3ddd8d83ac48b7690007d59d1f06baeecb73731aa709",
+      "bytes": 3306335
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959287?format=textfile",
+      "sha256": "6655026b77d333672234ea4658141439924e5e3cf5774317acabe6a434bac637",
+      "bytes": 3509191
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959290?format=textfile",
+      "sha256": "7424c060e48e59c0d2d62fcb5e3f826b0e3ab188a0f3d6c169fd7466bc9334b2",
+      "bytes": 3477369
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959280?format=textfile",
+      "sha256": "bdbb6c0cab26d2dbfcad86c2c844acb290bf80ae938ae07bd883f112e7fbb6ff",
+      "bytes": 3500881
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959278?format=textfile",
+      "sha256": "601e3cc893aa910fecf07b2e5a2baa38053c598426a89ddfc534e908bbfbb244",
+      "bytes": 3304972
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959281?format=textfile",
+      "sha256": "1e003cd941662a1ee1cc6fe2d7f6531654633c7750bff91e053e9d92ea161349",
+      "bytes": 3520062
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959276?format=textfile",
+      "sha256": "c5766cbba1c6c0f655a48189d1b73c25885f697eae3ec48ece9a6cf0f3b22826",
+      "bytes": 3377102
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959279?format=textfile",
+      "sha256": "60ef54af5d063360e7be143f4d51891466f5cf2fa2abf4333dfb12f0b9bcc0f3",
+      "bytes": 3368460
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959277?format=textfile",
+      "sha256": "084eaaf41a06bde39f1cda90b72b9498869b1ab08ddfdafce3a043f83290de93",
+      "bytes": 3474335
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959285?format=textfile",
+      "sha256": "c22b843f05f85e36ed0f1858176fcc4af6cf80cb75895e19447a112ff4a5ed0c",
+      "bytes": 3311481
+    },
+    {
+      "source": "bsrn",
+      "station_id": "BAR",
+      "file": "BAR_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.959288?format=textfile",
+      "sha256": "a034390a758a5782fbd46f479259e9bcdaf5d2a56ab792cfddffd5c4c45e411c",
+      "bytes": 3474944
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925117?format=textfile",
+      "sha256": "85adc954ca358058aff20df74ed9ba3b1b67792708f0db096419c550d18039b7",
+      "bytes": 5775244
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925119?format=textfile",
+      "sha256": "14db963a93daf161779d78e03544580f3d0ac21c2db905f2461bcf7e3c4e89fe",
+      "bytes": 5456417
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925120?format=textfile",
+      "sha256": "e3ebdf3819f167b54b322e6e90c209914d24155ddc46b64ff73d7e3f91bc8ec9",
+      "bytes": 5706891
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925121?format=textfile",
+      "sha256": "03045ea5685f966493a0d06798fb8cd4d69b8ca3a003f9f0c3cd4a00467de88a",
+      "bytes": 5710641
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925122?format=textfile",
+      "sha256": "5a1c265463be0037a2215671526fd241f23ae979be40e9f42b0398dad7d1d6c2",
+      "bytes": 5800328
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925123?format=textfile",
+      "sha256": "0356ab3815c5faec3217a0c9d71a2b507d0dcebcfbe5455802fdbfdf65651d88",
+      "bytes": 5615622
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925124?format=textfile",
+      "sha256": "893eada90f477951b31dcf2de1e6f07bbbd68997af3847d747eb608c87e54fa9",
+      "bytes": 5770854
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925125?format=textfile",
+      "sha256": "b6ee37af73c1d5e2ba9debbf932d3bf18eddb6dd146261298addc5c6d9bcf69a",
+      "bytes": 5802125
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925126?format=textfile",
+      "sha256": "963551dbb78e779f17f96a2d26e73037d15bbc461cd12a45e3d6f143b16d3a41",
+      "bytes": 5686143
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925112?format=textfile",
+      "sha256": "97e27c83c43220fbd7d4ca38b0e7324fddd0d3e2cbe6455ea7d88deec651d8d9",
+      "bytes": 5848579
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926549?format=textfile",
+      "sha256": "f018adda636d98b318fc1100137703a84095bfd9be2e19e54d659569c0bbd1fd",
+      "bytes": 5373893
+    },
+    {
+      "source": "bsrn",
+      "station_id": "IZA",
+      "file": "IZA_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926556?format=textfile",
+      "sha256": "8c9684b2f0f1128cc565e970a11d451d2b3282dc1dcabbc62ae2124962319874",
+      "bytes": 5386085
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919922?format=textfile",
+      "sha256": "82b6ecd186a7a4e1a54a80238ca9a986bc6657e4e812bf46a486e9a13d6b1854",
+      "bytes": 2016074
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919923?format=textfile",
+      "sha256": "62b256212a84a210c16be6c6ee13e0d74f54a8a3a73e0edd20521a190e84de5e",
+      "bytes": 1942184
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919924?format=textfile",
+      "sha256": "2b295dc56d4c647e6ab48afbb76d7b5938aa75b558e891060deb2276f696c155",
+      "bytes": 2084650
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919925?format=textfile",
+      "sha256": "e677c2ba84772f3f587df39e6258736e2fb6ce119d9160ed6b2c355e449efb15",
+      "bytes": 1977364
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919926?format=textfile",
+      "sha256": "8578ccfd1bc26b0344c93eee1bd9849d50db0be42bd8a1a967faf91b81c45d62",
+      "bytes": 2140238
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919927?format=textfile",
+      "sha256": "25c54cba192af61e670c345e9f93e0844018158938a52996f392d43426234f09",
+      "bytes": 2085698
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921242?format=textfile",
+      "sha256": "5cc6a53eb218ff8dedce2b58af80ad13ebc6b03d3f8804b0c8a64f3c712f6a84",
+      "bytes": 2091310
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922723?format=textfile",
+      "sha256": "3332e57c6c403772b6fa59aa0dd2e82c5ad12405d5514b497116e5f39ef94048",
+      "bytes": 2132058
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924195?format=textfile",
+      "sha256": "e6e055ffac1b9dd15d590ac3b76f5676842b090dba33e04514e43e4fa21a0342",
+      "bytes": 2091551
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924799?format=textfile",
+      "sha256": "bccc931dfc04465cb0bf6a2f6f8e9e0c00a9541b56d7606ffc1b3a473664d40e",
+      "bytes": 2108876
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926542?format=textfile",
+      "sha256": "82a09e5c49557628f5c23b6ee987e938c10eb70b9e13c386ba00348fdc0154cf",
+      "bytes": 2033082
+    },
+    {
+      "source": "bsrn",
+      "station_id": "GIM",
+      "file": "GIM_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926543?format=textfile",
+      "sha256": "e034dda8492993b3c25e474819438e07cf6784712e404cb0a45d721b0da3ae45",
+      "bytes": 2086219
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913958?format=textfile",
+      "sha256": "fdcb3297c836525b6ebd14d4d7a6ecdc5632e30ef4449e3ac45dcf33eeecae04",
+      "bytes": 4933101
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913967?format=textfile",
+      "sha256": "935c4b2334e6a1f59e48828dad402039aeb6d6816ed7b59b3fe977e0b5f7eb30",
+      "bytes": 4745597
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932401?format=textfile",
+      "sha256": "ffd81d218ff5059cd0b8247caaedecca4745de8aad69fc429e226b721d517589",
+      "bytes": 5160865
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932402?format=textfile",
+      "sha256": "d81ade9cf198c7d1d6685cb12fb51c7d0a15dab1aeaaab69c9a7a99c68cec438",
+      "bytes": 5087267
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932403?format=textfile",
+      "sha256": "0443a85aefd35451ac6e1ba4a132c1ac858319f271291f0cfc02d1b4b6c8e18e",
+      "bytes": 5268913
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932404?format=textfile",
+      "sha256": "ab37c8ecc6cc1445abad87ff2eede95d6ece92cfa2624ab054c4c349fb9161a1",
+      "bytes": 5112457
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932405?format=textfile",
+      "sha256": "fe15326c8dcfd386786e0748ccad89ae97330fafffc588399acaa9a5f425406d",
+      "bytes": 5317818
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932406?format=textfile",
+      "sha256": "a25f35b4985d4cf42e6e8ff251975a25b59edf02ebd11f9d3f61544fec3b918b",
+      "bytes": 5249013
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932407?format=textfile",
+      "sha256": "8989616d2d635c877d5692a681e925a01b65bb24fac8c6f5fac0f8b545e76a8f",
+      "bytes": 5034772
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932408?format=textfile",
+      "sha256": "9b21a079ef1c5e12d6ce235745d4052874751709fb2fda20fa32eeef8d8f580c",
+      "bytes": 5067631
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932409?format=textfile",
+      "sha256": "45b17e84a27318ff4fb80f7236f76eca0512faaa54a8537fc940906698237ea2",
+      "bytes": 4156778
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAY",
+      "file": "PAY_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932410?format=textfile",
+      "sha256": "c3dd650e9394411b5106237d521581f0b6a84944421e694961dc8e3f47412346",
+      "bytes": 4258396
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918299?format=textfile",
+      "sha256": "2ea86ad762bb6c4e7f8ad15962023c9e0d4faea0bad25170db4ad5b9763997c8",
+      "bytes": 4136652
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918300?format=textfile",
+      "sha256": "e95ed3e762da1cd9af70a3a83317967a412ee9539246976ae08cadda6c422e15",
+      "bytes": 3856917
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918301?format=textfile",
+      "sha256": "6dfd68164b792eb89e8728a39fd5e4f5bcb95d34bd355af62a41988c246a7901",
+      "bytes": 4115917
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918302?format=textfile",
+      "sha256": "949cb9dd55afc65f27d5c4e84d2d6e270c7ffeffe6e0f77c0cb25bf365598686",
+      "bytes": 3975378
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921693?format=textfile",
+      "sha256": "f923069568522066f2f84566eb7baa3bd7d8f04f4c78ae1993d69cbcc717f9c5",
+      "bytes": 4033493
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921694?format=textfile",
+      "sha256": "5b9fd93415fa59f1a3d2b28c6db2d906c51b48e59a54e083faebaa6fb1a59c6c",
+      "bytes": 3631734
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921848?format=textfile",
+      "sha256": "31037be258deb6fc429b89f23d01555ac37f8239cfc4c0e4a5d6a1fb9240f56c",
+      "bytes": 3781407
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925590?format=textfile",
+      "sha256": "683c98df03cd01d85f978f308a0f80e53b4458620de26e7ab33377b483ddec7c",
+      "bytes": 3835118
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925591?format=textfile",
+      "sha256": "2c7501cf1ce14ee0c4f090991623f0ac7a3b4006d9d8823e8d910cb1cac008e3",
+      "bytes": 3663472
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925592?format=textfile",
+      "sha256": "c8662aec25795197cb0ec941828ce67a1cbfdf847c7356c6bb0193453a7515b9",
+      "bytes": 3857960
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931342?format=textfile",
+      "sha256": "5656433c8703f7dd9d339e5140e0620d2337235a5a4df69ac5e094223b48f520",
+      "bytes": 3769417
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FLO",
+      "file": "FLO_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931343?format=textfile",
+      "sha256": "1384a172ab171e730f78f1dd9e6785bac5befb384947da9e9a64a7dfd35c94d8",
+      "bytes": 3796424
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.936078?format=textfile",
+      "sha256": "2efcccd2bcbe71505689cdf78e27ca9e07614ebfef6c15fafa602fa163609bd5",
+      "bytes": 1878251
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.937825?format=textfile",
+      "sha256": "5b63b8beef0ac32d24d04fdecadf65bf0d823b20daed2ec814cc68d186a03262",
+      "bytes": 2750487
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.942637?format=textfile",
+      "sha256": "3ee343a4bed75b714e8d42bc6dce8d702e4fecd27a3247a4a8dbc77ad26d1545",
+      "bytes": 2934548
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.942638?format=textfile",
+      "sha256": "1815ddc9168d71c1590565e94d19b0d2f860060f710eac5f0fff8f5c6fa6d945",
+      "bytes": 2806814
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.942640?format=textfile",
+      "sha256": "a06068acb527d1a158336a99a3470a135b35e9f696fe451667bbe5af23fec221",
+      "bytes": 2614504
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.943048?format=textfile",
+      "sha256": "a40f1cec14440724f4282486987179a145bfd9def28ba1c36157d9c6af6a9aa5",
+      "bytes": 2757941
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.955264?format=textfile",
+      "sha256": "83cd220055b5038c44f9b34512bc4eed08d311761cf39e7a69a685a7ad31ddea",
+      "bytes": 2231099
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.975020?format=textfile",
+      "sha256": "2e9c23f77e18d128ab2d1870578af31f43ce77b8c736f05752a26b9a32a39c48",
+      "bytes": 2843847
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.975113?format=textfile",
+      "sha256": "19a2a7fb4f88dff425f69d386ea4beb114d06ac34e90c849a2c532124cbd9eef",
+      "bytes": 3159113
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.975021?format=textfile",
+      "sha256": "d0d6d7a74e5a461c7d728ded278b7747d9abf48773dab7d1f0d2c1043c4d7bdd",
+      "bytes": 3962295
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.975108?format=textfile",
+      "sha256": "83518eee693b140e32e2e49149050b5b5345a62d1ccd511f2158d2ae3ec94100",
+      "bytes": 3882683
+    },
+    {
+      "source": "bsrn",
+      "station_id": "PAR",
+      "file": "PAR_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.975112?format=textfile",
+      "sha256": "d78d80d0b0fd86b8a10f18a0b05a4700e24bf2acd97c671dd0af7ec081022d1e",
+      "bytes": 3652740
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962162?format=textfile",
+      "sha256": "87baf42a00976be217dc3bda68f6770533543f6afcbfbc2c2fcf12b4c32de834",
+      "bytes": 3726472
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962161?format=textfile",
+      "sha256": "0dba5884565b194534b9657dceb45da640aae2c70974372a880f26e60cc595ca",
+      "bytes": 3457138
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962156?format=textfile",
+      "sha256": "20d844d718d8eaca4feea20821fd5a9bd2ad104e59afe87c47666b379d858f1b",
+      "bytes": 3354759
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962155?format=textfile",
+      "sha256": "cdc8f28c3531ead130c218d738b1dc7b308cb2e39d0bc3914c9881731b739a1f",
+      "bytes": 2490969
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962154?format=textfile",
+      "sha256": "63cb407b470bac89ce4cbf14c2745dcdef43e1e6030c7b135ec33f39decd1cbb",
+      "bytes": 2076446
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962151?format=textfile",
+      "sha256": "3a2fa3911dddf2ca9cebaede9347a62be319a2f38a0b6ab36cff90e675c0bb50",
+      "bytes": 2009087
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962152?format=textfile",
+      "sha256": "d8ad11bff5c73392bd1275e9252cf029b617d47264781c4f4875bfdd9002eb6c",
+      "bytes": 2061255
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962153?format=textfile",
+      "sha256": "b84e4cde4eae1960d40b414f8f34ff071374a8f86be2fa2445e18bfe007c545a",
+      "bytes": 2055853
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962157?format=textfile",
+      "sha256": "95393873b05245b0c3eaf51ad8c5f6518dc940d8f72603bb3815386dbfc8c78d",
+      "bytes": 2544713
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962158?format=textfile",
+      "sha256": "36c720295235b4244a17a9959a3b9a90429ab5546ca9f7464c928f2a891a3b7b",
+      "bytes": 3482091
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962159?format=textfile",
+      "sha256": "a8fa2ee984d091c8d99ca184088e0fe4ed9eb6dc816928cc6d60b9742a398fbc",
+      "bytes": 3571122
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SPO",
+      "file": "SPO_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.962160?format=textfile",
+      "sha256": "645532d971d04a1a76ad7844e2beb44c0171e7938612fb853b24da0778b60aca",
+      "bytes": 3695511
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NEW",
+      "file": "NEW_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.936773?format=textfile",
+      "sha256": "6f278f230e9929b0517d9d739816c16d3ab9c0f14ea2502ab6b9f2cbc43af1f4",
+      "bytes": 2808595
+    },
+    {
+      "source": "bsrn",
+      "station_id": "NEW",
+      "file": "NEW_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.936774?format=textfile",
+      "sha256": "d22ac3222700db456e9be42802535aae8f10ba5e03e28132ca50d8fd50f93b44",
+      "bytes": 2801100
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914467?format=textfile",
+      "sha256": "a30014e90f7165bab850ba7ce2af7acaef3e278d05783fcc2ca084ddeeb14d33",
+      "bytes": 4502685
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.915875?format=textfile",
+      "sha256": "90ea086323a4d07e3d7a9a4356c991c49a3b4fb6748386ff689927263b9af6aa",
+      "bytes": 4273822
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918581?format=textfile",
+      "sha256": "daadfc50010c155e1d7afe889804264e3a3ac97a3e6805d1f8d75cdc60f9ca0e",
+      "bytes": 4576494
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.920086?format=textfile",
+      "sha256": "ade7cf01679a4a3bf1f63b5f9f03b86e1e2f53dfd0ad1ec1c052ca332c3fdf05",
+      "bytes": 4487032
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924463?format=textfile",
+      "sha256": "21fb50fc00b9dbbda1a10cc4d944d2e028da024caa02713e0d20331411f59304",
+      "bytes": 4646809
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924466?format=textfile",
+      "sha256": "84cce9bdc860be641cab32b0684fdbac61d82ac49aa9389149322c8fc302bac1",
+      "bytes": 4492402
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924484?format=textfile",
+      "sha256": "4b12ae05f97ed944e3f97dd78886df315c2df4301f5caa1995ee8f88f7d566d4",
+      "bytes": 4575547
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924488?format=textfile",
+      "sha256": "59b8ba914917565ee7e75704d01e51aae282e26be0901fc2d561125eb70c66ef",
+      "bytes": 4695637
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926004?format=textfile",
+      "sha256": "d6dcc600423fa7b86df4aab246f436a4e0187873a1b2279a07ed83350f9a1281",
+      "bytes": 4428315
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927029?format=textfile",
+      "sha256": "10e788216fb0d85240f83c2dfe4e0a185495feca355b867509246e58f59d4bdf",
+      "bytes": 4519535
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927711?format=textfile",
+      "sha256": "010e89545704663d21b0d5d0dd0f5f233d12dd1a534a6de9a02fda5f6ae43455",
+      "bytes": 4384395
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAT",
+      "file": "TAT_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.929208?format=textfile",
+      "sha256": "1db1b6ef063f3deca21f33fa8d251ae08fa8cebfb6ce9c8585b427185b1f612e",
+      "bytes": 4507879
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913540?format=textfile",
+      "sha256": "bffc8836b764a12347b2cab5f90741c0282ef90a0a88adde45c5bc85ba5a35aa",
+      "bytes": 3315064
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914992?format=textfile",
+      "sha256": "ababeef92bd164f0b59da628758ab4fae8f2c77bdc739b409f67d3c82b9098f6",
+      "bytes": 3137919
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918575?format=textfile",
+      "sha256": "0d2322c465e8cc6a9b70a942ec8dbb02786fdfd3c4159d8634759aa554ad2db8",
+      "bytes": 3327146
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921038?format=textfile",
+      "sha256": "aaa7080a7a91050560883e66349365c6b161cdadda770ca3bcea4b7b7606cd4f",
+      "bytes": 3247659
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922854?format=textfile",
+      "sha256": "0ada8f3e8950196bd3a46d25c2acf8883d7b60466e6eb3eaa3c24fbee89f8c99",
+      "bytes": 3379443
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923646?format=textfile",
+      "sha256": "36aad4d9cdda5711e7a238d4229efdc285b5f058e7cae6396875105eeaa8c68d",
+      "bytes": 3323295
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925963?format=textfile",
+      "sha256": "99bf58deedc98c2f177f7e257feef230d73ecff078f67ddb66ff9f9efe2425ab",
+      "bytes": 3429874
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925966?format=textfile",
+      "sha256": "f674c0b892a008de1c5f146700d912a92037b143e2912ffee35f1d794aeae3fa",
+      "bytes": 3389065
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928320?format=textfile",
+      "sha256": "296b9d60de70b313f01bc669f2035d4260bdaa7da3416a3401968be37b680afb",
+      "bytes": 3278508
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928323?format=textfile",
+      "sha256": "644a4a49430323b9d4d6e31e8be128ae2d8a075c4c9d866623242b82fc7534e4",
+      "bytes": 3363947
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930645?format=textfile",
+      "sha256": "b19e4a3adefd5204d63894bc784aa04f66de5f94f9e8f30c9028f4c8b302e426",
+      "bytes": 3219763
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ISH",
+      "file": "ISH_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930648?format=textfile",
+      "sha256": "c7abff6ea3a86727930181f6d0a770fe9b8af34a74ac1a3b9f7a60fcfc020944",
+      "bytes": 3260805
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913537?format=textfile",
+      "sha256": "031b0b66fb627d34062f11f6b6891d6caaed5a40fceee74f64d2e52b18e41aa3",
+      "bytes": 3263935
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914997?format=textfile",
+      "sha256": "c8dea71e1bd315f044b1b9935ce7fe438037079dd8116983561224394251b608",
+      "bytes": 3095741
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918578?format=textfile",
+      "sha256": "273be99dae4327b52d0926a49d7adfa03a3e5a140962d78d3ade134405f2ecd6",
+      "bytes": 3341956
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921043?format=textfile",
+      "sha256": "ef7c7912fbc2212f937b261eca6baf2f00d302a342b8914c53490ce0fc89a8ac",
+      "bytes": 3296314
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922086?format=textfile",
+      "sha256": "1bb76dca0722396bb1b8a10c078409f713675855f078177c4b7f474d0adf3a5f",
+      "bytes": 3406452
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923642?format=textfile",
+      "sha256": "6f1cb87c4fd08dd3f6a80068deaea283b2d4b412d81cff0f1438ff664d0c0ef3",
+      "bytes": 3298190
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925956?format=textfile",
+      "sha256": "851bdee4a27e11e375c5c31231801bdedf3a6e715eac856e31e11b6e553f51a4",
+      "bytes": 3338117
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925959?format=textfile",
+      "sha256": "3d5d8ede6ac3530897248d1386218650b33f7ded01a25f48824771bff050e129",
+      "bytes": 3419065
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928313?format=textfile",
+      "sha256": "99e2389d13693af4e373c38907302986262e44a15b1ac5389039abc0f91912d7",
+      "bytes": 3131588
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928317?format=textfile",
+      "sha256": "36b93a201d7f6bb8d12d9661bf832d14d1f82e228fbb5c38e131d6c7d62177f2",
+      "bytes": 3345038
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930633?format=textfile",
+      "sha256": "4656dd3dee9dd97a0223c0b65d4ba59b919b00dfd808ce526b70e54ab75f6080",
+      "bytes": 3191482
+    },
+    {
+      "source": "bsrn",
+      "station_id": "FUA",
+      "file": "FUA_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930636?format=textfile",
+      "sha256": "14a55f56f6a24fe3077febc786a341b92d5557a5d8d6d7e700e113c6cb0ae518",
+      "bytes": 3282138
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914846?format=textfile",
+      "sha256": "dad96064baf4e1ec8d13346fc833e45715f3e9a88afeda241760c2ed3e214dfe",
+      "bytes": 4236896
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.917617?format=textfile",
+      "sha256": "ed7088c2412f1b4e5e99826435e220049a5d37247262546722efaa276b2545d2",
+      "bytes": 4077370
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918405?format=textfile",
+      "sha256": "4a4dffdc4d600c7df1c9312a7ab9652b47d927752f1cdb85bb9771a7f59a71ce",
+      "bytes": 4499028
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.919271?format=textfile",
+      "sha256": "1fd43ea3f73049ebe369ec8cd56149b73154a029cb1ffbfe99d13be5bf50eb1a",
+      "bytes": 4412574
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.920195?format=textfile",
+      "sha256": "55e6dac3764dca238ee3c671cebf74590d1451fdae62798a7f17a41a2ebe93c5",
+      "bytes": 4664762
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932470?format=textfile",
+      "sha256": "c953494fc7907f0495ff8d2aea283841e0b058bf8fab460c5ba8f8b6744d0612",
+      "bytes": 4509370
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.932472?format=textfile",
+      "sha256": "7fc054ac4a276362491f7ae256fb806d05ac23dc50d6cd39fc9eb77ddf116d8b",
+      "bytes": 4658635
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.933082?format=textfile",
+      "sha256": "25d61b37a341a275825e62cf36fb5cba2b1d311541519a0db4d3e254119af6cc",
+      "bytes": 3141768
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.933084?format=textfile",
+      "sha256": "7e88a575b115ada9f781bed78b450ce5d1c53a037ff20ccde4e3ad8f27bc6a14",
+      "bytes": 2980820
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.933476?format=textfile",
+      "sha256": "48270c272eec229e98fad0af1963f7897ec6a8512e6b5b76bc538b724c420349",
+      "bytes": 4273645
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.933478?format=textfile",
+      "sha256": "e88cd235ecfd5868d118a14c98e950fabc373dc5439895b24edb7003d330e5cb",
+      "bytes": 4119629
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TOR",
+      "file": "TOR_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.934492?format=textfile",
+      "sha256": "bbe8a540d8bc6d16d1f7c77de94e58a857410d8af08a5048a759ed7bfb0c712d",
+      "bytes": 4220085
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998118?format=textfile",
+      "sha256": "e8cd95d0fe6cc38fde1cda8ed75d0badd4a8896da0e88e1db5990778662924cf",
+      "bytes": 3327179
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998112?format=textfile",
+      "sha256": "3bfd41cae7915e5559cb475881f9ffbc4c6a08de8dadd33269b9949b485d4e60",
+      "bytes": 3060217
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998120?format=textfile",
+      "sha256": "ef7ff814040eb89b00cce7ff6ce4ef5b3fc506191938f5a2d9c7e1a228dc1ef1",
+      "bytes": 3223061
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998111?format=textfile",
+      "sha256": "fa2a6c849dc46009f894a15e0ce9ecd4d2b97f62569123263eae23ba427cf507",
+      "bytes": 3085592
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998113?format=textfile",
+      "sha256": "2ca13eb7e63a58e5b46aee307aabcd6b309de743bf89a67a460847a8897be1a6",
+      "bytes": 3140481
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998109?format=textfile",
+      "sha256": "5a704455fc9223364b656514ae0fc5bc1cdb59e87c057b540dc8a6dad01ac250",
+      "bytes": 3009207
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998114?format=textfile",
+      "sha256": "a6682c801aa656f4f6c63a85fd7c22f677347ed2a11a81f031764e9f24f3e90f",
+      "bytes": 3077111
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998116?format=textfile",
+      "sha256": "39f29d3b6691fa57cdc679c3471e794252482c78d861b05b9f5361febda0c1cb",
+      "bytes": 3177428
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998110?format=textfile",
+      "sha256": "a8d93cc751ae9d8c483e8ccd4b830031071aee05f7cc7e4225f46ac8bc2c9d77",
+      "bytes": 3119768
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998115?format=textfile",
+      "sha256": "cf388fa74251c3e1c8113d11bfb77a56ff0fdc8b8e46f352a76c42a5bf90199a",
+      "bytes": 3260808
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998117?format=textfile",
+      "sha256": "0cf0f1cc43ca342c051c89c54abf2a752eced86cd0a2b99b3cfd27033253a226",
+      "bytes": 3208326
+    },
+    {
+      "source": "bsrn",
+      "station_id": "LAU",
+      "file": "LAU_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.998119?format=textfile",
+      "sha256": "e7a4c37a64c9fb293598b012428bd243213fc0b0c415d6cae13e7e12da4837f6",
+      "bytes": 3322527
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913544?format=textfile",
+      "sha256": "8cf02a5885d1480670fb2be8cf9b84eb8d0d87351fd642cdcd96327286f4205f",
+      "bytes": 3334143
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914987?format=textfile",
+      "sha256": "e0e0f4646e36aa3f8167a59fdceb78ff41909d32b268cd623488f9c0d958783b",
+      "bytes": 3155390
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918572?format=textfile",
+      "sha256": "ef5e7181184cb8c5243d5fa32456654446eea90ec1bc8b7678301c0f13a35c97",
+      "bytes": 3396948
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921034?format=textfile",
+      "sha256": "e2407e652d31dd6052f747244b1ad68fa4d2a8bc7087f6049899a60b06dbfb66",
+      "bytes": 3307824
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922089?format=textfile",
+      "sha256": "31bb1f17c7907475c3178b33562c68409cefcdbcd3af00273c5f994dc40c9b68",
+      "bytes": 3456036
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923650?format=textfile",
+      "sha256": "29c107081cb9d7637de0aae6e88814b3411e28bedf3af98271e8bb97e6951c39",
+      "bytes": 3363616
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925970?format=textfile",
+      "sha256": "cc77e54bce2ac2db49f82b0880c20ed6fcf7f0e67446077f0c0bfda5b9557821",
+      "bytes": 3426915
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925973?format=textfile",
+      "sha256": "d3275b3cca0d1e02980b295789646297c66517471b463503fd35c82ce2ec0e98",
+      "bytes": 3380907
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928326?format=textfile",
+      "sha256": "f6372400ba4404d8bbb76e732d90708487a93308175c7364e867206298db32ad",
+      "bytes": 3294278
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928329?format=textfile",
+      "sha256": "d683163e2d8d985a29cf03c8f3dad720d40830baad4163ae498699b66022c42c",
+      "bytes": 3356908
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930656?format=textfile",
+      "sha256": "860e32b34bc902960e2bcb69d1276b0239721d950a669a063a59fa7897f3690b",
+      "bytes": 3103378
+    },
+    {
+      "source": "bsrn",
+      "station_id": "MNM",
+      "file": "MNM_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930659?format=textfile",
+      "sha256": "89d38cca44fb6fff3fd19888c76ac5bf8ae1a7af0b904cca16b37137dc02f90d",
+      "bytes": 3239097
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.938653?format=textfile",
+      "sha256": "dfa38244fa3309be43d9a922f90b765cd8861a801eaf6752bba51152fbb490c1",
+      "bytes": 4903963
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927768?format=textfile",
+      "sha256": "740920cac9c5d54f30b2a1b99dc433223d7e2e5542122b66b8a4475a61916f22",
+      "bytes": 4464732
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927772?format=textfile",
+      "sha256": "1a98f19b81ff9666ef5a78106ead844ae5747a05d020a1776ee4f2a2989c64f7",
+      "bytes": 4518605
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927776?format=textfile",
+      "sha256": "78c240bc03e38b610c669b21dd26fcf9dc7ae738d4ba7d198f4f6fd4b8b3cc82",
+      "bytes": 4278661
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927807?format=textfile",
+      "sha256": "5f3ed862a10e1f08f65cd62c961c6aedeb1474308bf4f27e7d2bd74c162bdfca",
+      "bytes": 4292425
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927810?format=textfile",
+      "sha256": "a562831ec136a011adc181e483c0d8743fd2dc3739b598b0629a61e2ca84a58d",
+      "bytes": 4121275
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927813?format=textfile",
+      "sha256": "49afce3c50a4c4e63b185327ca04f018419b84330f9bbd6ca63b3f4fcb53ed14",
+      "bytes": 4291368
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927817?format=textfile",
+      "sha256": "8ea2faf9013076e00442f69e995ea934f09d4ca32be4aa5b9279061f7c39ffbe",
+      "bytes": 4350975
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927820?format=textfile",
+      "sha256": "34b375b0a390b90f0b954d0d4e10b53f86bd299947aecdc0b410d3f338ba716c",
+      "bytes": 4440681
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927823?format=textfile",
+      "sha256": "0e668a573c0d3e06531432a0e4ec2430f7bdca4427c94bcbcbd835f390046179",
+      "bytes": 4732659
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927826?format=textfile",
+      "sha256": "f9d26d5562e5ba08642eb236aaf49c9d3bcaefa03cec615d5bb4f565424bba69",
+      "bytes": 4555483
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SYO",
+      "file": "SYO_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927829?format=textfile",
+      "sha256": "c6a5c3c891b16332f9ffada6338e9ad768347228006ae384f359dee55b6da2f1",
+      "bytes": 5001195
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.913548?format=textfile",
+      "sha256": "fa4cad3ea37588751af66997538c38b1367acefd919e5229541312d5eb7305f7",
+      "bytes": 3261323
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.914984?format=textfile",
+      "sha256": "a79c309fb10e46e7d63d1355c94afddb99b9c4364801eb2c1ad1095c04f3a5af",
+      "bytes": 3084473
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918568?format=textfile",
+      "sha256": "143c3e8737f487a202497a544cb965e27c9e6854583eb4c8b9cab3390915b34b",
+      "bytes": 3354625
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921030?format=textfile",
+      "sha256": "3dc25decd26c604ddcf10995e05b853f1ba8b5c5ef7b33f54f7a5b1533ebb5cd",
+      "bytes": 3289604
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922869?format=textfile",
+      "sha256": "adedb8598904b40b89c574412217b1aa4818f7e8f414b5654253051e8bda59bd",
+      "bytes": 3413729
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.923658?format=textfile",
+      "sha256": "db92f609a02cfd4dbc5ef0b6f16df2b0203c4e09bca047fa2d88cb1a5a8eb53c",
+      "bytes": 3254563
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925977?format=textfile",
+      "sha256": "48dbfc2954b4ca2e48f5c9bf7d5203e43a50985632769fb2eae5f379e692516a",
+      "bytes": 3430671
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925980?format=textfile",
+      "sha256": "d74af58b07398227bf5c04a31bff5a6bd57ca0abd66e3987b4fdbef830e2cd31",
+      "bytes": 3403333
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928332?format=textfile",
+      "sha256": "019443bed8ae1243c1460c51d5e340a7cacc1e655d249b0899c19c039518f139",
+      "bytes": 3238134
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.928335?format=textfile",
+      "sha256": "6ce32087c7106d1b13c6c9d7e0802326a0a2fd1f91e2b7a74c7fd4d078cce66a",
+      "bytes": 3323623
+    },
+    {
+      "source": "bsrn",
+      "station_id": "SAP",
+      "file": "SAP_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.930665?format=textfile",
+      "sha256": "84468581a0d911a92e33cb25230c2f3262c3a568755e20349d7df8d314000f62",
+      "bytes": 1779277
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924356?format=textfile",
+      "sha256": "4b1990500ca01f872ee1ead72700732266fb249d97be32c5a110ba13e059ead5",
+      "bytes": 4835820
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921432?format=textfile",
+      "sha256": "5e2494b8797040834514af53a75ceb67e7e806f9b808c957aa79059d95c71fd2",
+      "bytes": 4299146
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921433?format=textfile",
+      "sha256": "bbae87e4f23b53fd53f79cae8224d77735e825555aa36dbc80fcdecdd9f034b8",
+      "bytes": 4135163
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921434?format=textfile",
+      "sha256": "c53ced9e5f3c44b59bd439610839d11e94e834535fdf41f4f18c44cb552a2d8f",
+      "bytes": 3908320
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926636?format=textfile",
+      "sha256": "0537fb9d35dcd0421952c0c1b40e8851707e07e031f55aa2f782165b993cbbd9",
+      "bytes": 3632148
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926637?format=textfile",
+      "sha256": "717732f7f0078f5a5553edc22a3e53f7e3ed88dc35a967d89a5979f52211d037",
+      "bytes": 3598052
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926640?format=textfile",
+      "sha256": "c067b5a6ae6925a21a9ce5a9520897fa40618b55bcfbf116e7905b9fa8beb482",
+      "bytes": 3732891
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926641?format=textfile",
+      "sha256": "1ca414ff6f5d3a919c5d2d5f59ddb85352a69a8c28facb8e8938f1bba0ebb655",
+      "bytes": 3739993
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926642?format=textfile",
+      "sha256": "0d38bf9d6f290d16e42a334e39b34bfd28bcccb32022ffa96c55dc1612a4f5e2",
+      "bytes": 4046602
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926643?format=textfile",
+      "sha256": "6a1818edde62acc765fd98c80ec1ff2f586812785e9e16b996b023bb9e13fbbc",
+      "bytes": 4476460
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926644?format=textfile",
+      "sha256": "e7dd7939e0335b763a6c72b16b43c167ef967d59aecb9f8c6f36f911deca77f7",
+      "bytes": 4434789
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DOM",
+      "file": "DOM_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926645?format=textfile",
+      "sha256": "b12c44a3e8cfe771c2035af914db299dd7194e2d9c12b1cbe39abed5656f3d45",
+      "bytes": 4437511
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ASP",
+      "file": "ASP_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924540?format=textfile",
+      "sha256": "2ea4af43c6c455c26d8e77454292cad0bae8d099733db76ee250fea4ab5e6fe3",
+      "bytes": 3078046
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ASP",
+      "file": "ASP_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924541?format=textfile",
+      "sha256": "3d118e0e2baba80d297f29dc12ff7e56c99af0a3841d3e212261d31e2da5ee7a",
+      "bytes": 3240342
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ASP",
+      "file": "ASP_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924542?format=textfile",
+      "sha256": "d4947fb74568a75367e1ea927f66c761404b84c0817aec2c731056c916ea7e34",
+      "bytes": 3119507
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ASP",
+      "file": "ASP_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924543?format=textfile",
+      "sha256": "bf64af898cbefb9add58cec22a658f04108e97efc1239f8257a53636c133e3ef",
+      "bytes": 3198690
+    },
+    {
+      "source": "bsrn",
+      "station_id": "ASP",
+      "file": "ASP_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924544?format=textfile",
+      "sha256": "0d887319235300d6b77644e1bb4aff8016ac20de60d6f15e96c816a145517584",
+      "bytes": 3089433
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DWN",
+      "file": "DWN_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924550?format=textfile",
+      "sha256": "afd93bd612904ee5385090822e05eda5947b597c5e56c256dfeb4cfcaa7fa0f8",
+      "bytes": 3222933
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DWN",
+      "file": "DWN_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924551?format=textfile",
+      "sha256": "bd1165a76e3842a7367ca88a9c6ab8bb8e63cac87bf45906bf54f5e9b2b56408",
+      "bytes": 3245474
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DWN",
+      "file": "DWN_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924552?format=textfile",
+      "sha256": "626d1796f258dfe9b50f92029a6dd72c250cbc975947fbca0f997146dd128c74",
+      "bytes": 3139954
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DWN",
+      "file": "DWN_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924553?format=textfile",
+      "sha256": "067baab7849891ed283f3f769b7ba826ef94c78c2095908d9f42aea9c84d7692",
+      "bytes": 3123616
+    },
+    {
+      "source": "bsrn",
+      "station_id": "COC",
+      "file": "COC_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924546?format=textfile",
+      "sha256": "0543db6f4f93d8954d695f7217b8fff53362e8ac4eb70cc3726353578fca8b33",
+      "bytes": 3021678
+    },
+    {
+      "source": "bsrn",
+      "station_id": "COC",
+      "file": "COC_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.931157?format=textfile",
+      "sha256": "857d1ebd8958249dbbb06e350e239f1782146fe7a194d999e3430209c83a72bb",
+      "bytes": 3254877
+    },
+    {
+      "source": "bsrn",
+      "station_id": "COC",
+      "file": "COC_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924547?format=textfile",
+      "sha256": "060566b4a9b9bcba36ad3413c827f2d9b0fac6ad8dd221d6d4b4395cbb7e6437",
+      "bytes": 3082670
+    },
+    {
+      "source": "bsrn",
+      "station_id": "COC",
+      "file": "COC_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924548?format=textfile",
+      "sha256": "d5f664ec474b53b035c4ab83d759b9cb5eddeda4b59674d5e093f90cfbcc9e45",
+      "bytes": 2908052
+    },
+    {
+      "source": "bsrn",
+      "station_id": "DAA",
+      "file": "DAA_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.912075?format=textfile",
+      "sha256": "ef6c2513f0f45757d701a7790b9cd61a19a0f177722331d9cf3153afd4ba2071",
+      "bytes": 3454542
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202001.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.915996?format=textfile",
+      "sha256": "b4cbb7e9acdaee5f22fa447619b60eda8bbadcf7866604bb8a5a04b194598078",
+      "bytes": 1542440
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202002.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918001?format=textfile",
+      "sha256": "814b54659f9a2c5351aef7b3a5542885ec8dfc433a9f1a053026c23d0e99a686",
+      "bytes": 1416367
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202003.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.916005?format=textfile",
+      "sha256": "cbb59e13b8c56949db1082baf7f5a1f874e5b129266ca5b0deba0264dc9102b5",
+      "bytes": 1528116
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202004.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.916009?format=textfile",
+      "sha256": "1c3fd57617a3bc3cdb2b8a18066699e83fea90d34b37aee5d9e61eb0ee6c13e5",
+      "bytes": 1455400
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202005.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.918695?format=textfile",
+      "sha256": "cc14e12ca5b38ffcc71ac80b61bda3ca45e2d30ab703722b3ad9aca657a42f40",
+      "bytes": 1494306
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202006.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.921236?format=textfile",
+      "sha256": "4d20258b39f04cf44330bd58a2e94be478ae763d5b76107d3f8d72e211991fb0",
+      "bytes": 1484039
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202007.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.922202?format=textfile",
+      "sha256": "eaca1e471278efd4c0e8fdc9d88cb2f6370d6521cf58e13e51726bce33fbfc69",
+      "bytes": 1481391
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202008.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924345?format=textfile",
+      "sha256": "5bda38404185539446dcffeb4108cdde4eb623d7ebd7f855f81c30ca8c86753c",
+      "bytes": 1491161
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202009.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.924349?format=textfile",
+      "sha256": "906cecf7b478e016068a2700361bf32f2c41d3e525a1526fd2ed660dc7e45834",
+      "bytes": 1477057
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202010.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.925107?format=textfile",
+      "sha256": "08ae9f27b2cd4eaadbb69e35ad5071d2f6fb87a3fd0556d150b6b777e9b07ed5",
+      "bytes": 1532092
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202011.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.926565?format=textfile",
+      "sha256": "ab53e02afb636b491fc7688b2e33b3fe611c732c121ab12fcd466f03784195b2",
+      "bytes": 1492205
+    },
+    {
+      "source": "bsrn",
+      "station_id": "TAM",
+      "file": "TAM_202012.tsv",
+      "url": "https://doi.pangaea.de/10.1594/PANGAEA.927400?format=textfile",
+      "sha256": "783f70a28cd85de5fd44d7ed4b0d7403ae2d11093b1dbbacd0dd86356cc6a46e",
+      "bytes": 1521635
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 - **Associated Paper**: *Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy* (Under Review at *Scientific Data*)
 - **Repository**: https://github.com/YonganZhang/SphereClimate-10
 - **Interactive Explorer**: https://yonganzhang.github.io/SphereClimate-10/
-- **Archival DOI (Reserved)**: `10.6084/m9.figshare.35232337` (pending formal publication activation)
+- **Archival DOI (Reserved)**: `10.6084/m9.figshare.35441362` (pending formal publication activation)
 
 ## Composition & Structure
 

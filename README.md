@@ -26,7 +26,7 @@
   <a href="https://www.nature.com/sdata/"><img src="https://img.shields.io/badge/Target%20Journal-Scientific%20Data-0F4C81?style=for-the-badge&logo=springer&logoColor=white" alt="Scientific Data"></a>
   <a href="https://yonganzhang.github.io/SphereClimate-10/"><img src="https://img.shields.io/badge/Interactive%20Website-Live%20Playground-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
   <a href="https://yonganzhang.github.io/"><img src="https://img.shields.io/badge/Author%20Homepage-yonganzhang.github.io-1D1D1F?style=for-the-badge&logo=homepage&logoColor=white" alt="Author Homepage"></a>
-  <a href="https://doi.org/10.6084/m9.figshare.35232337"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35232337-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
+  <a href="https://doi.org/10.6084/m9.figshare.35441362"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35441362-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
 </p>
 
@@ -104,7 +104,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 
 | Track | Release Asset | Coverage & Licence | Access |
 | :--- | :--- | :--- | :--- |
-| 📦 **Track 1 · Static Archival DOI** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h Reference + Evaluation Receipts | 441 redistributable CF-1.8 stations (`85.36M` obs) + 64,800-cell 96h global (`CC0-1.0`) + WRMC-compliant 36-station BSRN DOI retrieval | [**Figshare DOI**](https://doi.org/10.6084/m9.figshare.35232337) |
+| 📦 **Track 1 · Static Archival DOI** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h Reference + Evaluation Receipts | 441 redistributable CF-1.8 stations (`85.36M` obs) + 64,800-cell 96h global (`CC0-1.0`) + WRMC-compliant 36-station BSRN DOI retrieval | [**Figshare DOI**](https://doi.org/10.6084/m9.figshare.35441362) |
 | 🔄 **Track 2 · Living Daily Feed** | Planned 365-Day Rolling Global 10-Minute Operational Archive | Four-season daily NOAA GFS (`CC0-1.0`) downscaling workflow with cryptographic provenance tracking | Planned on **Hugging Face Datasets** |
 | 🧪 **Track 3 · Reproducible Capsule** | Source Code, Frozen Weights & Offline CPU Compute Capsule | Self-contained MIT codebase + frozen production checkpoints + deterministic offline CPU verification | [**GitHub**](https://github.com/YonganZhang/SphereClimate-10) & **Code Ocean** |
 
@@ -158,7 +158,7 @@ SphereClimate-10/
   author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
   journal = {Scientific Data},
   year    = {2026},
-  doi     = {10.6084/m9.figshare.35232337}
+  doi     = {10.6084/m9.figshare.35441362}
 }
 ```
 

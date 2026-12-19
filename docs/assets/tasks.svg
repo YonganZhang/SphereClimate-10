@@ -82,7 +82,7 @@ text {
 
   <rect x="708" y="114" width="254" height="64" rx="7" fill="var(--card-2)" stroke="var(--primary)"/>
   <text x="718" y="132" class="label" style="fill:var(--primary);">Track 1 · Figshare Permanent Deposit</text>
-  <text x="718" y="148" class="small">DOI: 10.6084/m9.figshare.35232337</text>
+  <text x="718" y="148" class="small">DOI: 10.6084/m9.figshare.35441362</text>
   <text x="718" y="164" class="small">441-stn Obs + 96h 64,800-cell Rec + Receipts</text>
 
   <rect x="708" y="188" width="254" height="64" rx="7" fill="var(--card-2)" stroke="var(--teal)"/>

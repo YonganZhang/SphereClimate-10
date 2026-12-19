@@ -13,7 +13,7 @@
 - **独立交互式官网（58,320 格点全球误差地图 + 晴空物理沙盒）**：https://yonganzhang.github.io/SphereClimate-10/
 - **1080p 科研逻辑解说视频（英音 + 中英双语字幕）**：https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4
 - **数据卡片与合规说明**：[DATA_CARD.md](DATA_CARD.md)
-- **Figshare 预留永久 DOI**：`10.6084/m9.figshare.35232337`（审稿期预留，正式发表后激活）
+- **Figshare 预留永久 DOI**：`10.6084/m9.figshare.35441362`（审稿期预留，正式发表后激活）
 
 ## 核心创新
 
