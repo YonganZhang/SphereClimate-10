@@ -2,7 +2,7 @@
 
 # 🌍 SphereClimate-10 & GlobalMet-10
 
-### *Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy*
+### *Global 10-minute meteorological datasets and spherical generative model for climate data imputation*
 
 <p>
   <strong>Yongan Zhang</strong><sup>1,2,3</sup> &nbsp;·&nbsp;
@@ -154,7 +154,7 @@ SphereClimate-10/
 
 ```bibtex
 @article{zhang2026globalmet10,
-  title   = {Global 10-minute meteorological benchmark and spherical generative downscaling for renewable energy},
+  title   = {Global 10-minute meteorological datasets and spherical generative model for climate data imputation},
   author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
   journal = {Scientific Data},
   year    = {2026},
