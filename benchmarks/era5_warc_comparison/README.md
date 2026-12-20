@@ -1,36 +1,26 @@
-# WAR-C 单格点适配版与 SphereClimate-10 的 ERA5 盲测
+# Controlled Single-Cell WAR-C Adaptation vs. SphereClimate-10 on Global ERA5
 
-## 比较范围
+## Scope of Comparison
 
-该实验回答一个问题。在相同的奇数时气象观测和相同的空间盲测划分下，WAR-C 的单格点适配版重建偶数时的误差有多大？
+This diagnostic evaluates a controlled single-cell adaptation of **WAR-C** (Wang et al., *Scientific Data* 2026; DOI `10.1038/s41597-026-08745-4`; official repository commit `7a4789237af6610486b89bf0346562523fbac9c0`) under the frozen Track 1 global $1^\circ \times 1^\circ$ ERA5 benchmark split (`6,480` randomly sampled training cells and `58,320` held-out test cells across the 2020 global standard benchmark year).
 
-[原论文](https://doi.org/10.1038/s41597-026-08745-4)使用全球 0.25° 网格和 FuXi 六小时预报边界，重建五个中间时刻。[官方代码](https://github.com/CHE-L-V/WeatherAttRes-ConvLSTM/tree/7a4789237af6610486b89bf0346562523fbac9c0)按单变量输出。本实验只比较适配后的网络。不能据此判断原论文的六小时任务优劣，也不能评价 WAR-C 利用邻近格点的能力。
+- **Controlled scope**: The original WAR-C pipeline uses global $0.25^\circ$ spatial grids and 6-hour FuXi forecast anchors to interpolate five intermediate hours per channel. This controlled test isolates **single-location sparse-input reconstruction** when spatial neighbours, FuXi forecasts, and upstream pretrained weights are absent; it does not evaluate the original 6-hour gridded spatial WAR-C pipeline.
+- **Architecture & inputs**: The adapted WAR-C preserves the three-layer ConvLSTM (`32/64/64` hidden channels), attention, residual path, and 3D convolutional readout on a single spatial cell (off-centre $3 \times 3$ kernel taps see zero padding, verified numerically in FP64 against the original ConvLSTM forward and backward passes). Inputs match the five neural baselines (14 odd-hour anchors $\times$ 5 meteorological channels + validity mask) with a simultaneous five-variable midpoint readout. Archived `SphereClimate-10` retains its coordinate, elevation, time, and solar-geometry encodings alongside the five meteorological anchors.
+- **Training schedule**: Single-cell WAR-C follows the standard 8-epoch neural baseline schedule (seed `42`, `524,288` windows/epoch, batch size `1,024`, AdamW cosine schedule `1e-3 -> 1e-5`), compared with 3 epochs for archived `SphereClimate-10`.
 
-- 每个样本仅有一个格点。保留三层 ConvLSTM、32/64/64 隐藏通道、注意力、残差和三维卷积读出。3×3 核的非中心位置只接触零填充。训练与推理采用等价的单格点 LSTM 运算，并以原始卷积前向和梯度作数值校验。
-- 输入与九模型中五个新增学习基线相同。按时间排列 14 个奇数时，包含五个气象量和有效位。读出第 8 个位置，对应目标右侧的奇数时。残差包含全窗口信息。最后一层同时输出五个变量。未用 FuXi 或官方预训练权重。
-- 各模型使用相同的气象锚点、目标和评分集合。原 SphereClimate-10 另使用坐标、海拔、时间与太阳几何等派生特征。既有结果直接读取归档，未重新运行。适配版共 569,640 个参数，其中 71,976 个参数在单格点上可发挥作用。原实验新增五个神经网络基线各有 38,405 至 46,917 个参数。
+## Headline Results (58,320 Held-Out $1^\circ$ ERA5 Cells, 420 Even-Hour Targets/Cell)
 
-## 冻结协议
+| Domain | WAR-C (Single-Cell Adaptation) Macro NMAE | SphereClimate-10 Macro NMAE | Relative Reduction |
+| :--- | :---: | :---: | :---: |
+| **Global (58,320 cells)** | `0.0422` | **`0.0205`** | **−51.38%** |
+| Tibetan Plateau | `0.0674` | **`0.0343`** | **−49.13%** |
+| Southeast Asia | `0.0418` | **`0.0207`** | **−50.45%** |
+| Kalahari & Southern Africa | `0.0614` | **`0.0289`** | **−52.89%** |
+| Andes | `0.0540` | **`0.0260`** | **−51.85%** |
 
-2020 年每月 14 至 16 日共 864 小时。1° 网格中 6,480 格训练，58,320 格盲测。每月每格以片段内第 2、4、…、70 小时为目标，首小时为第 0 小时。上下文不跨月拼接。每格 420 个目标，合计 24,494,400 个格点时次。四个区域按原矩形范围取盲测子集，训练格仍按原掩码排除。
+All 12 calendar months show lower Macro NMAE for `SphereClimate-10` by `50.08%–53.16%`. Complete numerical receipts are archived in `summary.json` and `summary.csv`.
 
-沿用原新增学习基线的训练协议。种子 42，每轮不放回抽 524,288 个窗口，固定 8 轮，有效批量 1,024，AdamW 余弦学习率从 0.001 到 0.00001。原标准实验中的 SphereClimate-10 使用 3 轮。标准化参数仅取训练格点。窗口均值仅用有效奇数时。冻结权重后才加载盲测分区用于推理，按月分片保存。
+## Files & Verification
 
-NMAE 为物理单位 MAE 除以相应变量的训练集标准差。各变量、格点、月份和目标时次等权。沿用原实验 FP32 汇总顺序，不做纬度面积加权。相对降幅为 100 × (1 − SphereClimate-10 NMAE / WAR-C NMAE)，负值代表 WAR-C 误差更低。湿度 MAE 的单位为百分点。全球、逐变量和逐月分别归约，末位可能因浮点顺序略有差异。
-
-## 文件与复核
-
-- `summary.json` 给出所有指标、适配方法、训练记录和数据校验值。
-- `summary.csv` 共 22 行，涵盖全球、5 个变量、12 个月份和 4 个区域。
-- `warc_grid.npz` 保存经纬度、训练掩码、盲测索引、训练标准差、逐月逐格逐变量 MAE 和全球 NMAE 地图。训练格点评分为 NaN。
-- [实验脚本](../../_sandbox/warc_era5_eval/)和官方仓库均在项目沙盒内。模型、分月结果、训练与评测日志也保存在该目录。
-
-本次使用 CPU。前 4 轮使用 7 个计算线程，第 4 轮保存模型、优化器、学习率和抽样器状态后切换为 4 线程并启用被动等待，后 4 轮及盲测均沿用此设置。检查点和抽样序列哈希保存在汇总中。若从头训练，线程数或硬件变化可能带来浮点差异。
-
-在当前项目的 `_sandbox/warc_era5_eval` 目录内执行以下命令。复核数据只读取现有文件。运行脚本会复用已冻结权重与已经完成的月份。如需完全独立复现，请在同级新目录复制脚本和指定版本的官方仓库，保留现有实验文件。
-
-```bash
-python3 -B check_data.py
-bash launch.sh
-python3 -B verify.py
-```
+- `summary.json` & `summary.csv`: Complete global, per-variable, per-month, and regional FP64-verified metrics and protocol hashes.
+- `scripts/check_data.py`: Read-only integrity verification utility (pass local paths via `--repo-root`, `--cache-dir`, `--export-dir`, and `--warc-dir` when reproducing against a local ERA5 cache).

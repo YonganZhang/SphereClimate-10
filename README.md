@@ -105,7 +105,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 | Track | Release Asset | Coverage & Licence | Access |
 | :--- | :--- | :--- | :--- |
 | 📦 **Track 1 · Static Archival DOI** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h Reference + Evaluation Receipts | 441 redistributable CF-1.8 stations (`85.36M` obs) + 64,800-cell 96h global (`CC0-1.0`) + WRMC-compliant 36-station BSRN DOI retrieval | [**Figshare DOI**](https://doi.org/10.6084/m9.figshare.35441362) |
-| 🔄 **Track 2 · Living Daily Feed** | Planned 365-Day Rolling Global 10-Minute Operational Archive | Four-season daily NOAA GFS (`CC0-1.0`) downscaling workflow with cryptographic provenance tracking | Planned on **Hugging Face Datasets** |
+| 🔄 **Track 2 · Public Samples & Benchmarks** | 6-Hour Global 10-Minute Sample, Station Samples & Benchmark Splits | 64,800-cell NOAA GFS (`CC0-1.0`) 6h sample + JMA (`PDL-1.0`) station samples + complete Track 2 & WAR-C receipts | [**Hugging Face Datasets**](https://huggingface.co/datasets/ZhangYA9989/GlobalMet-10-Rec-Rolling) |
 | 🧪 **Track 3 · Reproducible Capsule** | Source Code, Frozen Weights & Offline CPU Compute Capsule | Self-contained MIT codebase + frozen production checkpoints + deterministic offline CPU verification | [**GitHub**](https://github.com/YonganZhang/SphereClimate-10) & **Code Ocean** (upon acceptance) |
 
 ---
