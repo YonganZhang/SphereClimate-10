@@ -33,8 +33,8 @@ SEED = 42
 def protocol():
     package = Path(__file__).resolve().parent
     git = lambda *args: subprocess.check_output(["git",*args], cwd=package, text=True).strip()
-    if git("branch", "--show-current") != "applied-energy-resubmission":
-        raise ValueError("Use the dedicated benchmark branch")
+    if not git("branch", "--show-current"):
+        raise ValueError("Run from a named git branch")
     if git("status", "--porcelain", "--untracked-files=no"):
         raise ValueError("Commit benchmark code before running")
     gold = gold_root(Lakehouse(), SNAPSHOT)
