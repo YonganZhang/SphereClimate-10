@@ -10,7 +10,6 @@
  <strong>Yuntian Chen</strong><sup>3,4,*</sup> &nbsp;·&nbsp;
  <strong>Zhenzhong Zeng</strong><sup>5</sup> &nbsp;·&nbsp;
  <strong>Yizheng Li</strong><sup>1,3</sup> &nbsp;·&nbsp;
- <strong></strong><sup>1,3</sup> &nbsp;·&nbsp;
  <strong>Jinyue Yan</strong><sup>1,2,*</sup>
 </p>
 
