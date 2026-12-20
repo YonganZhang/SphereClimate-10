@@ -129,12 +129,13 @@ def blind_station_ids(splits):
 
 
 def prepare(task,fold,hours,rng,cap=None,*,snapshot_id="s0001",split_name="spatial_block_10deg",
-            cv_fold=None,lake=None,station_sidecar=None,stride_slots=1,dev_only=False,protected_fit=False,neutral_clear=False):
+            cv_fold=None,lake=None,station_sidecar=None,stride_slots=1,dev_only=False,protected_fit=False,neutral_clear=False,
+            split_document=None,station_only=None):
     lake=Lakehouse() if lake is None else lake
     snapshot=snapshot_id
     manifest=gold_manifest(lake,snapshot)
     root=gold_root(lake,snapshot)
-    splits=read_json(root/"splits.json")
+    splits=split_document if split_document is not None else read_json(root/"splits.json")
     if splits["feature_manifest_sha256"]!=sha256(root/"feature_manifest.json"):
         raise ValueError("Split not pinned to Gold feature manifest")
     selected=select_split(splits,manifest["partitions"],task,split_name,cv_fold)

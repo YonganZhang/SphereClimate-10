@@ -1081,15 +1081,15 @@
     },
     {
       tag: "Figure 4",
-      title: "Renewable Power Ramps",
-      src: "assets/figs/fig4_locked.png",
-      caption: "Global 64,800-cell 10-minute PV and 100 m wind power ramp Q95/Q99, capacity factor, and daily specific yield across the 96-hour operational archive."
-    },
-    {
-      tag: "Figure 5",
       title: "Blind 10-Min Validation",
       src: "assets/figs/fig5_locked.png",
       caption: "Energy Score and MAE gains, 40,000-point hexbin scatter plots (BSRN, JMA, NDBC), residual histograms, and global 477-station coverage."
+    },
+    {
+      tag: "Figure 5",
+      title: "Renewable Power Ramps",
+      src: "assets/figs/fig4_locked.png",
+      caption: "Global 64,800-cell 10-minute PV and 100 m wind power ramp Q95/Q99, capacity factor, and daily specific yield across the 96-hour operational archive."
     }
   ];
 

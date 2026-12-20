@@ -3,7 +3,7 @@
 ## Dataset Summary
 
 - **Dataset Name**: GlobalMet-10-Obs (harmonized 10-minute global station benchmark) & GlobalMet-10-Rec (global 10-minute operational reconstruction)
-- **Associated Paper**: *Global 10-minute meteorological datasets and spherical generative model for climate data imputation* (Under Review at *Scientific Data*)
+- **Associated Paper**: *Global 10-minute meteorological datasets and spherical generative model for climate data imputation* (Prepared for *Scientific Data*)
 - **Repository**: https://github.com/YonganZhang/SphereClimate-10
 - **Interactive Explorer**: https://yonganzhang.github.io/SphereClimate-10/
 - **Archival DOI (Reserved)**: `10.6084/m9.figshare.35441362` (pending formal publication activation)

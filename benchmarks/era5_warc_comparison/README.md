@@ -14,11 +14,11 @@ This diagnostic evaluates a controlled single-cell adaptation of **WAR-C** (Wang
 | :--- | :---: | :---: | :---: |
 | **Global (58,320 cells)** | `0.0422` | **`0.0205`** | **−51.38%** |
 | Tibetan Plateau | `0.0674` | **`0.0343`** | **−49.13%** |
-| Southeast Asia | `0.0418` | **`0.0207`** | **−50.45%** |
-| Kalahari & Southern Africa | `0.0614` | **`0.0289`** | **−52.89%** |
-| Andes | `0.0540` | **`0.0260`** | **−51.85%** |
+| Southeast Asia | `0.0418` | **`0.0251`** | **−40.01%** |
+| Kalahari & Southern Africa | `0.0614` | **`0.0338`** | **−44.98%** |
+| Andes | `0.0540` | **`0.0306`** | **−43.35%** |
 
-All 12 calendar months show lower Macro NMAE for `SphereClimate-10` by `50.08%–53.16%`. Complete numerical receipts are archived in `summary.json` and `summary.csv`.
+All 12 calendar months show lower Macro NMAE for `SphereClimate-10` by `50.08%–53.16%`. Complete numerical records are archived in `summary.json` and `summary.csv`.
 
 ## Files & Verification
 
