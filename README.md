@@ -5,36 +5,36 @@
 ### *Global 10-minute meteorological datasets and spherical generative model for climate data imputation*
 
 <p>
-  <strong>Yongan Zhang</strong><sup>1,2,3</sup> &nbsp;·&nbsp;
-  <strong>Zhiling Guo</strong><sup>1,2,*</sup> &nbsp;·&nbsp;
-  <strong>Yuntian Chen</strong><sup>3,4,*</sup> &nbsp;·&nbsp;
-  <strong>Zhenzhong Zeng</strong><sup>5</sup> &nbsp;·&nbsp;
-  <strong>Yizheng Li</strong><sup>1,3</sup> &nbsp;·&nbsp;
-  <strong>Ruizhe Deng</strong><sup>1,3</sup> &nbsp;·&nbsp;
-  <strong>Jinyue Yan</strong><sup>1,2,*</sup>
+ <strong>Yongan Zhang</strong><sup>1,2,3</sup> &nbsp;·&nbsp;
+ <strong>Zhiling Guo</strong><sup>1,2,*</sup> &nbsp;·&nbsp;
+ <strong>Yuntian Chen</strong><sup>3,4,*</sup> &nbsp;·&nbsp;
+ <strong>Zhenzhong Zeng</strong><sup>5</sup> &nbsp;·&nbsp;
+ <strong>Yizheng Li</strong><sup>1,3</sup> &nbsp;·&nbsp;
+ <strong></strong><sup>1,3</sup> &nbsp;·&nbsp;
+ <strong>Jinyue Yan</strong><sup>1,2,*</sup>
 </p>
 
 <p>
-  <sup>1</sup>The Hong Kong Polytechnic University &nbsp;·&nbsp;
-  <sup>2</sup>International Centre of Urban Energy Nexus &nbsp;·&nbsp;
-  <sup>3</sup>Eastern Institute of Technology, Ningbo &nbsp;·&nbsp;
-  <sup>4</sup>Ningbo Institute of Digital Twin &nbsp;·&nbsp;
-  <sup>5</sup>Southern University of Science and Technology
+ <sup>1</sup>The Hong Kong Polytechnic University &nbsp;·&nbsp;
+ <sup>2</sup>International Centre of Urban Energy Nexus &nbsp;·&nbsp;
+ <sup>3</sup>Eastern Institute of Technology, Ningbo &nbsp;·&nbsp;
+ <sup>4</sup>Ningbo Institute of Digital Twin &nbsp;·&nbsp;
+ <sup>5</sup>Southern University of Science and Technology
 </p>
 
 <p>
-  <a href="https://www.nature.com/sdata/"><img src="https://img.shields.io/badge/Target%20Journal-Scientific%20Data-0F4C81?style=for-the-badge&logo=springer&logoColor=white" alt="Scientific Data"></a>
-  <a href="https://yonganzhang.github.io/SphereClimate-10/"><img src="https://img.shields.io/badge/Interactive%20Website-Live%20Playground-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
-  <a href="https://yonganzhang.github.io/"><img src="https://img.shields.io/badge/Author%20Homepage-yonganzhang.github.io-1D1D1F?style=for-the-badge&logo=homepage&logoColor=white" alt="Author Homepage"></a>
-  <a href="https://doi.org/10.6084/m9.figshare.35441362"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35441362-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
+ <a href="https://www.nature.com/sdata/"><img src="https://img.shields.io/badge/Target%20Journal-Scientific%20Data-0F4C81?style=for-the-badge&logo=springer&logoColor=white" alt="Scientific Data"></a>
+ <a href="https://yonganzhang.github.io/SphereClimate-10/"><img src="https://img.shields.io/badge/Interactive%20Website-Live%20Playground-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"></a>
+ <a href="https://yonganzhang.github.io/"><img src="https://img.shields.io/badge/Author%20Homepage-yonganzhang.github.io-1D1D1F?style=for-the-badge&logo=homepage&logoColor=white" alt="Author Homepage"></a>
+ <a href="https://doi.org/10.6084/m9.figshare.35441362"><img src="https://img.shields.io/badge/Figshare%20DOI-10.6084%2Fm9.figshare.35441362-0D9488?style=for-the-badge&logo=figshare&logoColor=white" alt="Figshare DOI"></a>
+ <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
 </p>
 
 <p>
-  <code>📡 477 Global Stations</code> &nbsp;·&nbsp;
-  <code>⏱️ 93.24M Native 10-Min Obs</code> &nbsp;·&nbsp;
-  <code>🌐 64,800 Global 1° Cells</code> &nbsp;·&nbsp;
-  <code>🏆 #1 Across 9 Models (0.02050 NMAE)</code>
+ <code>📡 477 Global Stations</code> &nbsp;·&nbsp;
+ <code>⏱️ 93.24M Native 10-Min Obs</code> &nbsp;·&nbsp;
+ <code>🌐 64,800 Global 1° Cells</code> &nbsp;·&nbsp;
+ <code>🏆 #1 Across 9 Models (0.02050 NMAE)</code>
 </p>
 
 </div>
@@ -42,7 +42,7 @@
 ---
 
 > [!IMPORTANT]
-> **🚀 Try the Live Interactive 10-Minute Downscaling Playground:** [**https://yonganzhang.github.io/SphereClimate-10/**](https://yonganzhang.github.io/SphereClimate-10/)  
+> **🚀 Try the Live Interactive 10-Minute Downscaling Playground:** [**https://yonganzhang.github.io/SphereClimate-10/**](https://yonganzhang.github.io/SphereClimate-10/) 
 > Explore **real 58,320-cell global error maps** (`Spherical Global Generalization`, click any `1° × 1°` location for live 9-model rankings + 477 real stations), test the **10-minute clear-sky bridge sandbox**, and compare **historical extreme-weather cases** in real time.
 
 ---
@@ -50,11 +50,11 @@
 ## 🎬 Research Logic Explainer Video (English Voiceover · EN/ZH Bilingual Subtitles)
 
 <p align="center">
-  <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4">
-    <img src="docs/assets/video_poster.jpg" alt="Watch SphereClimate-10 Research Logic Video (1080p, English Voiceover, EN/ZH Subtitles)" width="88%">
-  </a>
-  <br>
-  <em>▶️ Click to watch/download the 1080p research-logic walkthrough (English female voiceover · EN/ZH bilingual subtitles · 6:21) — or play inline on our <a href="https://yonganzhang.github.io/SphereClimate-10/#video">Live Project Website</a>.</em>
+ <a href="https://github.com/YonganZhang/SphereClimate-10/releases/download/v1.0.0/sphereclimate10-logic.mp4">
+  <img src="docs/assets/video_poster.jpg" alt="Watch SphereClimate-10 Research Logic Video (1080p, English Voiceover, EN/ZH Subtitles)" width="88%">
+ </a>
+ <br>
+ <em>▶️ Click to watch/download the 1080p research-logic walkthrough (English female voiceover · EN/ZH bilingual subtitles · 6:21) — or play inline on our <a href="https://yonganzhang.github.io/SphereClimate-10/#video">Live Project Website</a>.</em>
 </p>
 
 ---
@@ -74,7 +74,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 ## 🔬 Architecture Overview
 
 <p align="center">
-  <img src="docs/assets/overview.svg" alt="SphereClimate-10 closed-loop architecture" width="100%">
+ <img src="docs/assets/overview.svg" alt="SphereClimate-10 closed-loop architecture" width="100%">
 </p>
 
 ---
@@ -83,7 +83,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 
 ### 1. Recovering Extreme 10-Minute Solar & Wind Ramps
 <p align="center">
-  <img src="docs/assets/discovery.svg" alt="10-minute solar and wind ramp tail recovery" width="100%">
+ <img src="docs/assets/discovery.svg" alt="10-minute solar and wind ramp tail recovery" width="100%">
 </p>
 
 > [!TIP]
@@ -91,7 +91,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 
 ### 2. Global Spatial Generalization & Renewable Generation Calibration
 <p align="center">
-  <img src="docs/assets/results.svg" alt="ARCO-ERA5 9-model global leaderboard and 27,040 station-day PICP90" width="100%">
+ <img src="docs/assets/results.svg" alt="ARCO-ERA5 9-model global leaderboard and 27,040 station-day PICP90" width="100%">
 </p>
 
 ---
@@ -99,7 +99,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 ## 🗺️ Three-Track Open-Science Ecosystem (`GlobalMet-10`)
 
 <p align="center">
-  <img src="docs/assets/tasks.svg" alt="477-station 7-network 8-variable and 3-track open-science landscape" width="100%">
+ <img src="docs/assets/tasks.svg" alt="477-station 7-network 8-variable and 3-track open-science landscape" width="100%">
 </p>
 
 | Track | Release Asset | Coverage & Licence | Access |
@@ -128,13 +128,13 @@ bash code/run
 
 ```text
 SphereClimate-10/
-├── README.md                    # Project overview & quickstart
-├── LICENSE                      # MIT License
-├── docs/                        # Interactive 5-layer GitHub Pages website & animated SVGs
-├── code/                        # Curation, spherical generative model, evaluation & GFS pipeline
-├── data/                        # Frozen production checkpoints, spherical mesh & climate priors
-├── environment/                 # Pinned Python dependency specification
-└── results/                     # Verified offline CPU trajectory outputs & receipts
+├── README.md          # Project overview & quickstart
+├── LICENSE           # MIT License
+├── docs/            # Interactive 5-layer GitHub Pages website & animated SVGs
+├── code/            # Curation, spherical generative model, evaluation & GFS pipeline
+├── data/            # Frozen production checkpoints, spherical mesh & climate priors
+├── environment/         # Pinned Python dependency specification
+└── results/           # Verified offline CPU trajectory outputs & receipts
 ```
 
 </details>
@@ -154,12 +154,12 @@ SphereClimate-10/
 
 ```bibtex
 @misc{zhang2026globalmet10,
-  title     = {GlobalMet-10: global 10-minute meteorological observational and reconstructed datasets},
-  author    = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Yan, Jinyue},
-  publisher = {figshare},
-  year      = {2026},
-  doi       = {10.6084/m9.figshare.35441362},
-  note      = {Data archive accompanying manuscript submitted to Scientific Data}
+ title   = {GlobalMet-10: global 10-minute meteorological observational and reconstructed datasets},
+ author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Yan, Jinyue},
+ publisher = {figshare},
+ year   = {2026},
+ doi    = {10.6084/m9.figshare.35441362},
+ note   = {Data archive accompanying manuscript submitted to Scientific Data}
 }
 ```
 
@@ -168,7 +168,7 @@ SphereClimate-10/
 ---
 
 <div align="center">
-  <sub>Corresponding authors: <b>Zhiling Guo</b> (zhiling.guo@polyu.edu.hk) · <b>Yuntian Chen</b> (ychen@eitech.edu.cn) · <b>Jinyue Yan</b> (j-jerry.yan@polyu.edu.hk)</sub>
+ <sub>Corresponding authors: <b>Zhiling Guo</b> (zhiling.guo@polyu.edu.hk) · <b>Yuntian Chen</b> (ychen@eitech.edu.cn) · <b>Jinyue Yan</b> (j-jerry.yan@polyu.edu.hk)</sub>
 </div>
 
 
@@ -201,3 +201,9 @@ Because no continuous global 10-minute observational grid exists on Earth, **Glo
 > **Full Benchmark Data & Splits**: Download `metrics.csv`, `metrics_all8vars.csv`, `split.json`, and high-res benchmark figures directly from Hugging Face Datasets: [`ZhangYA9989/GlobalMet-10-Rec-Rolling/benchmark_native10_holdout`](https://huggingface.co/datasets/ZhangYA9989/GlobalMet-10-Rec-Rolling/tree/main/benchmark_native10_holdout).
 
 - **Additional Grid-Architecture Diagnostic (`WAR-C`, Wang et al., *Sci. Data* 2026)**: Single-cell adaptation under the standard 8-epoch neural baseline schedule (compared with 3 epochs for archived `SphereClimate-10`) on the frozen 58,320 held-out ERA5 grid cells (no spatial neighbours, FuXi inputs, or upstream pretrained weights) achieves global Macro NMAE **0.0422** (Tibetan Plateau **0.0674**) vs. `SphereClimate-10` **0.0205**; full scripts and FP64-verified receipts are archived in [`benchmarks/era5_warc_comparison/`](benchmarks/era5_warc_comparison/).
+
+
+## Regime Variance Calibration Receipts & Legacy Alias
+
+- **BSRN RV-Cal Receipts (`benchmarks/rv_cal_receipts/`)**: Includes the validation-fitted 14-parameter empirical-Bayes GHI variance table (`compiled_tables.json`) and post-hoc BSRN replay receipt (`bsrn_overall_fp32.json`; Energy Score `89.84`, Ramp Q95 `194.18`, Ramp Q99 `357.40 W m^-2`, complementing the primary uncalibrated receipt Energy Score `98.43`).
+- **Metadata Alias Note**: Frozen NetCDF global attributes and early evaluation receipt filenames retain the development project alias `SphereMet-10`, which maps 1:1 to `SphereClimate-10` in the *Scientific Data* manuscript.
