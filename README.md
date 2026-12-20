@@ -153,12 +153,13 @@ SphereClimate-10/
 <summary><b>📖 Citation (BibTeX)</b></summary>
 
 ```bibtex
-@article{zhang2026globalmet10,
-  title   = {Global 10-minute meteorological datasets and spherical generative model for climate data imputation},
-  author  = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
-  journal = {Scientific Data},
-  year    = {2026},
-  doi     = {10.6084/m9.figshare.35441362}
+@misc{zhang2026globalmet10,
+  title     = {GlobalMet-10: global 10-minute meteorological observational and reconstructed datasets},
+  author    = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
+  publisher = {figshare},
+  year      = {2026},
+  doi       = {10.6084/m9.figshare.35441362},
+  note      = {Data archive accompanying manuscript submitted to Scientific Data}
 }
 ```
 
@@ -187,9 +188,9 @@ Because no continuous global 10-minute observational grid exists on Earth, **Glo
 | **1** | **SphereClimate-10 (Ours)** | **39.38** | **31.25** | **106.5%** | **0.442** | **0.336** | **84.7%** |
 | 2 | Prob-B1 | 40.68 | 33.38 | 104.5% | 0.445 | 0.332 | 80.0% |
 | 3 | B1 Clear-sky Linear | 40.69 | 40.69 | 26.4% | 0.445 | 0.445 | — |
-| 4 | MLP | 40.83 | 40.83 | 26.5% | 0.445 | 0.445 | — |
-| 5 | SAITS | 40.87 | 40.87 | 26.6% | 0.444 | 0.444 | — |
-| 6 | TimesNet | 40.91 | 40.91 | 26.7% | 0.445 | 0.445 | — |
+| 4 | MLP | 40.83 | 40.83 | 26.6% | 0.445 | 0.445 | — |
+| 5 | SAITS | 40.87 | 40.87 | 26.2% | 0.444 | 0.444 | — |
+| 6 | TimesNet | 40.91 | 40.91 | 26.1% | 0.445 | 0.445 | — |
 | 7 | DLinear | 41.09 | 41.09 | 26.7% | 0.445 | 0.445 | — |
 | 8 | PatchTST | 41.21 | 41.21 | 26.9% | 0.449 | 0.449 | — |
 | 9 | iTransformer | 41.26 | 41.26 | 27.1% | 0.447 | 0.447 | — |
