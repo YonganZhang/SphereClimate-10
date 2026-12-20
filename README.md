@@ -106,7 +106,7 @@ Hourly global weather archives (ERA5, MERRA-2, NOAA GFS) erase **over 70%** of t
 | :--- | :--- | :--- | :--- |
 | 📦 **Track 1 · Static Archival DOI** | `GlobalMet-10-Obs` Open-Core + `GlobalMet-10-Rec` 96h Reference + Evaluation Receipts | 441 redistributable CF-1.8 stations (`85.36M` obs) + 64,800-cell 96h global (`CC0-1.0`) + WRMC-compliant 36-station BSRN DOI retrieval | [**Figshare DOI**](https://doi.org/10.6084/m9.figshare.35441362) |
 | 🔄 **Track 2 · Living Daily Feed** | Planned 365-Day Rolling Global 10-Minute Operational Archive | Four-season daily NOAA GFS (`CC0-1.0`) downscaling workflow with cryptographic provenance tracking | Planned on **Hugging Face Datasets** |
-| 🧪 **Track 3 · Reproducible Capsule** | Source Code, Frozen Weights & Offline CPU Compute Capsule | Self-contained MIT codebase + frozen production checkpoints + deterministic offline CPU verification | [**GitHub**](https://github.com/YonganZhang/SphereClimate-10) & **Code Ocean** |
+| 🧪 **Track 3 · Reproducible Capsule** | Source Code, Frozen Weights & Offline CPU Compute Capsule | Self-contained MIT codebase + frozen production checkpoints + deterministic offline CPU verification | [**GitHub**](https://github.com/YonganZhang/SphereClimate-10) & **Code Ocean** (upon acceptance) |
 
 ---
 
@@ -176,11 +176,11 @@ SphereClimate-10/
 ## 🏆 GlobalMet-10-Bench Official Leaderboard (2020 Standard Year)
 
 Because no continuous global 10-minute observational grid exists on Earth, **GlobalMet-10-Bench** provides the first open-source **three-track global benchmark** for high-resolution meteorological imputation:
-1. **Track 1 — All-Network 70%/30% Native 10-Min Spatial Holdout** (142 blind test stations across 7 networks, >=100.98 km isolation buffer, 12 fair models x 3 seeds)
-2. **Track 2 — Global 1° x 1° Unmonitored Spatial Generalization** (2020 standard year, 58,320 blind cells covering Tibetan Plateau, Andes, SE Asia, Southern Africa)
-3. **Track 3 — Extreme Sub-Hourly Ramp & Mechanistic Stress Tests** (Q95/Q99 cloud-passage and wind-gust ramps)
+1. **Track 1 — Global 1° × 1° Gridded Spatial Generalization (ERA5 2h→1h Companion Test)** (2020 standard benchmark year, 58,320 held-out cells covering Tibetan Plateau, Andes, SE Asia, and Kalahari/Southern Africa)
+2. **Track 2 — All-Network Native 10-Minute Spatial Holdout** (142 blind test stations across 7 networks, ≥100.98 km isolation buffer, 12 models × 3 seeds)
+3. **Track 3 — Extreme Sub-Hourly Ramp & Mechanistic Stress Tests** (Q95/Q99 cloud-passage and wind-gust ramps across BSRN, JMA, and NDBC cohorts)
 
-### Track 1 Headline Leaderboard (70%/30% Native 10-Minute Spatial Holdout)
+### Track 2 Headline Leaderboard (All-Network Native 10-Minute Spatial Holdout)
 
 | Rank | Model | Solar GHI MAE (W m⁻²) | Solar CRPS (W m⁻²) | Solar Q99 Ramp Rec. | Wind MAE (m s⁻¹) | Wind CRPS (m s⁻¹) | Wind 90% Cov. |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -199,4 +199,4 @@ Because no continuous global 10-minute observational grid exists on Earth, **Glo
 
 > **Full Benchmark Data & Splits**: Download `metrics.csv`, `metrics_all8vars.csv`, `split.json`, and high-res benchmark figures directly from Hugging Face Datasets: [`ZhangYA9989/GlobalMet-10-Rec-Rolling/benchmark_native10_holdout`](https://huggingface.co/datasets/ZhangYA9989/GlobalMet-10-Rec-Rolling/tree/main/benchmark_native10_holdout).
 
-- **Additional Grid-Architecture Diagnostic (`WAR-C`, Wang et al., *Sci. Data* 2026)**: Fixed-budget single-cell adaptation on the frozen 58,320 blind ERA5 grid cells (no spatial neighbours, FuXi inputs, or upstream pretrained weights) achieves global Macro NMAE **0.0422** (Tibetan Plateau **0.0674**) vs. `SphereClimate-10` **0.0205**; full scripts and FP64-verified receipts are archived in [`benchmarks/era5_warc_comparison/`](benchmarks/era5_warc_comparison/).
+- **Additional Grid-Architecture Diagnostic (`WAR-C`, Wang et al., *Sci. Data* 2026)**: Single-cell adaptation under the standard 8-epoch neural baseline schedule (compared with 3 epochs for archived `SphereClimate-10`) on the frozen 58,320 held-out ERA5 grid cells (no spatial neighbours, FuXi inputs, or upstream pretrained weights) achieves global Macro NMAE **0.0422** (Tibetan Plateau **0.0674**) vs. `SphereClimate-10` **0.0205**; full scripts and FP64-verified receipts are archived in [`benchmarks/era5_warc_comparison/`](benchmarks/era5_warc_comparison/).

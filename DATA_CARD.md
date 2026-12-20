@@ -10,10 +10,10 @@
 
 ## Composition & Structure
 
-1. **GlobalMet-10-Obs Open-Core (`GlobalMet-10-Obs_Open-Core.tar`)**:
-   - **Coverage**: 477 global ground and marine stations across 7 international networks (441 directly redistributable stations in CF-1.8 NetCDF + 36 WRMC BSRN stations via compliant DOI fetch-only manifest).
-   - **Cadence & Scale**: 93.24M valid native 1–10 minute observations harmonized into 20.86M standardized 10-minute station slots.
-   - **Variables**: Global horizontal irradiance (GHI), 2 m air temperature, relative humidity, surface wind speed, and surface pressure, paired with 5-bit non-destructive quality control flags.
+1. **GlobalMet-10-Obs (`GlobalMet-10-Obs_Open-Core.tar` + WRMC BSRN Fetch-Only Tier)**:
+   - **Coverage**: 477 global ground and marine stations across 7 international networks over the global standard benchmark year (2020), partitioned by upstream licence into 441 directly redistributable Open-Core stations in CF-1.8 NetCDF-4 (`85,360,532` valid observations across `19,161,058` station-time rows) and 36 WRMC BSRN stations (`7,879,780` valid observations across `1,699,200` station-time slots) via a compliant 387-DOI PANGAEA retrieval workflow.
+   - **Cadence & Scale**: `93,240,312` total valid native 1–10 minute observations harmonized into `20,860,258` standardized 10-minute UTC station slots.
+   - **Variables (8 physical channels)**: Global horizontal irradiance (GHI), direct normal irradiance (DNI), diffuse horizontal irradiance (DHI), horizontal wind speed, wind direction, 2 m air temperature, relative humidity, and barometric surface pressure, paired with 5-bit non-destructive additive quality-control bitmasks (Bits 1, 2, 4, 8, 16; WRMC BSRN contributes 6 channels: GHI, DNI, DHI, temperature, relative humidity, and pressure).
 2. **GlobalMet-10-Rec (`GlobalMet-10-Rec_96h.nc`)**:
    - **Coverage**: Global 1° × 1° 10-minute operational reconstruction derived from public-domain NOAA GFS forecasts (96-hour benchmark snapshot).
 3. **Evaluation Receipts (`SphereClimate-10-EvalReceipts.zip`)**:
