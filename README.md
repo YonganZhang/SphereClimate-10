@@ -155,7 +155,7 @@ SphereClimate-10/
 ```bibtex
 @misc{zhang2026globalmet10,
   title     = {GlobalMet-10: global 10-minute meteorological observational and reconstructed datasets},
-  author    = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Deng, Ruizhe and Yan, Jinyue},
+  author    = {Zhang, Yongan and Guo, Zhiling and Chen, Yuntian and Zeng, Zhenzhong and Li, Yizheng and Yan, Jinyue},
   publisher = {figshare},
   year      = {2026},
   doi       = {10.6084/m9.figshare.35441362},
